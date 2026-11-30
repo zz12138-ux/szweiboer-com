@@ -163,6 +163,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   { url: `${base}/blog/portable-monitor-panel-specs-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
   { url: `${base}/blog/4g-android-tablet-buyer-guide-gt70-ip17`, changeFrequency: "monthly", priority: 0.75 },
   { url: `${base}/blog/kp-36-keypad-industrial-pda-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
+{ url: `${base}/blog/mini-pc-m2-2242-vs-2280-storage-guide`, changeFrequency: "monthly", priority: 0.75 },
   ];
   return urls.map((entry) => ({ ...entry, url: entry.url.endsWith("/") ? entry.url : `${entry.url}/` }));
 }

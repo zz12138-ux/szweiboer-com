@@ -4841,4 +4841,60 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer KP-68 Rugged Mobile Computer Listing", "/industrial-equipment/kp-68/"],
     ],
   },
+  "mini-pc-m2-2242-vs-2280-storage-guide": {
+    slug: "mini-pc-m2-2242-vs-2280-storage-guide",
+    title: "M.2 2242 vs 2280 in Mini PCs: What the Size Code Means Before You Order",
+    description: "How to read the M.2 2242 and 2280 size codes on Weiboer's Mini PC listings, what the length difference means for storage choice, and what to confirm before a sample order.",
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    intro: "Mini PC storage listings often show a four-digit code such as 2242 or 2280 next to M.2. The number is the module's width and length in millimetres, and it decides which SSD fits the board. Weiboer's Mini PC listings name the slot sizes they use, so the code is worth checking before you compare capacity or price.",
+    sections: [
+      {
+        heading: "Read the M.2 size code",
+        paragraphs: [
+          "In an M.2 code the first two digits give the module width and the last two give its length. A 2280 module is 22 mm wide and 80 mm long. A 2242 module is 22 mm wide and 42 mm long, a shorter drive that fits compact boards.",
+          "The code describes physical fit only. Two drives with the same length can still use different interfaces, so the size code does not tell you whether the drive runs SATA or NVMe PCIe."
+        ]
+      },
+      {
+        heading: "Check how Weiboer lists the two Mini PC platforms",
+        paragraphs: [
+          "The AMD Ryzen WB-MC-01 lists two storage slots: an M.2 2280 NVMe slot and an M.2 2242 slot that supports NVMe or SATA, with up to 2 TB total across the configuration. Dual M.2 slots let a buyer separate the system drive from a data drive.",
+          "The Intel N-series WB-MC-02 lists one M.2 2242 slot, described as SATA or NVMe PCIe 3.0, with capacity options up to 2 TB depending on the selected configuration. A single shorter slot leaves less room for a second drive."
+        ],
+        bullets: [
+          "WB-MC-01: M.2 2280 NVMe plus M.2 2242 NVMe/SATA, up to 2 TB total",
+          "WB-MC-02: M.2 2242 SATA or NVMe PCIe 3.0, up to 2 TB depending on configuration"
+        ]
+      },
+      {
+        heading: "Decide how many drives the job needs",
+        paragraphs: [
+          "For a single operating-system drive, one slot is usually enough. If the program also needs local data storage, logs or a second OS image, the dual-slot WB-MC-01 layout gives more room to plan.",
+          "Before quoting, state the storage configuration in the purchase specification, including the slot used, the interface (SATA or NVMe) and the capacity. Do not assume a 2242 drive can be swapped for a 2280 drive of the same capacity."
+        ],
+        bullets: [
+          "Name the slot and interface for each drive in the order",
+          "Confirm total capacity for the chosen configuration",
+          "Ask whether the spare drive for the program will use the same size code"
+        ]
+      }
+    ],
+    faq: [
+      ["Does a 2280 drive fit in every Mini PC?", "No. The 2280 length needs a slot built for it. Check the slot list on the specific Mini PC listing before buying drives."],
+      ["Can I use a 2242 SSD in the WB-MC-01?", "The WB-MC-01 listing includes a 2242 slot that supports NVMe or SATA. Confirm the drive type and the configuration you order with Weiboer before sampling."],
+      ["Is the storage capacity fixed?", "Capacity depends on the configuration. Both listings state up to 2 TB, so confirm the exact size for the quote."]
+    ],
+    links: [
+      ["AMD Ryzen Mini PC WB-MC-01", "/mini-pcs/wb-mc-01/"],
+      ["Intel N-series Mini PC WB-MC-02", "/mini-pcs/wb-mc-02/"],
+      ["Mini PC Ports and Display Output Guide", "/blog/mini-pc-ports-display-output-buyer-guide"],
+      ["Mini PC Cooling and Sustained Performance Guide", "/blog/mini-pc-cooling-sustained-performance-guide"],
+      ["Mini PCs Category", "/mini-pcs/"]
+    ],
+    sources: [
+      ["Weiboer WB-MC-01 Mini PC Specifications", "/mini-pcs/wb-mc-01/"],
+      ["Weiboer WB-MC-02 Mini PC Specifications", "/mini-pcs/wb-mc-02/"]
+    ]
+  },
 };
