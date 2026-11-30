@@ -221,6 +221,15 @@ export default function Home() {
       </div>
     </section>
 
+    <section id="support" className="orderSupport" aria-labelledby="support-title">
+      <div className="sectionHead"><div><p className="eyebrow ink">HOW WE SUPPORT YOUR ORDER</p><h2 id="support-title">From selection to shipment,<br /><span>one source factory.</span></h2></div></div>
+      <ol className="orderSupportSteps">
+        <li><b>01</b><h3>Platform selection</h3><p>We help you choose the laptop, mini PC or tablet platform that fits your market, then confirm the configuration sheet before sampling.</p></li>
+        <li><b>02</b><h3>Configuration and branding</h3><p>Processor, memory, storage, ports, logo, boot logo and packaging are confirmed in writing. Customization scope is quoted per project.</p></li>
+        <li><b>03</b><h3>Production and inspection</h3><p>Weiboer's own Shenzhen factory assembles and tests the units. Every unit is checked before shipment under our quality process.</p></li>
+        <li><b>04</b><h3>Shipment and after-sales</h3><p>Lead time depends on the selected platform, order quantity and customization scope. Confirm the schedule, warranty and support contact in your quotation.</p></li>
+      </ol>
+    </section>
     <section id="quote" className="quote quoteArtworkSection" aria-label="Contact Weiboer for an OEM or ODM quotation">
       <div className="emailQuote" id="email-quote">
         <div className="emailQuoteIntro">
