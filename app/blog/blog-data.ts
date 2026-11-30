@@ -4773,4 +4773,72 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer IP17 Tablet Specifications", "/tablets/wb-tb-03/"],
     ],
   },
+  "kp-36-keypad-industrial-pda-buyer-guide": {
+    slug: "kp-36-keypad-industrial-pda-buyer-guide",
+    title: "KP-36 Keypad Industrial PDA: What to Confirm Before You Order",
+    description: "How to read the KP-36 keypad PDA listing for Android version, 4G, battery, scanner and processor, and what to confirm on a sample before a data-entry or delivery program.",
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    intro: "A keypad industrial PDA is chosen for data entry, scanning and delivery work where a physical keypad is faster or more reliable than a touchscreen. The KP-36 listing shows a physical keypad, Android 14, 4G and a removable battery, but several hardware details depend on the configuration you order. This guide lists what to confirm before quoting a program.",
+    sections: [
+      {
+        heading: "Confirm the keypad is the right input for your workers",
+        paragraphs: [
+          "The KP-36 is listed as a keypad-based industrial PDA for mobile data entry, scanning and delivery workflows. If your staff already work with numeric entry, function keys or scan triggers, a keypad layout can reduce mis-taps compared with a touchscreen handheld.",
+          "Before sampling, have a few users run the real task on the keypad: order picking, receiving or route stops. Record how often they need the touch screen and how often they switch input methods."
+        ],
+        bullets: [
+          "List the screens and key sequences the workers use every shift",
+          "Note whether any task needs a touchscreen signature or photo capture",
+          "Test the keypad with the gloves or hand protection used on site"
+        ]
+      },
+      {
+        heading: "Read the Android version and network as software decisions",
+        paragraphs: [
+          "The KP-36 listing states Android 14 and 4G. Ask for the exact build that will ship, not only the version name, because the apps and security updates your program depends on are tied to the build.",
+          "The network line in the supplier listing says 4G. If your region or carrier requires a specific band set, confirm it against the approved sample rather than assuming it from the title."
+        ],
+        bullets: [
+          "Ask for the Android build number that will be loaded on production units",
+          "Confirm the 4G band set for the destination market",
+          "Check how firmware updates will be delivered after the first batch"
+        ]
+      },
+      {
+        heading: "Plan the battery and charging around the shift",
+        paragraphs: [
+          "The supplier title mentions a removable 5000mAh battery. A removable battery makes it practical to keep a charged spare on the shift, but the spare, charger and charging time must be part of the quote.",
+          "Ask for the listed battery capacity in writing and confirm whether a spare battery and charging cradle are included in the configuration you order."
+        ]
+      },
+      {
+        heading: "Treat the scanner and processor as configuration choices",
+        paragraphs: [
+          "Scanner options in the KP-36 artwork depend on the configuration, so the scan module must be named in the order rather than assumed. The processor is listed only as an MTK family, and the exact chipset is not confirmed in the accessible supplier specifications.",
+          "Memory options and the display specification should be confirmed for the chosen configuration before you quote a program."
+        ],
+        bullets: [
+          "Name the scan module in the purchase specification",
+          "Request the exact processor model in the spec sheet before sampling",
+          "Confirm RAM and storage for the configuration being quoted"
+        ]
+      }
+    ],
+    faq: [
+      ["Is the KP-36 the same as the KP-68?", "No. The KP-68 is a 6.5-inch rugged mobile computer with a touchscreen. The KP-36 is a keypad industrial PDA. Compare them on input method, scanner module and configuration before choosing."],
+      ["Does the KP-36 come with a dock?", "The product artwork includes a docking illustration, but this is not a promise that a dock is supplied. Confirm the accessories in the quoted configuration."],
+      ["What should I request before a sample order?", "Ask for the exact processor, Android build, scanner module, memory options and the battery and charger list for the configuration you intend to order."]
+    ],
+    links: [
+      ["KP-36 Keypad Industrial PDA", "/industrial-equipment/kp-36/"],
+      ["KP-68 Rugged Mobile Computer", "/industrial-equipment/kp-68/"],
+      ["KP-68 Field Buyer Guide", "/blog/kp-68-rugged-mobile-computer-field-buyer-guide"],
+      ["Industrial Equipment Category", "/industrial-equipment/"],
+    ],
+    sources: [
+      ["Weiboer KP-36 Keypad Industrial PDA Listing", "/industrial-equipment/kp-36/"],
+      ["Weiboer KP-68 Rugged Mobile Computer Listing", "/industrial-equipment/kp-68/"],
+    ],
+  },
 };
