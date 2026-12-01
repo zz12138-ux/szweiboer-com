@@ -4897,4 +4897,61 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer WB-MC-02 Mini PC Specifications", "/mini-pcs/wb-mc-02/"]
     ]
   },
+  "portable-monitor-refresh-rate-response-time-buyer-guide": {
+    slug: "portable-monitor-refresh-rate-response-time-buyer-guide",
+    title: "Portable Monitor Refresh Rate and Response Time: What the Listing Shows Before You Order",
+    description: "How to read the 60Hz refresh rate and 1ms response time on Weiboer portable monitor listings, and what to confirm on a sample before a private-label program.",
+    published: "2026-12-01",
+    updated: "2026-12-01",
+    intro: "Refresh rate and response time are the two numbers buyers ask about first on a portable monitor, and they are easy to over-read. Weiboer's USB-C portable monitor listings state a 60Hz IPS panel at 1920 x 1200 and list a 1ms response time. This guide explains what those figures do and do not tell you, so the sample review checks the right things.",
+    sections: [
+      {
+        heading: "Read 60Hz as the listed panel refresh rate",
+        paragraphs: [
+          "The WB-MN series listings specify a 60Hz IPS LED panel. For document work, spreadsheets, video calls and a second screen for reference material, 60Hz is the figure the listing supports, and it is the number to quote in your specification.",
+          "If your target users need a higher refresh rate for fast-moving content, a 60Hz panel is not the right platform. Say so at the platform-selection stage rather than after sampling."
+        ],
+        bullets: [
+          "Write the refresh rate into the purchase specification as 60Hz",
+          "Confirm that the production panel matches the sampled panel model",
+          "Do not add a higher refresh rate claim to marketing copy unless it is in the spec sheet"
+        ]
+      },
+      {
+        heading: "Treat the 1ms response time as a listed value",
+        paragraphs: [
+          "The listings for these monitors show a 1ms response time. Response time is measured under test conditions that a listing does not describe, so the figure is a starting point for comparison, not a result you can assume for every use.",
+          "Check the response time on the sample with the content your users actually display. Moving text, scrolling documents and video playback show more about ghosting than a single number on a page."
+        ],
+        bullets: [
+          "Record the listed 1ms value and the sample test content in the same document",
+          "Scroll a long document and play a short video clip on the sample",
+          "Note any visible smearing on the same content before approving the sample"
+        ]
+      },
+      {
+        heading: "Pair the panel figures with brightness and resolution",
+        paragraphs: [
+          "The listings also state 1920 x 1200 resolution and 250 cd/m2 brightness with 1000:1 contrast. Brightness decides how the display reads in a bright office, and resolution decides how much text fits on each screen. Refresh rate and response time do not replace these figures.",
+          "Confirm the final panel model in the quotation, because the size options on the WB-MN series are 13.3, 14, 15.6 and 16 inches depending on the platform."
+        ]
+      }
+    ],
+    faq: [
+      ["Is 60Hz enough for a portable monitor?", "For office, study and multi-window work the listing supports 60Hz. For fast-moving gaming or video editing needs, confirm a higher-refresh panel before choosing this platform."],
+      ["Does the 1ms response time guarantee no ghosting?", "No. The listing shows a 1ms figure, but ghosting depends on the content and the test method. Judge it on the sample with your users' real content."],
+      ["What should I confirm before a sample order?", "Confirm the panel model, the 60Hz refresh rate, the response time test method, the size option and the USB-C port layout in the configuration you intend to order."]
+    ],
+    links: [
+      ["Multi-Size Portable Monitor WB-MN-01", "/portable-monitors/wb-mn-01"],
+      ["13.3-inch Portable Monitor WB-MN-05", "/portable-monitors/wb-mn-05"],
+      ["Portable Monitors Category", "/portable-monitors"],
+      ["USB-C Portable Monitor Buyer Guide", "/blog/usb-c-portable-monitor-buying-guide"],
+      ["Portable Monitor Panel Specs Buyer Guide", "/blog/portable-monitor-panel-specs-buyer-guide"]
+    ],
+    sources: [
+      ["Weiboer WB-MN-01 Portable Monitor Listing", "/portable-monitors/wb-mn-01"],
+      ["Weiboer WB-MN-05 Portable Monitor Listing", "/portable-monitors/wb-mn-05"]
+    ]
+  },
 };
