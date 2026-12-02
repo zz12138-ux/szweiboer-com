@@ -5013,4 +5013,63 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer WB-MN-05 Portable Monitor Listing", "/portable-monitors/wb-mn-05"]
     ]
   },
+  "mini-pc-wifi6-bluetooth-wired-network-explainer": {
+    slug: "mini-pc-wifi6-bluetooth-wired-network-explainer",
+    title: "Mini PC Wi-Fi 6, Bluetooth and Wired Ethernet: Reading the Connectivity Lines Before You Order",
+    description: "How to read the Wi-Fi 6, Bluetooth 5.2 and RJ45 lines on Weiboer's WB-MC-01 and WB-MC-02 mini PC listings, and what to confirm on a sample.",
+    published: "2026-12-02",
+    updated: "2026-12-02",
+    intro: "Connectivity is often the last line buyers read on a mini PC listing, yet it decides whether the unit fits an office, a signage network or a meeting room. Weiboer's WB-MC-01 and WB-MC-02 listings state their wireless and wired lines separately. This guide explains what each line covers, and what to check on a sample before a private-label order.",
+    sections: [
+      {
+        heading: "Read Wi-Fi 6 and Bluetooth 5.2 as two separate radios",
+        paragraphs: [
+          "The WB-MC-01 listing states Wi-Fi 6 with Bluetooth 5.2. The WB-MC-02 listing states an Intel AX200 Wi-Fi 6 module with Bluetooth 5.2. Both lines describe wireless hardware, not the speed you will see on a given network, which depends on the router, the distance and the interference in the room.",
+          "Wi-Fi and Bluetooth are often sold together but are used for different jobs. Wi-Fi carries the data link; Bluetooth typically connects keyboards, mice and headsets. Treat them as two requirements in your specification."
+        ],
+        bullets: [
+          "Write Wi-Fi 6 and Bluetooth 5.2 into the purchase specification as listed",
+          "Confirm the wireless module model on the sample for WB-MC-01 and WB-MC-02",
+          "Test Bluetooth with the peripherals your end users will actually pair"
+        ]
+      },
+      {
+        heading: "Treat wired Ethernet as a separate line",
+        paragraphs: [
+          "Wireless and wired networking are listed separately. The WB-MC-01 listing states a 2.5G RJ45 Ethernet port. The WB-MC-02 listing states two RJ45 ports. A Wi-Fi 6 radio does not replace a wired port when a deployment needs a fixed connection.",
+          "For digital signage, meeting rooms and back-office systems, decide early whether the unit will run on Ethernet, Wi-Fi or both. That decision changes which port count and which speed line matter most."
+        ],
+        bullets: [
+          "Use WB-MC-01 when the program needs 2.5G wired speed",
+          "Use WB-MC-02 when the program needs two RJ45 ports",
+          "Specify the Ethernet port count in the quotation, not only the wireless standard"
+        ]
+      },
+      {
+        heading: "Confirm the wireless path on the sample",
+        paragraphs: [
+          "A listed standard is a starting point for the sample review. Before approving a design, check the connection in the room where the unit will be installed, with the router and the peripherals your buyers use.",
+          "Ask for the wireless module model and its documentation for each destination market before production. Keep the test record with the approved sample so the production unit can be compared against it."
+        ]
+      }
+    ],
+    faq: [
+      ["Do Weiboer mini PCs have Wi-Fi 6?", "The WB-MC-01 and WB-MC-02 listings state Wi-Fi 6. Check the specification table of each other model before assuming the same wireless line."],
+      ["Does Bluetooth 5.2 come with the mini PC?", "The WB-MC-01 and WB-MC-02 listings state Bluetooth 5.2. Confirm it on the sample with the peripherals your buyers use."],
+      ["Which mini PC has the faster wired port?", "The WB-MC-01 listing states 2.5G RJ45 Ethernet. The WB-MC-02 listing states two RJ45 ports."],
+      ["What should I confirm before a sample order?", "Confirm the wireless module model, the Ethernet port count and speed, and the destination-market documentation for the radios."]
+    ],
+    links: [
+      ["Weiboer WB-MC-01 Mini PC", "/mini-pcs/wb-mc-01"],
+      ["Weiboer WB-MC-02 Mini PC", "/mini-pcs/wb-mc-02"],
+      ["Mini PC Ports and Display Output Buyer Guide", "/blog/mini-pc-ports-display-output-buyer-guide"],
+      ["Mini PC Cooling and Sustained Performance", "/blog/mini-pc-cooling-sustained-performance-guide"],
+      ["Mini PCs Category", "/mini-pcs"]
+    ],
+    sources: [
+      ["Weiboer WB-MC-01 Mini PC Listing", "/mini-pcs/wb-mc-01"],
+      ["Weiboer WB-MC-02 Mini PC Listing", "/mini-pcs/wb-mc-02"],
+      ["IEEE 802.11 Wireless LAN Working Group", "https://www.ieee802.org/11/"]
+    ]
+  },
 };
