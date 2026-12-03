@@ -5072,4 +5072,68 @@ export const blogPosts: Record<string, BlogPost> = {
       ["IEEE 802.11 Wireless LAN Working Group", "https://www.ieee802.org/11/"]
     ]
   },
+  "wb-mc-05-fanless-industrial-mini-pc-serial-ports-buyer-guide": {
+    slug: "wb-mc-05-fanless-industrial-mini-pc-serial-ports-buyer-guide",
+    title: "Fanless Industrial Mini PC with Dual 2.5G LAN and 6 x RS232: Where It Fits",
+    description: "How to read the fanless, dual 2.5G LAN, 6 x RS232, PXE and WOL lines on Weiboer's WB-MC-05 i7-8550U industrial mini PC, and what to confirm on a sample.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    intro: "Some industrial jobs need a computer that runs with no fan, reads several serial devices at once and can be started or managed over the network. Weiboer's WB-MC-05 listing states exactly those lines: a fanless design, an Intel Core i7-8550U, two 2.5G LAN ports, six RS232 serial ports, and PXE and Wake-on-LAN support. This guide shows where each line matters and what to confirm before a sample order.",
+    sections: [
+      {
+        heading: "Choose fanless when the cabinet has no airflow",
+        paragraphs: [
+          "The WB-MC-05 listing describes a fanless industrial design. A fanless unit has no fan to clean or replace, which matters in dusty workshops, enclosed control cabinets and kiosks where a fan would draw in particles or add noise.",
+          "Fanless does not mean the enclosure can ignore heat. Ask for the operating temperature range and the mounting method, and confirm how the unit is ventilated in the final cabinet before production."
+        ],
+        bullets: [
+          "Confirm the installation environment: dust, enclosed cabinet or open rack",
+          "Ask for the operating temperature range in writing before sampling",
+          "Test the sample at the installed location, not only on a bench"
+        ]
+      },
+      {
+        heading: "Count the serial ports before you count anything else",
+        paragraphs: [
+          "The WB-MC-05 listing states 6 x RS232 serial ports. Many equipment integrations, such as scales, card readers, PLC interfaces and measurement devices, depend on serial connections. Port count is the first requirement to match against your device list.",
+          "Write the port count and the RS232 standard into the purchase specification. A serial port listed on a spec sheet still needs a driver and a cable check on the actual device."
+        ],
+        bullets: [
+          "List each serial device and its required port settings",
+          "Confirm the RS232 port count on the sample against the listing",
+          "Test the serial devices with the software they will run in production"
+        ]
+      },
+      {
+        heading: "Read the two 2.5G LAN ports as a network plan",
+        paragraphs: [
+          "The WB-MC-05 listing states two 2.5G LAN ports. Two wired ports let a unit separate traffic, for example one port for the office network and one for a device or control network, when the deployment calls for it.",
+          "PXE and Wake-on-LAN are listed for remote boot and wake. If the fleet is deployed by network imaging, confirm that PXE works with your imaging server on the sample, not only that the feature is listed."
+        ],
+        bullets: [
+          "Decide early which LAN port carries which network",
+          "Test PXE boot with your own imaging server before a batch order",
+          "Test Wake-on-LAN on the same network segment the units will use"
+        ]
+      }
+    ],
+    faq: [
+      ["Is the WB-MC-05 fanless?", "The WB-MC-05 listing describes a fanless industrial design. Confirm the operating temperature and mounting requirements for your installation."],
+      ["How many serial ports does the WB-MC-05 have?", "The listing states 6 x RS232 serial ports."],
+      ["Does it have two network ports?", "The listing states 2 x 2.5G LAN."],
+      ["Which processor does the WB-MC-05 use?", "The listing states an Intel Core i7-8550U."],
+      ["What is the MOQ?", "The listing shows a MOQ of 1 piece. Contact Weiboer for quantity pricing and lead time."]
+    ],
+    links: [
+      ["Weiboer WB-MC-05 Fanless Industrial Mini PC", "/mini-pcs/wb-mc-05"],
+      ["Weiboer WB-MC-01 Mini PC", "/mini-pcs/wb-mc-01"],
+      ["Mini PC Ports and Display Output Buyer Guide", "/blog/mini-pc-ports-display-output-buyer-guide"],
+      ["Mini PC Cooling and Sustained Performance", "/blog/mini-pc-cooling-sustained-performance-guide"],
+      ["Mini PCs Category", "/mini-pcs"]
+    ],
+    sources: [
+      ["Weiboer WB-MC-05 Mini PC Listing", "/mini-pcs/wb-mc-05"],
+      ["Weiboer Mini PC Category", "/mini-pcs"]
+    ]
+  },
 };
