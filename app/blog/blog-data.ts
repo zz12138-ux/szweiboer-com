@@ -5136,4 +5136,67 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer Mini PC Category", "/mini-pcs"]
     ]
   },
-};
+  "ks10-rugged-phone-ip68-drop-resistance-explainer": {
+    slug: "ks10-rugged-phone-ip68-drop-resistance-explainer",
+    title: "IP68 and 1.5m Drop Resistance on a Rugged Phone: What the Ratings Do and Do Not Cover",
+    description: "What IP68 and 1.5m drop resistance mean on Weiboer's KS-10 rugged smartphone, which test documents to request, and which listed figures must be confirmed on a sample.",
+    published: "2026-12-04",
+    updated: "2026-12-04",
+    intro: "Durability ratings are the first thing field buyers ask about a rugged phone, and they are often misread. The KS-10 listing gives an IP68 rating and a 1.5m drop resistance figure. Those numbers describe test conditions, not every real-world scenario. This guide explains what each rating covers so you can write the right durability requirement into your sample brief.",
+    sections: [
+      {
+        heading: "What IP68 covers",
+        paragraphs: [
+          "IP68 is a dust and water ingress rating. The first digit refers to protection against solid particles, and the second to protection against immersion in water under conditions set by the test standard. The KS-10 listing states IP68, so verify it against the test report for the specific approved model.",
+          "IP68 does not describe behaviour in saltwater, hot water, or under pressure beyond the test conditions. If your program involves those environments, put them in the sample brief rather than assuming they are covered."
+        ]
+      },
+      {
+        heading: "What 1.5m drop resistance covers",
+        paragraphs: [
+          "The KS-10 listing gives 1.5m drop resistance. A drop figure describes a test height on a defined surface, and it does not guarantee survival of every impact. Screen glass, corners and the battery door can behave differently, so the drop test result matters more than the headline number.",
+          "Ask for the drop test procedure, including surface type, number of drops and orientations, and whether the test was run on the same build that will ship."
+        ]
+      },
+      {
+        heading: "Documents to request before sampling",
+        paragraphs: [
+          "Request the IP68 test report and the drop test record for the exact model and build. The KS-10 product data lists IP68 and 1.5m drop resistance, and the product page asks buyers to request model-specific test documentation.",
+          "Confirm that the test report covers the same battery, housing and screen configuration as the sample you approve."
+        ],
+        bullets: [
+          "IP68 test report for the approved model",
+          "Drop test procedure and results at 1.5m",
+          "Confirmation that the tested build matches the production build"
+        ]
+      },
+      {
+        heading: "Items to confirm on the sample",
+        paragraphs: [
+          "Several KS-10 specifications carry a note to confirm on the final sample. The camera values differ between sections of the listing, so do not rely on a single camera figure. The processor is listed as MT6877 for 5G and MT6789 for 4G, and the battery as 6200mAh for 5G and 9600mAh for 4G. Confirm both against the version you order.",
+          "Pricing and lead time are set by quotation and depend on the version, quantity and customization scope. This article does not state prices."
+        ],
+        bullets: [
+          "Confirm the camera specification on the approved sample",
+          "Confirm the processor and battery for the 4G or 5G version you order",
+          "Confirm drop and IP68 documentation for the approved build"
+        ]
+      }
+    ],
+    faq: [
+      ["Does IP68 mean the phone is waterproof in all conditions?", "No. IP68 describes ingress protection under the standard's test conditions. Confirm the test conditions in the report for the approved model."],
+      ["Is 1.5m drop resistance a guarantee?", "No. It is a test figure. Ask for the procedure, surfaces and results, and confirm they apply to the shipping build."],
+      ["Which KS-10 specifications still need confirmation?", "Camera values differ between listing sections, and the processor and battery depend on the 4G or 5G version. Confirm them on the sample."],
+      ["Is pricing listed in this article?", "No. Pricing is by quotation, based on version, quantity and customization scope."]
+    ],
+    links: [
+      ["KS-10 Rugged Smartphone", "/industrial-equipment/ks-10"],
+      ["KS-20 Rugged Phone: 4G and 5G Versions", "/blog/ks20-rugged-phone-4g-5g-buyer-guide"],
+      ["Rugged Handheld Terminals: What to Confirm Before Sampling", "/blog/rugged-handheld-terminal-oem-buyer-guide"],
+      ["Industrial Equipment Category", "/industrial-equipment"]
+    ],
+    sources: [
+      ["Weiboer Industrial Equipment product data (KS-10)", "/industrial-equipment/ks-10"],
+      ["Weiboer Rugged Equipment Catalog", "/industrial-equipment"]
+    ]
+  },};
