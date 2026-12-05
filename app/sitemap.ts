@@ -169,6 +169,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/blog/mini-pc-wifi6-bluetooth-wired-network-explainer`, changeFrequency: "monthly", priority: 0.75 },
     { url: `${base}/blog/wb-mc-05-fanless-industrial-mini-pc-serial-ports-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
     { url: `${base}/blog/ks10-rugged-phone-ip68-drop-resistance-explainer`, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${base}/blog/r17-10-1-inch-android-business-tablet-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
   ];
   return urls.map((entry) => ({ ...entry, url: entry.url.endsWith("/") ? entry.url : `${entry.url}/` }));
 }
