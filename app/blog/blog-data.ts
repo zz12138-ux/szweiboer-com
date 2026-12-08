@@ -5260,4 +5260,73 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer Android Tablet product data (R17, WB-TB-04)", "/tablets/wb-tb-04/"],
       ["Weiboer Android Tablet Category", "/tablets"]
     ]
-  },};
+  },
+  "mini-pc-os-choice-windows-linux-buyer-guide": {
+    slug: "mini-pc-os-choice-windows-linux-buyer-guide",
+    title: "Mini PC Operating System: Windows 10 Pro, Windows 11 Pro or Linux Before You Order",
+    description: "How to choose the operating system for an Intel N95, N100 or N150 mini PC program, what to confirm on the sample, and which OEM details to fix before bulk production.",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    intro: "The operating system decides which drivers, management tools and software licences the mini PC program has to support. On Weiboer's N-series mini PC platform (N5 internal code), the listing offers Windows 10 Pro, Windows 11 Pro or Linux. Choosing between them early keeps the sample test, the image build and the bulk order aligned.",
+    sections: [
+      {
+        heading: "Match the OS to the workload",
+        paragraphs: [
+          "The N-series platform is an integrated-graphics mini PC with 12GB LPDDR5 memory and M.2 SATA or NVMe storage up to 2TB. It suits front-desk terminals, office tasks, signage playback and light multi-window work. Heavy design or gaming workloads need a different platform.",
+          "Windows is usually the simpler choice when the software stack is already built for it, such as POS clients, office suites or vendor management tools. Linux suits fixed-function terminals and kiosks where the buyer controls the image and does not need desktop Windows applications."
+        ],
+        bullets: [
+          "Software that must run locally on Windows",
+          "Whether the buyer needs Windows 11 features or hardware support",
+          "Kiosk or signage use that can run on a locked Linux image",
+          "Who maintains the OS image after delivery"
+        ]
+      },
+      {
+        heading: "Windows 10 Pro or Windows 11 Pro",
+        paragraphs: [
+          "Both editions are listed for the platform. Confirm which edition your image and licence plan require, and whether your application has been tested on it. Do not assume a feature or support window that the quotation does not state; confirm it in writing.",
+          "Ask for the exact OS build on the approved sample, the driver set for the Intel graphics and the Intel AX200 Wi-Fi 6 and Bluetooth 5.2 module, and a test of the triple-display output (HDMI x2 and DisplayPort 1.4) under your own workload."
+        ]
+      },
+      {
+        heading: "Linux image and driver checks",
+        paragraphs: [
+          "Linux is listed as an option, but the distribution, kernel version and driver support must be confirmed on the sample before production. Check that the Wi-Fi, Bluetooth, both RJ45 ports, audio and all display outputs work under the exact image you plan to ship.",
+          "Record any items that need a manual step, because a field support team will need that information."
+        ]
+      },
+      {
+        heading: "Sample checks before bulk production",
+        paragraphs: [
+          "Test the sample with the exact OS you will sell. Confirm storage type (SATA or NVMe), memory configuration, power input and the port layout against the approved configuration sheet, then approve the sample in writing before bulk production begins."
+        ],
+        bullets: [
+          "Confirm the OS edition and build on the sample",
+          "Verify storage type and capacity against the configuration sheet",
+          "Test the triple-display output at your target resolution",
+          "Check Wi-Fi 6 and Bluetooth 5.2 with your devices",
+          "Check both RJ45 ports and the USB 3.2 and Type-C ports",
+          "Confirm the power adapter and CE/RoHS documentation for your market"
+        ]
+      }
+    ],
+    faq: [
+      ["Can I choose Windows 10 Pro or Windows 11 Pro on this mini PC?", "The listing shows both editions. Confirm the exact edition, build and licence arrangement with the Weiboer B2B team before ordering."],
+      ["Is Linux supported on the N-series mini PC?", "Linux is listed as an option. Confirm the distribution, kernel and driver support on a sample before committing to production."],
+      ["How much memory and storage does the platform include?", "The listing shows 12GB LPDDR5 4800MHz memory and M.2 2242 SATA or NVMe PCIe 3.0 storage up to 2TB. Confirm the exact configuration for your order."],
+      ["What should I confirm before bulk production?", "Approve the sample configuration in writing, including OS, storage, memory, ports and certifications for your market."]
+    ],
+    links: [
+      ["Intel N95 / N100 / N150 Mini PC platform", "/mini-pcs/wb-mc-02/"],
+      ["Mini PC OEM Picks by Use Case", "/blog/mini-pc-picks-by-use-case/"],
+      ["N100 vs Ryzen Mini PC for Office Use", "/blog/n100-vs-ryzen-mini-pc-office/"],
+      ["Mini PC Ports and Display Output", "/blog/mini-pc-ports-display-output-buyer-guide/"],
+      ["Mini PC RAM and Storage", "/blog/mini-pc-ram-storage-upgrade-guide/"]
+    ],
+    sources: [
+      ["Weiboer Mini PC product data (WB-MC-02, N5)", "/mini-pcs/wb-mc-02/"],
+      ["Weiboer Mini PC Category", "/mini-pcs"]
+    ]
+  },
+};
