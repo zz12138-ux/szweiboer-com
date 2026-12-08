@@ -171,6 +171,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/blog/ks10-rugged-phone-ip68-drop-resistance-explainer`, changeFrequency: "monthly", priority: 0.75 },
     { url: `${base}/blog/r17-10-1-inch-android-business-tablet-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
     { url: `${base}/blog/mini-pc-os-choice-windows-linux-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${base}/blog/mini-projector-keystone-correction-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
   ];
   return urls.map((entry) => ({ ...entry, url: entry.url.endsWith("/") ? entry.url : `${entry.url}/` }));
 }

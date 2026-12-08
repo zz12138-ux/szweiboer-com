@@ -5329,4 +5329,70 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer Mini PC Category", "/mini-pcs"]
     ]
   },
+  "mini-projector-keystone-correction-buyer-guide": {
+    slug: "mini-projector-keystone-correction-buyer-guide",
+    title: "Projector Keystone Correction: What Automatic Correction Fixes and What It Costs in Sharpness",
+    description: "How automatic keystone correction works on Weiboer's HY300 Pro and HY320 mini projectors, when to square the projector instead, and what to confirm on a sample.",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    intro: "Keystone correction is one of the first features buyers look for on a mini projector, because most rooms do not allow a perfectly square placement. Automatic keystone straightens a trapezoid image by resampling the picture, so it fixes the shape but can cost some sharpness. Weiboer's HY300 Pro and HY320 both list automatic keystone, so this guide explains when that is enough and what to check on a sample.",
+    sections: [
+      {
+        heading: "What keystone correction changes",
+        paragraphs: [
+          "When a projector sits above or below the screen, or is tilted, the image becomes a trapezoid. Automatic keystone detects the tilt and reshapes the picture back into a rectangle. The projector itself does not move, so the correction works on the image that the panel already produces.",
+          "Because the image is reshaped, some pixels are stretched or dropped. The visible result is slightly softer text and edges, most noticeable at the corners. Weiboer's HY320 listing and HY300 Pro listing both describe keystone as automatic, and neither lists a sharpness figure for corrected images."
+        ]
+      },
+      {
+        heading: "Square the projector first when you can",
+        paragraphs: [
+          "The sharpest result comes from placing the projector square to the screen, so no correction is needed. Where the room layout does not allow this, use the mounting, rotation or placement options before relying on keystone. The HY320 lists 180-degree free rotation, which helps when the projector must sit to one side of the screen."
+        ],
+        bullets: [
+          "Place the projector at the centre line of the screen where the room allows",
+          "Use rotation or a stand to reduce the tilt before applying correction",
+          "Keep the correction setting moderate, since larger corrections soften more of the image",
+          "Check text and fine detail at the corners, not only the centre"
+        ]
+      },
+      {
+        heading: "Check the listed specs that interact with placement",
+        paragraphs: [
+          "Keystone works together with throw distance and projection size. The HY300 Pro listing shows a 1-2.5m throw distance for a 30-120 inch image. The HY320 listing shows two different throw ranges, 0.8-2m and 1-4m, so the final lens version must be confirmed before you fix the placement drawings.",
+          "Native resolution also matters. The HY300 Pro is listed at 1920 x 1080, while the HY320 is listed at 1280 x 720. A lower native resolution has fewer pixels to spare when the image is reshaped, so corrected text can look softer on the HY320 at the same screen size."
+        ]
+      },
+      {
+        heading: "Sample checks before bulk production",
+        paragraphs: [
+          "Keystone behaviour is easiest to judge on the actual sample, in the room where the product will be used. Set up a tilted position, apply automatic correction and compare the corners and small text against a square placement."
+        ],
+        bullets: [
+          "Measure the maximum tilt the auto correction handles on your sample",
+          "Compare corner sharpness with keystone on and off",
+          "Confirm the projection size and throw range on the exact lens version",
+          "Confirm the rotation and mounting options you will include in packaging"
+        ]
+      }
+    ],
+    faq: [
+      ["Does automatic keystone make the picture worse?", "It can soften the image slightly because the picture is reshaped. A square placement gives the sharpest result, so use correction only where placement cannot be fixed."],
+      ["Do the HY300 Pro and HY320 both have keystone correction?", "Both product listings state automatic keystone. Confirm the correction range and behaviour on the sample you will approve."],
+      ["Why does the HY320 throw distance need confirmation?", "The HY320 listing shows 0.8-2m in one table and 1-4m in another. Confirm the lens version and throw range before you fix the placement or packaging artwork."],
+      ["Should I choose a projector with rotation instead of relying on keystone?", "Rotation and a square placement usually give a sharper image than correction alone. Use both where the room layout needs them."]
+    ],
+    links: [
+      ["Smart mini projector HY300 Pro", "/projectors/wb-pj-01/"],
+      ["HY320 portable Android projector", "/projectors/wb-pj-03/"],
+      ["Projectors", "/projectors/"],
+      ["HY320 Projector Throw Distance: Confirm Screen Size and Room Layout Before You Order", "/blog/hy320-projector-throw-distance-buyer-guide/"],
+      ["How Bright Should a Portable Projector Be?", "/blog/projector-brightness-guide/"]
+    ],
+    sources: [
+      ["Weiboer HY300 Pro projector product data (WB-PJ-01)", "/projectors/wb-pj-01/"],
+      ["Weiboer HY320 projector product data (WB-PJ-03)", "/projectors/wb-pj-03/"],
+      ["Weiboer Projectors Category", "/projectors/"]
+    ]
+  },
 };
