@@ -5395,4 +5395,77 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer Projectors Category", "/projectors/"]
     ]
   },
+  "m6-pocket-projector-380-ansi-720p-buyer-guide": {
+    slug: "m6-pocket-projector-380-ansi-720p-buyer-guide",
+    title: "M6 Pocket Projector: What 380 ANSI Lumens and 720P Native Mean Before You Order",
+    description: "How to read the listed brightness, native resolution, throw range and contrast of Weiboer's M6 pocket projector, and what to confirm on a sample before an OEM order.",
+    published: "2026-12-11",
+    updated: "2026-12-11",
+    intro: "A pocket projector is usually bought for a small room, a gift bundle or a travel entertainment program, and its two headline numbers, brightness and resolution, are easy to misread. Weiboer's M6 pocket projector lists 380 ANSI lumens and a 720P native panel. This guide explains what those values imply for a 32 to 150 inch image and which points to confirm on a sample.",
+    sections: [
+      {
+        heading: "What the M6 listing actually specifies",
+        paragraphs: [
+          "The M6 product page lists a 1280 x 720 native resolution, 380 ANSI lumens, a 32 to 150 inch projection size, a 1.0 to 4.5 m throw distance and a 2000:1 contrast ratio. Light life is listed at 30,000 hours, with a 70 W AC 100 to 240 V power supply and a 1 kg weight.",
+          "The same page lists HDMI 1.4, VGA, AV, USB 2.0, a TF card slot and a 3.5 mm audio output. These are the inputs to confirm against the buyer's source devices before the product is positioned as a home theater or gift item."
+        ]
+      },
+      {
+        heading: "Read 720P as the native panel, not the input",
+        paragraphs: [
+          "Native resolution describes the pixels on the projector's own panel. A projector can accept a higher-resolution signal and still display it at its native size. The M6 is listed as 720P native, so buyers should not expect 1080P detail from the panel itself, and any 4K wording should be treated as supported input until confirmed.",
+          "At large sizes, the same pixel count is spread over more area. Text and fine detail look softer at 120 to 150 inches than at 40 to 60 inches, so the sample check should include small text at the largest size the buyer will sell."
+        ]
+      },
+      {
+        heading: "Match the brightness to the room",
+        paragraphs: [
+          "380 ANSI lumens is the rating to compare against other portable projectors, provided the supplier uses the same measurement method. ANSI lumens do not tell the whole story on their own: image size, ambient light and screen surface all change how bright the picture looks.",
+          "A pocket projector like the M6 suits a darkened bedroom, a dim living room or an evening setup. A room with strong daylight or overhead lights will look washed out at any size, so the room type should be part of the product guidance."
+        ],
+        bullets: [
+          "Darkened room or evening use: the listed brightness is usually the right range to test",
+          "Daytime or bright living room: test with the lights on before approving the spec",
+          "Large screen above 100 inches: check edge brightness and detail, not only the centre",
+          "Outdoor use: control ambient light and set expectations accordingly"
+        ]
+      },
+      {
+        heading: "Throw distance and placement",
+        paragraphs: [
+          "The 1.0 to 4.5 m throw range is wide enough for a table or shelf placement in a small room. The buyer still needs to match the throw distance to the screen size they plan to advertise, because the 32 to 150 inch range is only reached at the ends of that distance.",
+          "Placement affects sharpness as well. A square placement gives the cleanest image, so the packaging and user guide should show a recommended distance for each screen size."
+        ]
+      },
+      {
+        heading: "Sample checks before the production order",
+        paragraphs: [
+          "The listing is a good starting point, but the approved sample should confirm the figures a buyer will test. Measure the brightness method, the resolution of the panel, the focus at the largest size and the port behaviour with the actual cables the buyer will use."
+        ],
+        bullets: [
+          "Confirm the ANSI brightness method and the reading on your sample",
+          "Check text sharpness at the minimum and maximum projection size",
+          "Test every listed port, including the TF card slot and USB 2.0 input",
+          "Confirm the power supply and weight on the final packaged unit",
+          "Approve the logo placement and packaging artwork from a physical sample"
+        ]
+      }
+    ],
+    faq: [
+      ["Is the M6 a 1080P or 4K projector?", "The listing specifies a 720P native panel (1280 x 720). Any higher resolution wording refers to supported input, so confirm the final specification before using it in marketing."],
+      ["How bright is the M6?", "The listing shows 380 ANSI lumens. Confirm the measurement method and check the reading on the sample you plan to approve."],
+      ["What screen size does the M6 support?", "The listed projection range is 32 to 150 inches, with a 1.0 to 4.5 m throw distance. Test the largest size the buyer plans to offer."],
+      ["Can Weiboer add a logo or custom packaging to the M6?", "The M6 listing includes light customization and logo from artwork. Confirm the exact packaging and artwork requirements before sampling."],
+      ["What is the minimum order quantity for the M6?", "The listing shows an MOQ of 1 piece. Confirm pricing and lead time for the configuration you need."]
+    ],
+    links: [
+      ["M6 Pocket Projector (WB-PJ-04)", "/projectors/wb-pj-04/"],
+      ["Smart mini projector HY300 Pro", "/projectors/wb-pj-01/"],
+      ["Projectors", "/projectors/"]
+    ],
+    sources: [
+      ["Weiboer M6 pocket projector product data (WB-PJ-04)", "/projectors/wb-pj-04/"],
+      ["Weiboer Projectors Category", "/projectors/"]
+    ]
+  },
 };
