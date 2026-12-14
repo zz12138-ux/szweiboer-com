@@ -27,3 +27,9 @@ test("excludes analytics and system routes", () => {
   assert.equal(shouldTrackTrafficPath("/track/event/whatsapp-nav/"), false);
   assert.equal(shouldTrackTrafficPath("/whatsapp-stats/"), false);
 });
+
+test("keeps paid Google visits distinct from other Google referrals", () => {
+  assert.equal(classifyTrafficSource("", "google", "cpc").sourceLabel, "Google Ads");
+  assert.equal(classifyTrafficSource("google.com", "", "organic").sourceLabel, "Google");
+  assert.equal(classifyTrafficSource("", "linkedin", "cpc").sourceLabel, "LinkedIn");
+});

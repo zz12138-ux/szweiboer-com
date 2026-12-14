@@ -11,6 +11,7 @@ type Payload = {
   requirements?: unknown;
   pagePath?: unknown;
   website?: unknown;
+  entry?: unknown;
 };
 
 const clean = (value: unknown, max = 2000) => {
@@ -55,13 +56,19 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     const cf = request.cf as { country?: unknown } | undefined;
     const country = typeof cf?.country === "string" ? cf.country.slice(0, 8) : "";
 
+    const entry = Array.isArray(body.entry) ? body.entry : [];
+    const fields = ["landing", "source", "medium", "campaign", "term", "content"];
+    const attribution = fields.flatMap((key, i) => {
+      const value = clean(entry[i], i === 0 ? 180 : 80);
+      return /^[a-z0-9_./ +~-]+$/i.test(value) ? [key + "=" + value] : [];
+    });
     const id = crypto.randomUUID();
     await env.DB.prepare(
       `INSERT INTO inquiries (id, status, source, name, company, email, country, interested_products, estimated_quantity, message)
        VALUES (?, 'new', ?, ?, ?, ?, ?, ?, ?, ?)`,
     ).bind(
       id,
-      `website-form:${pagePath}`,
+      [`website-form:${pagePath}`, ...attribution].join(" | "),
       name,
       company || null,
       email,

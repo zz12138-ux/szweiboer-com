@@ -1,0 +1,14 @@
+.wbBulk{max-width:1180px;margin:auto;padding:120px 5% 44px;color:#102a46;font:17px/1.6 Arial,sans-serif}
+.wbBulk header,.wbPair{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px}
+.wbBulk img{display:block;width:100%;max-height:400px;object-fit:contain;border-radius:22px;background:#fff}
+.wbBulk :is(h1,h2,h3){letter-spacing:-.035em;line-height:1.09;margin:16px 0}
+.wbBulk h1{font-size:clamp(40px,5vw,70px)}
+.wbBulk h2{font-size:clamp(28px,3vw,42px)}
+.wbBulk h3{font-size:23px}
+.wbBulk p{color:#42586f;max-width:78ch;margin:14px 0 20px}
+.wbBulk strong{font-size:12px;letter-spacing:.1em;color:#085eb7}
+.wbBulk a{color:#075aaa;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.wbBulk section{border-top:1px solid #c9d7e6;margin-top:40px;padding-top:34px;scroll-margin-top:80px}
+.wbPair{align-items:stretch}
+.wbPair article{background:white;border-radius:18px;padding:22px}
+@media(max-width:760px){.wbBulk header,.wbPair{grid-template-columns:1fr}.wbBulk{padding-top:96px}.wbBulk img{max-height:250px}}

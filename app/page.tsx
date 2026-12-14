@@ -1,6 +1,7 @@
 "use client";
 
-import { pingVirtualPage } from "./components/AnalyticsEvents";
+import { SourceChoice, entryForQuote } from "./components/QuoteSource";
+import { quoteSaved } from "./components/AnalyticsEvents";
 import { FormEvent, useState } from "react";
 import "./product-section.css";
 import "./oem-section.css";
@@ -94,6 +95,7 @@ export default function Home() {
   const [quoteRef, setQuoteRef] = useState("");
   const submitEmailQuote = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (quoteState === "sending") return;
     const form = event.currentTarget;
     const data = new FormData(form);
     setQuoteState("sending");
@@ -102,6 +104,7 @@ export default function Home() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          entry: entryForQuote(data),
           website: data.get("website") ?? "",
           name: data.get("name") ?? "",
           company: data.get("company") ?? "",
@@ -114,7 +117,7 @@ export default function Home() {
       });
       const result = (await response.json()) as { ok?: boolean; reference?: string; error?: string };
       if (!response.ok || !result.ok) throw new Error(result.error || "Submission failed.");
-      if (result.reference && result.reference !== "WB-RECEIVED") pingVirtualPage("/track/event/inquiry-success/");
+      quoteSaved(result.reference);
       setQuoteRef(result.reference ?? "");
       setQuoteState("sent");
       form.reset();
@@ -250,6 +253,7 @@ export default function Home() {
           <label><span>Product category</span><select name="product" required defaultValue=""><option value="" disabled>Select a product</option>{products.map(p => <option key={p.name}>{p.name}</option>)}<option>Other electronics</option></select></label>
           <label><span>Estimated quantity (optional)</span><input name="quantity" type="text" inputMode="numeric" placeholder="e.g. 100 pcs" /></label>
           <label className="full"><span>Customization &amp; project requirements</span><textarea name="requirements" rows={5} required placeholder="e.g. 15.6-inch laptops, 16 GB RAM, 512 GB SSD, US keyboard, custom logo, delivery to Mexico." /></label>
+          <SourceChoice />
           <button type="submit" disabled={quoteState === "sending"}>{quoteState === "sending" ? "Sending…" : "Request My Quote"}</button>
           {quoteState === "sent" ? (
             <p className="emailQuoteNote">Received{quoteRef ? ` (${quoteRef})` : ""} — our B2B team will reply to your business email within one working day. Need it faster? <a href={whatsapp} target="_blank" rel="noreferrer">Chat on WhatsApp</a>.</p>
