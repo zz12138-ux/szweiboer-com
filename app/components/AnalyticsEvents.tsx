@@ -136,7 +136,7 @@ function recordWhatsAppClick(eventKey: string, trigger: HTMLElement) {
   }).catch(() => {});
 }
 
-function pingVirtualPage(url: string) {
+export function pingVirtualPage(url: string) {
   try {
     const target = new URL(url, window.location.origin);
     const frame = document.createElement("iframe");
