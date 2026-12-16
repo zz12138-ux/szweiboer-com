@@ -1,5 +1,7 @@
 "use client";
 
+import { SourceChoice, entryForQuote } from "./components/QuoteSource";
+import { quoteSaved } from "./components/AnalyticsEvents";
 import { FormEvent, useState } from "react";
 import "./product-section.css";
 import "./oem-section.css";
@@ -93,6 +95,7 @@ export default function Home() {
   const [quoteRef, setQuoteRef] = useState("");
   const submitEmailQuote = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (quoteState === "sending") return;
     const form = event.currentTarget;
     const data = new FormData(form);
     setQuoteState("sending");
@@ -101,6 +104,8 @@ export default function Home() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          entry: entryForQuote(data),
+          website: data.get("website") ?? "",
           name: data.get("name") ?? "",
           company: data.get("company") ?? "",
           email: data.get("email") ?? "",
@@ -112,6 +117,7 @@ export default function Home() {
       });
       const result = (await response.json()) as { ok?: boolean; reference?: string; error?: string };
       if (!response.ok || !result.ok) throw new Error(result.error || "Submission failed.");
+      quoteSaved(result.reference);
       setQuoteRef(result.reference ?? "");
       setQuoteState("sent");
       form.reset();
@@ -130,14 +136,14 @@ export default function Home() {
     <section id="top" className="hero heroVideoHero">
       <div className="heroPhoto heroVideoMedia" aria-label="Weiboer factory and electronics production">
         <video className="heroVideo" autoPlay muted loop playsInline preload="metadata" poster="/weiboer-hero-video-poster-v136.webp" aria-hidden="true" tabIndex={-1}>
-          <source src="/weiboer-hero-video-v136.mp4" type="video/mp4" />
+          <source src="/weiboer-hero-video-v136.mp4" type="video/mp4" media="(min-width: 901px) and (prefers-reduced-motion: no-preference)" />
         </video>
       </div>
       <div className="heroPanel">
         <p className="eyebrow">WEIBOER · SHENZHEN, CHINA</p>
         <h1 className="heroTitleV145">Low-MOQ OEM/ODM<br />Consumer Electronics<br /><span>Built for Your Brand.</span></h1>
-        <p className="heroLead">Weiboer is a trusted electronics manufacturing partner delivering reliable quality, flexible solutions, and on-time delivery to help your business grow.</p>
-        <div className="heroActions"><a href="#email-quote" className="primary">Get factory quotation <b>↗</b></a><a href={whatsapp} target="_blank" rel="noreferrer" className="whatsapp">Chat on WhatsApp <b>↗</b></a></div>
+        <p className="heroLead">Source laptops, tablets and mini PCs from Shenzhen. Choose your specs, add your logo and request a sample before placing a bulk order.</p>
+        <div className="heroActions"><a href="#email-quote" className="primary">Request a Quote <b>↗</b></a><a href={whatsapp} target="_blank" rel="noreferrer" className="whatsapp">Chat on WhatsApp <b>↗</b></a></div>
         <div className="heroStats" aria-label="Weiboer capabilities"><div><strong>15+</strong><span>Years manufacturing experience</span></div><div><strong>20,000+ m²</strong><span>Modern production base</span></div><div><strong>500+</strong><span>Skilled employees</span></div><div><strong>ISO 9001</strong><span>Quality management certified</span></div></div>
       </div>
     </section>
@@ -177,7 +183,7 @@ export default function Home() {
 
     <section id="products" className="products">
       <div className="sectionHead"><div><p className="eyebrow ink">PRODUCT CATEGORIES</p><h2>Start with a platform.<br /><span>Make it your own.</span></h2></div><div className="sectionHeadLinks"><a href="/dual-screen-laptop-oem" className="textLink">Dual-screen OEM platforms <b>↗</b></a><a href="#quote" className="textLink">Need a custom shortlist <b>↗</b></a></div></div>
-      <div className="productGrid">{products.map(p => { const hasCatalog = p.link === "/laptops" || p.link === "/mini-pcs" || p.link === "/industrial-equipment"; return <article className="productCard" key={p.name}><div className={`productImage ${p.visual}`}><img src={p.image} alt={p.name} width="1000" height="1000" loading="lazy" decoding="async" /></div><div className="productInfo"><p>{p.number} / PRODUCT CATEGORY</p><h3>{p.name}</h3><h4>{p.title}</h4><span>{p.text}</span><em>OEM / ODM customization available</em><a href={p.link}>{hasCatalog ? `Explore ${p.name.toLowerCase()}` : "Request specifications"} <b>↗</b></a></div></article>; })}</div>
+      <div className="productGrid">{products.map(p => { return <article className="productCard" key={p.name}><div className={`productImage ${p.visual}`}><img src={p.image} alt={p.name} width="1000" height="1000" loading="lazy" decoding="async" /></div><div className="productInfo"><p>{p.number} / PRODUCT CATEGORY</p><h3>{p.name}</h3><h4>{p.title}</h4><span>{p.text}</span><em>OEM / ODM customization available</em><a href={p.link}>View {p.name} <b>↗</b></a></div></article>; })}</div>
     </section>
 
     <section id="about" className="factory factoryShowcase" aria-label="About Weiboer and factory capabilities">
@@ -242,18 +248,19 @@ export default function Home() {
         <form className="emailQuoteForm" onSubmit={submitEmailQuote}>
           <label style={{ position: "absolute", left: "-9999px", width: 1, height: 1, overflow: "hidden" }} aria-hidden="true"><span>Website</span><input name="website" type="text" tabIndex={-1} autoComplete="off" /></label>
           <label><span>Your name</span><input name="name" type="text" autoComplete="name" required placeholder="John Smith" /></label>
-          <label><span>Company</span><input name="company" type="text" autoComplete="organization" required placeholder="Company name" /></label>
+          <label><span>Company (optional)</span><input name="company" type="text" autoComplete="organization" placeholder="Company name" /></label>
           <label><span>Business email</span><input name="email" type="email" autoComplete="email" required placeholder="name@company.com" /></label>
-          <label><span>Product category</span><select name="product" defaultValue="Laptops"><option>Laptops</option><option>Android Tablets</option><option>LED Projectors</option><option>Portable Monitors</option><option>Gaming Laptops</option><option>Mini PCs</option><option>Phones</option><option>All-in-One PCs</option><option>Industrial equipment</option><option>Other electronics</option></select></label>
-          <label><span>Estimated quantity</span><input name="quantity" type="text" inputMode="numeric" placeholder="e.g. 100 pcs" /></label>
-          <label className="full"><span>Customization &amp; project requirements</span><textarea name="requirements" rows={5} required placeholder="Specifications, logo, packaging, destination market and any other requirements..." /></label>
-          <button type="submit" disabled={quoteState === "sending"}>{quoteState === "sending" ? "Sending…" : "Send Inquiry to B2B Team"}</button>
+          <label><span>Product category</span><select name="product" required defaultValue=""><option value="" disabled>Select a product</option>{products.map(p => <option key={p.name}>{p.name}</option>)}<option>Other electronics</option></select></label>
+          <label><span>Estimated quantity (optional)</span><input name="quantity" type="text" inputMode="numeric" placeholder="e.g. 100 pcs" /></label>
+          <label className="full"><span>Customization &amp; project requirements</span><textarea name="requirements" rows={5} required placeholder="e.g. 15.6-inch laptops, 16 GB RAM, 512 GB SSD, US keyboard, custom logo, delivery to Mexico." /></label>
+          <SourceChoice />
+          <button type="submit" disabled={quoteState === "sending"}>{quoteState === "sending" ? "Sending…" : "Request My Quote"}</button>
           {quoteState === "sent" ? (
             <p className="emailQuoteNote">Received{quoteRef ? ` (${quoteRef})` : ""} — our B2B team will reply to your business email within one working day. Need it faster? <a href={whatsapp} target="_blank" rel="noreferrer">Chat on WhatsApp</a>.</p>
           ) : quoteState === "error" ? (
             <p className="emailQuoteNote">Submission failed. Please retry, or reach us via <a href={whatsapp} target="_blank" rel="noreferrer">WhatsApp</a> or <a href="mailto:jack@szweiboer.com">jack@szweiboer.com</a>.</p>
           ) : (
-            <p className="emailQuoteNote">Your requirements go straight to our B2B team; we reply by email within one working day.</p>
+            <p className="emailQuoteNote">Your requirements go straight to our B2B team. We reply by email within one working day.</p>
           )}
         </form>
       </div>

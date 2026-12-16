@@ -38,7 +38,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     const utmSource = text(body.utmSource, "", 100) || null;
     const utmMedium = text(body.utmMedium, "", 100) || null;
     const utmCampaign = text(body.utmCampaign, "", 160) || null;
-    const attribution = classifyTrafficSource(referrerHost, utmSource);
+    const attribution = classifyTrafficSource(referrerHost, utmSource, utmMedium);
 
     await env.DB.prepare(
       `INSERT OR IGNORE INTO traffic_visits

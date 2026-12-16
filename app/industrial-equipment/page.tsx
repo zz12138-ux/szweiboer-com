@@ -32,7 +32,7 @@ export default function IndustrialEquipmentPage() {
     <section className="laptopHero">
       <p>INDUSTRIAL EQUIPMENT / B2B PRODUCT CATALOG</p>
       <h1>Industrial equipment.<br /><em>Ready for your brief.</em></h1>
-      <span>Browse our rugged handheld models below. Industrial tablets and laptops are also in scope for project inquiries. The hero device is an illustrative category visual, not a listed model.</span>
+      <span>Browse our rugged handheld models below. Industrial tablets and laptops are also in scope for project inquiries.</span>
     </section>
     <section className="customBar"><b>RUGGED HANDHELDS</b><b>CONFIGURATION CHECK</b><b>BRANDING OPTIONS</b><b>PROJECT INQUIRIES</b></section>
     <section className="laptopCatalog industrialProducts" id="industrial-products" aria-labelledby="industrial-products-title">
@@ -53,7 +53,7 @@ export default function IndustrialEquipmentPage() {
           </div>
         </article>;
       })}</div>
-      <p className="industrialCollectionNote">For industrial tablets and laptops, send a project brief. No tablet or laptop SKU is represented by the illustrative category images above.</p>
+      <figure className="industrialCollectionNote"><img src="/assets/images/industrial-equipment-pda.webp" alt="Industrial handheld concept" width="112" height="112" loading="lazy" style={{objectFit:"contain",margin:"0 auto"}} /><figcaption><strong>Concept image only.</strong> This is an illustrative category visual, not a listed model. For industrial tablets or laptops, send us your project requirements.</figcaption></figure>
     </section>
     <CategorySeoContent category="industrial" />
     <section className="catalogCta" data-track-scope="industrial-catalog"><p>CAN&apos;T FIND THE EXACT CONFIGURATION?</p><h2>Tell us your target.<br/><span>We will match the platform.</span></h2><a href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a></section>

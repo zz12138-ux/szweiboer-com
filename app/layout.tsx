@@ -1,3 +1,4 @@
+import CatalogQuote from "./components/CatalogQuote";
 import type { Metadata } from "next";
 import "./globals.css";
 import AnalyticsEvents from "./components/AnalyticsEvents";
@@ -39,6 +40,7 @@ export default function RootLayout({
       <body>
         {children}
         <JsonLd data={organizationJsonLd()} />
+        <CatalogQuote />
         <AnalyticsEvents />
       </body>
     </html>

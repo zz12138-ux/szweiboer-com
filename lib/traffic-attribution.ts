@@ -14,7 +14,7 @@ export function shouldTrackTrafficPath(pathname: string) {
   return !EXCLUDED_PATH_PREFIXES.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`));
 }
 
-export function classifyTrafficSource(referrerHost?: string | null, utmSource?: string | null): TrafficAttribution {
+export function classifyTrafficSource(referrerHost?: string | null, utmSource?: string | null, medium?: string | null): TrafficAttribution {
   const source = normalize(utmSource);
   const host = normalize(referrerHost).replace(/^www\./, "");
   const candidate = source || host;
@@ -27,6 +27,7 @@ export function classifyTrafficSource(referrerHost?: string | null, utmSource?: 
   if (includesAny(candidate, ["copilot", "bingchat"])) return { sourceType: "ai", sourceLabel: "AI - Copilot" };
   if (candidate.includes("claude")) return { sourceType: "ai", sourceLabel: "AI - Claude" };
 
+  if (candidate.includes("google") && /^(cpc|ppc|paid|paidsearch|paid_search)$/i.test(normalize(medium))) return { sourceType: "search", sourceLabel: "Google Ads" };
   if (candidate.includes("google")) return { sourceType: "search", sourceLabel: "Google" };
   if (candidate.includes("bing")) return { sourceType: "search", sourceLabel: "Bing" };
   if (candidate.includes("duckduckgo")) return { sourceType: "search", sourceLabel: "DuckDuckGo" };

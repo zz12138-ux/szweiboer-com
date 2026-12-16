@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const urls: MetadataRoute.Sitemap = [
     { url: base, changeFrequency: "weekly", priority: 1 },
     { url: `${base}/laptops`, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${base}/laptops/fd16`, changeFrequency: "monthly", priority: 0.85 },
+    { url: `${base}/wholesale-laptops`, changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/dual-screen-laptop-oem`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/laptops/wb-lt-02`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/laptops/wb-lt-03`, changeFrequency: "monthly", priority: 0.8 },

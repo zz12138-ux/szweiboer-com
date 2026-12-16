@@ -13,6 +13,8 @@ export default function PrivacyPage() {
       <p>We use anonymous website analytics to understand which referral channels and landing pages are useful to business buyers, and which WhatsApp buttons they use. This measurement records website activity, not messages sent inside WhatsApp.</p>
       <h2>What we store</h2>
       <p>On the first page of a browser session, the website stores a randomly generated browser identifier, a temporary session identifier, the landing-page path, the referring hostname when available, and selected campaign fields such as UTM source, medium and campaign. When a visitor clicks a WhatsApp button, we also store the page path, product code when available, button location and click time.</p>
+      <h2>Optional inquiry attribution</h2>
+      <p>We keep the first landing path and campaign labels in session storage. If you select the optional checkbox, we include them with your contact details in the sales inquiry. These may include the referring host, source, medium, campaign, term and content. We do not attach advertising click IDs. You can request a quote without sharing these labels.</p>
       <h2>What we do not store</h2>
       <p>We do not use this analytics feature to collect a visitor&apos;s name, email address, phone number, WhatsApp account, message content or IP address. We do not store the full referring URL or unrelated query-string parameters.</p>
       <h2>Traffic-source limits</h2>

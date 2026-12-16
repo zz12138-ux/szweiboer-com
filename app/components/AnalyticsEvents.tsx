@@ -1,5 +1,7 @@
 "use client";
 
+import { rememberEntry } from "./QuoteSource";
+import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { shouldTrackTrafficPath } from "../../lib/traffic-attribution";
 
@@ -90,6 +92,7 @@ function resolveProductCode(trigger: HTMLElement) {
 
 function recordTrafficVisit() {
   if (!shouldTrackTrafficPath(window.location.pathname)) return;
+  rememberEntry();
   const visitorId = getStoredId(window.localStorage, VISITOR_STORAGE_KEY);
   const sessionId = getStoredId(window.sessionStorage, SESSION_STORAGE_KEY);
   try {
@@ -100,6 +103,7 @@ function recordTrafficVisit() {
   }
 
   const params = new URLSearchParams(window.location.search);
+  const paid = ["gclid","gbraid","wbraid"].some(k => params.has(k));
   let referrerHost = "";
   try {
     if (document.referrer) referrerHost = new URL(document.referrer).hostname;
@@ -116,8 +120,8 @@ function recordTrafficVisit() {
       sessionId,
       landingPath: window.location.pathname,
       referrerHost,
-      utmSource: params.get("utm_source"),
-      utmMedium: params.get("utm_medium"),
+      utmSource: params.get("utm_source") || (paid ? "google" : null),
+      utmMedium: params.get("utm_medium") || (paid ? "cpc" : null),
       utmCampaign: params.get("utm_campaign"),
     }),
     keepalive: true,
@@ -136,7 +140,7 @@ function recordWhatsAppClick(eventKey: string, trigger: HTMLElement) {
   }).catch(() => {});
 }
 
-function pingVirtualPage(url: string) {
+export function pingVirtualPage(url: string) {
   try {
     const target = new URL(url, window.location.origin);
     const frame = document.createElement("iframe");
@@ -157,17 +161,41 @@ function pingVirtualPage(url: string) {
   }
 }
 
+const recorded = new Set<string>();
+function measure(event: string) {
+  const w = window as Window & { dataLayer?: object[] };
+  try { (w.dataLayer ??= []).push({ event, page_path: location.pathname }); } catch { /* Keep forms usable. */ }
+}
+export function quoteSaved(reference?: string) {
+  if (!reference || reference === "WB-RECEIVED" || recorded.has(reference)) return;
+  recorded.add(reference);
+  pingVirtualPage("/track/event/inquiry-success/");
+  measure("generate_lead");
+}
+
 export default function AnalyticsEvents() {
+  const path = usePathname();
   useEffect(() => {
     recordTrafficVisit();
 
+    const started = new WeakSet<HTMLFormElement>();
+    const begin = (e: Event) => {
+      const form = (e.target as HTMLElement)?.closest("form");
+      if (form?.matches(".emailQuoteForm,.dualOemFormBox,.wbProductForm") && !started.has(form)) {
+        started.add(form);
+        measure("begin_inquiry");
+      }
+    };
+    if (document.querySelector(".wbContact") && location.pathname.split("/").filter(Boolean).length > 1 && !location.pathname.endsWith("/dual-screen/")) measure("view_product");
+    document.addEventListener("input", begin, true);
     const handleClick = (event: MouseEvent) => {
       const trigger = (event.target as HTMLElement | null)?.closest("a, button") as HTMLElement | null;
-      if (!trigger) return;
+      if (!trigger || !/^https:\/\/(?:api\.whatsapp\.com|wa\.me)\//i.test(trigger.getAttribute("href") || "")) return;
       for (const resolver of RESOLVERS) {
         const url = resolver(trigger);
         if (url) {
           const eventKey = url.replace(/^\/track\/event\//, "").replace(/\/$/, "");
+          measure("click_whatsapp");
           recordWhatsAppClick(eventKey, trigger);
           pingVirtualPage(url);
           return;
@@ -176,17 +204,18 @@ export default function AnalyticsEvents() {
     };
     const handleSubmit = (event: SubmitEvent) => {
       const form = event.target as HTMLFormElement | null;
-      if (form && form.classList.contains("emailQuoteForm")) {
+      if (form && form.matches(".emailQuoteForm,.dualOemFormBox,.wbProductForm")) {
         pingVirtualPage("/track/event/inquiry-submit/");
       }
     };
     document.addEventListener("click", handleClick, true);
     document.addEventListener("submit", handleSubmit, true);
     return () => {
+      document.removeEventListener("input", begin, true);
       document.removeEventListener("click", handleClick, true);
       document.removeEventListener("submit", handleSubmit, true);
     };
-  }, []);
+  }, [path]);
 
   return null;
 }
