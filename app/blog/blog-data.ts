@@ -5468,4 +5468,100 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer Projectors Category", "/projectors/"]
     ]
   },
+  "rugged-handheld-picks-by-field-task": {
+    slug: "rugged-handheld-picks-by-field-task",
+    title: "Rugged Handheld Picks by Field Task: Keypad, Scanner or Rugged Phone",
+    description: "How to choose between Weiboer's rugged phone, scanner handheld and keypad PDA listings for picking, delivery, inspection and patrol work, and which specs to confirm on a sample.",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    intro: "Weiboer lists seven rugged devices, and three different device classes sit inside that list: 6.8-inch phones, scanner handhelds between 5.5 and 6.5 inches, and one keypad PDA. The right starting point is the task the device performs during a shift, not the largest battery or the highest model number. This guide maps common field tasks to the listings and separates what each page states from what still has to be confirmed.",
+    sections: [
+      {
+        heading: "Start with the device class, not the model number",
+        paragraphs: [
+          "The industrial catalog mixes device classes that look similar in photos but behave differently in use. A 6.8-inch rugged phone is primarily a communication device that can also scan with its camera. An industrial handheld adds a dedicated scan engine, a physical trigger and accessory docks. A keypad PDA replaces the on-screen keyboard with hardware keys for high-volume numeric or code entry.",
+          "Reading the class first removes most of the comparison work. Once the task is fixed, the shortlist usually collapses to one or two models, and the remaining questions are configuration questions rather than product questions."
+        ],
+        bullets: [
+          "Delivery, driver and patrol work: phone class, KS-20 or KS-10",
+          "Warehouse picking, stocktake and asset tagging: handheld with a scan engine, KP-68, KP-26 or KP-58",
+          "Cold-store, glove or wet-hand data entry: KP-36 keypad",
+          "Mixed field pilot with light scanning: KP-18, with the selected options confirmed first"
+        ]
+      },
+      {
+        heading: "Rugged phones: KS-20 and KS-10",
+        paragraphs: [
+          "Both phones are listed at 6.8 inches with a 2048 x 1020 display, 6 GB RAM and 128 GB storage. KS-20 is listed with a 9600mAh battery and 66W charging, with Android 12 or Android 13 depending on the version. KS-10 is listed with 6200mAh on the 5G version and 9600mAh on the 4G version, both at 66W, with Android 13 on 5G and Android 12 on 4G.",
+          "IP68 is listed for both, and the processor codes are published: MT6877 on the KS-10 5G version and MT6789 on its 4G version. The catalog page also records that camera values conflict between listing sections, so the approved sample should settle that before a camera-led claim goes into marketing copy."
+        ],
+        bullets: [
+          "Fix the 4G or 5G version before quoting, because battery, Android version and chipset change with it",
+          "Request model-specific IP68 test documentation instead of relying on the rating label alone",
+          "Treat camera scanning as a workflow decision, not a replacement for a scan engine"
+        ]
+      },
+      {
+        heading: "Scanner handhelds: KP-68, KP-26, KP-58 and KP-18",
+        paragraphs: [
+          "KP-68 is the largest handheld in the line at 6.5 inches and 720 x 1600, listed with 4, 6 or 8 GB RAM, 64, 128 or 256 GB storage, Android 13 or 14, a 5500mAh battery with 66W charging, and a CM60 scanner named in the supplier title. That combination suits picking and stocktake work where the screen has to show a task list, not only a barcode.",
+          "KP-26 is listed at 6.2 inches, 720 x 1520 IPS, with Android 12, 4 or 6 GB RAM and the same 64, 128 or 256 GB storage ladder. IP67 appears in the supplier title and CM60 is named in the scanner field. The page records two processor codes, MT6762 and MT6877, without a reliable mapping to a variant, so the chipset has to be fixed in writing before an order.",
+          "KP-58 is the compact option at 5.5 inches with Android 14 listed. Its battery is mentioned as 5000mAh and its scanner as T20 in the supplier title. The artwork shows a dock and an NFC zone on the rear panel, which is exactly why dock inclusion and NFC have to be confirmed for the quoted configuration.",
+          "KP-18 is listed with Android 12 and 4G LTE shown in the artwork, with NFC mentioned in the supplier title. Processor, memory, battery and protection are not confirmed in the accessible supplier specifications, so it works as an RFQ starting point rather than a fixed specification."
+        ]
+      },
+      {
+        heading: "Keypad or touch: what KP-36 changes",
+        paragraphs: [
+          "KP-36 is the only keypad model in the catalog. Android 14 and 4G appear in the listing, with a removable 5000mAh battery mentioned in the supplier title and configuration-dependent scanner options shown in the source artwork.",
+          "A hardware keypad earns its place when operators type quantities, bin codes or plate numbers in gloves, in rain or with one hand. The trade-off is screen area, so the workflow should be tested with the buyer's own form and scanning sequence. The product pictures also include a docking illustration, which is not a promise that a dock is supplied."
+        ]
+      },
+      {
+        heading: "Match the listed battery to a shift",
+        paragraphs: [
+          "The published capacities are 9600mAh on KS-20, 6200mAh on the KS-10 5G version and 9600mAh on its 4G version, 5500mAh on KP-68, and 5000mAh mentioned for KP-58 and the removable KP-36 pack. KP-26 does not publish a battery capacity in the accessible specifications.",
+          "These are listing values, not measured runtime. Runtime depends on scan frequency, screen brightness, radio use and the application, so a shift-length test on the real workflow is the only reliable check. Where a removable pack is listed, spare-battery rotation can become part of the deployment plan."
+        ],
+        bullets: [
+          "Ask for a measured runtime using the buyer's app and scan rate",
+          "Confirm the charger and cradle that come with the exact configuration",
+          "Plan spare batteries or charging points for multi-shift sites"
+        ]
+      },
+      {
+        heading: "What to confirm before the production order",
+        paragraphs: [
+          "Every listing in this line publishes a mix of confirmed fields and fields that still need supplier confirmation. Turning those into a written configuration sheet before pricing keeps the comparison fair across suppliers."
+        ],
+        bullets: [
+          "Scanner module on the quoted configuration, since CM60 or T20 wording is not a fixed commitment",
+          "Processor and memory variant, especially where the page shows two chipset codes",
+          "Android version and the software build that will actually ship",
+          "IP67 or IP68 test documentation for the specific model",
+          "Dock, cradle and accessory list, because artwork can show a dock that is not included",
+          "Battery runtime on the buyer's own application and scan rate",
+          "Logo, packaging and language requirements for a private-label version"
+        ]
+      }
+    ],
+    faq: [
+      ["Which rugged device should I start with for warehouse picking?", "KP-68 or KP-26, because both list a scan engine and a screen in the 6-inch class. Confirm the scanner module, chipset and memory variant for the quoted configuration before comparing prices."],
+      ["Can a rugged phone replace a handheld scanner?", "KS-20 and KS-10 are phones with IP68 listed, so camera scanning is possible. A dedicated scan engine is a different workflow tool, and the choice should follow scan volume, speed and how the application expects input."],
+      ["Is IP68 guaranteed on the phones?", "IP68 is listed in the catalog data. Ask for model-specific test documentation, because the rating applies to the tested configuration and not automatically to every accessory or battery option."],
+      ["Which model has a removable battery?", "KP-36 is listed with a removable 5000mAh battery mentioned in the supplier title. Confirm the pack, charger and spare-battery supply for the configuration you order."],
+      ["Why do processor specifications differ between pages?", "Supplier pages publish more than one chipset code for several models. The final processor and memory should be written into the order confirmation, then verified on the approved sample."]
+    ],
+    links: [
+      ["Industrial Equipment", "/industrial-equipment/"],
+      ["KP-68 Rugged Mobile Computer", "/industrial-equipment/kp-68/"],
+      ["KP-26 Industrial Handheld", "/industrial-equipment/kp-26/"],
+      ["KP-36 Keypad Industrial PDA", "/industrial-equipment/kp-36/"],
+      ["KS-20 Rugged Smartphone", "/industrial-equipment/ks-20/"]
+    ],
+    sources: [
+      ["Weiboer KS-20 rugged smartphone specification", "/industrial-equipment/ks-20/"],
+      ["Weiboer KP-68 rugged mobile computer specification", "/industrial-equipment/kp-68/"]
+    ]
+  },
 };
