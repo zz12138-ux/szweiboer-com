@@ -5564,4 +5564,80 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer KP-68 rugged mobile computer specification", "/industrial-equipment/kp-68/"]
     ]
   },
+  "dual-screen-laptop-what-to-confirm-buyer-guide": {
+    slug: "dual-screen-laptop-what-to-confirm-buyer-guide",
+    title: "Dual-Screen Laptops: What to Confirm Before You Order the FD16 or DS16",
+    description: "How to read the display, memory, port and wireless lines on Weiboer's FD16 and DS16 dual-screen laptop listings, and what to confirm on a sample before bulk production.",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    intro: "A second screen changes how a laptop is used, but it also adds questions a single-screen spec sheet does not answer: how the displays are sized, whether the secondary screen is touch, how it appears to Windows, and which ports and wireless parts are actually fixed. Weiboer's dual-screen listings publish some of these details clearly and leave others to confirmation. This guide shows how to read both kinds of line before you ask for a sample.",
+    sections: [
+      {
+        heading: "Start with the display layout your workflow needs",
+        paragraphs: [
+          "The FD16 listing describes two 16-inch touch displays with IPS panels at 1920 x 1200 and a 65Hz refresh rate. The DS16 listing describes a 16.1-inch IPS main display at 1920 x 1200 with a 14-inch secondary screen. The two platforms are therefore not interchangeable: matching screen sizes suit side-by-side work, while a smaller secondary screen suits reference material, chat or control panels.",
+          "Ask the supplier how the second display is driven and whether it is extended, mirrored or used as a dedicated panel. The listing does not settle this, so write the expected display mode into the sample brief."
+        ],
+        bullets: [
+          "Confirm panel size, resolution and refresh rate on the approved sample for each screen",
+          "Decide whether both screens need touch input or only the main display",
+          "Check that the secondary screen wakes from sleep correctly in your Windows build"
+        ]
+      },
+      {
+        heading: "Read the processor and memory lines as a configuration, not a single model",
+        paragraphs: [
+          "The FD16 listing names an Intel Core i5-12450H with integrated Intel UHD Graphics, and DDR4 memory options of 8GB, 16GB, 32GB and 64GB. Storage is shown as an M.2 SSD with capacity options that still need final confirmation.",
+          "For a dual-screen unit that runs several windows and a second display at once, memory capacity usually matters more than a small change in storage. Fix the memory size and storage type in the order confirmation so that each unit in a fleet matches."
+        ],
+        bullets: [
+          "Write the exact memory size and SSD capacity into the quote",
+          "Confirm the Windows edition: the FD16 listing offers Windows 10 or Windows 11 Pro",
+          "Ask for the same configuration on every sample unit you test"
+        ]
+      },
+      {
+        heading: "Check ports, wireless and battery before you design the workstation",
+        paragraphs: [
+          "The FD16 listing shows three USB 3.0 ports, a Type-C port and HDMI, with Wi-Fi and Bluetooth 4.2 named in the wireless line. The battery is listed as 7.4V / 3800mAh. These are the fields to compare against your peripherals, docking setup and power plan.",
+          "If the unit will be used with external monitors, docks or a wired network, confirm the port set on the sample rather than assuming it matches another model in the same family."
+        ],
+        bullets: [
+          "List every peripheral and its connector before choosing a model",
+          "Confirm the battery runtime under your own application load and display setting",
+          "Confirm the wireless module on the approved configuration"
+        ]
+      },
+      {
+        heading: "What to confirm before the production order",
+        paragraphs: [
+          "Dual-screen units involve more configuration points than a standard laptop, so a written configuration sheet is the most reliable record. The FD16 listing names the English keyboard and a 1-year warranty; the warranty terms, keyboard language and packaging should be confirmed in writing for your order.",
+          "Sample orders can start from 1 pc on the catalog platform. Confirm the bulk MOQ, configuration and lead time before production, and do not rely on catalog pages for the final figures."
+        ],
+        bullets: [
+          "Final CPU, memory, storage, display resolution and touch behavior",
+          "Ports, wireless module, keyboard language and battery specification",
+          "Logo, boot logo and private-label packaging, if required",
+          "Written warranty terms for the configuration you order"
+        ]
+      }
+    ],
+    faq: [
+      ["Which dual-screen model should I start with?", "Compare the FD16 and DS16 listings against your screen size needs first. The FD16 lists two 16-inch touch displays; the DS16 lists a 16.1-inch main display with a 14-inch secondary screen. Confirm the final configuration on a sample."],
+      ["Can the secondary display work as an extended Windows screen?", "The catalog pages do not confirm the final display mode for every configuration. Test extended mode, touch behavior, driver support and wake from sleep on a production sample before bulk ordering."],
+      ["Is a sample available before a bulk order?", "Sample orders can start from 1 pc on the catalog platform. Confirm the final configuration, lead time and bulk MOQ before production."],
+      ["Can the laptop carry my brand?", "Logo printing, boot logo, keyboard language, hardware configuration and private-label packaging can be discussed for the selected OEM or ODM platform."]
+    ],
+    links: [
+      ["Dual-Screen Laptop OEM", "/dual-screen-laptop-oem/"],
+      ["FD16 Dual 16-inch Touch Laptop", "/laptops/dual-screen/wb-lt-09/"],
+      ["DS16 16-inch + 14-inch Dual-Screen Laptop", "/laptops/dual-screen/wb-lt-10/"],
+      ["Dual-Screen Laptops", "/laptops/dual-screen/"],
+      ["Laptops", "/laptops/"]
+    ],
+    sources: [
+      ["Weiboer FD16 dual-screen laptop specification", "/laptops/dual-screen/wb-lt-09/"],
+      ["Weiboer DS16 dual-screen laptop specification", "/laptops/dual-screen/wb-lt-10/"]
+    ]
+  },
 };
