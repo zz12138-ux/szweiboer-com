@@ -5640,4 +5640,80 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer DS16 dual-screen laptop specification", "/laptops/dual-screen/wb-lt-10/"]
     ]
   },
+  "uw-2-ultrawide-all-in-one-pc-buyer-guide": {
+    slug: "uw-2-ultrawide-all-in-one-pc-buyer-guide",
+    title: "UW-2 30-Inch Ultrawide All-in-One PC: What to Confirm Before You Order",
+    description: "How to read the 21:9 display, CPU, graphics, wireless and port lines on Weiboer's UW-2 30-inch ultrawide all-in-one PC listing, and what to confirm on a sample before bulk production.",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    intro: "A 30-inch ultrawide all-in-one PC is chosen for one reason first: a wide 21:9 work surface that replaces two monitors. The UW-2 listing gives the panel format and several configuration options, but the graphics, power and port details still depend on the exact configuration. This guide shows how to read each line and what to fix on the sample.",
+    sections: [
+      {
+        heading: "Confirm the 21:9 panel before anything else",
+        paragraphs: [
+          "The UW-2 listing describes a 30-inch LED/IPS display at 2560 x 1080 in a 21:9 format, with a 5 ms response time and 1000:1 contrast listed on the supplier page. Its resolution is lower than a 16:9 Full HD monitor's vertical pixel count, so the panel suits side-by-side documents, timelines and dashboards rather than fine detail work.",
+          "Ask for the panel model in writing. Product titles and specification tables describe the display format, but they do not replace a panel datasheet for brightness, color coverage or viewing angle."
+        ],
+        bullets: [
+          "Confirm the 2560 x 1080 resolution and 21:9 format on the approved sample",
+          "Check whether the mounting arrangement suits your desk depth and wall or stand plan",
+          "Request panel brightness and color coverage figures for the exact panel"
+        ]
+      },
+      {
+        heading: "Read the CPU, graphics and memory lines as one configuration",
+        paragraphs: [
+          "The UW-2 listing offers Intel Core i3, i5 and i7 options, with DDR4 memory at 8GB, 16GB or 32GB and SSD storage from 128GB to 2TB. The supplier details mention an optional GTX 1650 4GB, but the graphics line is integrated graphics in the specification table, so the GPU must be fixed on the quotation.",
+          "For a gaming or workstation program, graphics and cooling decide sustained performance more than the CPU label. Treat the GPU option as a configuration item to confirm, not as a standard feature."
+        ],
+        bullets: [
+          "Write the exact CPU tier, memory size and SSD capacity into the quote",
+          "Confirm whether the GTX 1650 option is included, and on which SKU",
+          "Ask for the same configuration on every sample unit tested"
+        ]
+      },
+      {
+        heading: "Check wireless, ports and the operating system",
+        paragraphs: [
+          "The UW-2 specification table lists Bluetooth 4.2 with Wi-Fi as standard, with Bluetooth 5.2 and Wi-Fi 6 as an option. The interfaces line names HDMI, VGA, COM, LAN, six USB ports and audio, and asks buyers to confirm the final I/O. Windows 10 or Windows 11 is listed as the operating system choice.",
+          "Count every peripheral that will connect, including scanners, payment terminals or a second display, and compare that list with the port set confirmed on the sample."
+        ],
+        bullets: [
+          "Choose Bluetooth 4.2 or 5.2 and Wi-Fi or Wi-Fi 6 by configuration",
+          "Confirm the port set on the approved sample, not from the listing alone",
+          "Fix Windows 10 or 11 in the purchase specification"
+        ]
+      },
+      {
+        heading: "What to confirm before the production order",
+        paragraphs: [
+          "A large display unit is harder to replace after a failure, so the sample should be tested under the same workload as production. The listing states a MOQ of 1 piece for supplier pages, but bulk pricing, lead time and branding terms are not published on the catalog page and need a written quotation.",
+          "Customization covers CPU, graphics, memory, SSD, wireless, camera, color, operating system, logo and packaging. Record each choice on one configuration sheet so the production run matches the approved sample."
+        ],
+        bullets: [
+          "Sample test: display uniformity, sustained load, ports and wireless connection",
+          "Final CPU, graphics, memory, storage and operating system",
+          "Logo, boot logo and packaging proof",
+          "Written bulk MOQ, lead time and warranty terms"
+        ]
+      }
+    ],
+    faq: [
+      ["Is the UW-2 a gaming monitor replacement?", "It is an all-in-one PC with a 30-inch 21:9 display. The listing mentions gaming and workstation use, but the GPU and cooling must be confirmed for the exact configuration before you rely on it for sustained gaming."],
+      ["Is the GTX 1650 standard?", "No. The supplier details mention a GTX 1650 4GB as an option, while the specification table lists integrated graphics. Confirm the SKU and whether it is included in your quote."],
+      ["What is the MOQ for the UW-2?", "The supplier page lists 1 piece. Bulk pricing and lead time are not shown on the catalog page, so request a quotation for your quantity and destination."],
+      ["Can the UW-2 carry my brand?", "Customization options listed include logo, boot logo, color and packaging. Confirm the artwork, mold and packaging details on the approved sample."]
+    ],
+    links: [
+      ["UW-2 30-inch Ultrawide All-in-One PC", "/all-in-one-pcs/uw-2/"],
+      ["All-in-One PCs", "/all-in-one-pcs/"],
+      ["All-in-One PC Configuration Guide", "/blog/all-in-one-pc-configuration-guide/"],
+      ["All-in-One PC Picks by Workspace", "/blog/all-in-one-pc-picks-by-workspace/"],
+      ["Mini PC vs All-in-One PC for Front Desk Use", "/blog/mini-pc-vs-all-in-one-pc-front-desk-guide/"]
+    ],
+    sources: [
+      ["Weiboer UW-2 30-inch Ultrawide All-in-One PC", "/all-in-one-pcs/uw-2/"],
+      ["Weiboer All-in-One PC catalog", "/all-in-one-pcs/"]
+    ]
+  },
 };
