@@ -177,6 +177,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   { url: `${base}/blog/dual-screen-laptop-what-to-confirm-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
   { url: `${base}/blog/uw-2-ultrawide-all-in-one-pc-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
   { url: `${base}/blog/entry-level-4g-android-phone-oem-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
+  { url: `${base}/blog/max16-triple-screen-laptop-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
   ];
   return urls.map((entry) => ({ ...entry, url: entry.url.endsWith("/") ? entry.url : `${entry.url}/` }));
 }
