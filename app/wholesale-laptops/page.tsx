@@ -24,6 +24,7 @@ export default function Wholesale(){
     </section>
     <section><strong>03 / BUYER QUESTIONS</strong><h2>Before you order</h2>
     <h3>Can I compare different quantities?</h3><p>Yes. Include the quantities you want quoted for the same configuration, for example 50 and 200 units. These are examples, not order minimums.</p>
+    <h3>What should the quote cover?</h3><p>Ask for the sample terms, minimum quantity for the exact configuration, production lead time, shipping terms and written warranty coverage for your market.</p>
     <h3>Does a sample guarantee the same bulk price?</h3><p>Sample and production terms are quoted separately. Confirm the approved specification, branding, packaging and delivery terms in writing.</p></section>
   </main></BlogShell>
 }

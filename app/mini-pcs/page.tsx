@@ -125,7 +125,7 @@ export default function MiniPcsPage() {
                   <h2>{model.displayName}</h2>
                   <p className="productSummary">{model.tags.slice(0, 3).join(" · ")}. Built for custom branding and global B2B supply.</p>
                   {detailUrl && <a className="viewDetails" href={detailUrl} onClick={(event) => event.stopPropagation()}>View product details ↗</a>}
-                  <div className="productFacts"><span><b>MOQ</b>1 pc</span><span><b>LEAD TIME</b>7 days</span></div>
+                  <div className="productFacts"><span><b>SAMPLE</b>Ask for terms</span><span><b>BULK LEAD TIME</b>Confirm in quote</span></div>
                   <a className="modelWhatsApp" href={inquiry} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Quote This Product on WhatsApp <b>↗</b></a>
                 </div>
               </article>

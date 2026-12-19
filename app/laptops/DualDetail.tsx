@@ -47,7 +47,7 @@ export default function DualDetail({ product, slug }: { product: DualScreenLapto
           <h1>{product.h1}</h1>
           <p className="detailLead">{product.description}</p>
           <div className="detailHighlights">{product.highlights.map((highlight) => <span key={highlight}>{highlight}</span>)}</div>
-          <div className="detailFacts"><div><b>MOQ</b><strong>1 pc</strong></div><div><b>WARRANTY</b><strong>{product.warranty || "Confirm"}</strong></div></div>
+          <div className="detailFacts"><div><b>SAMPLE MOQ</b><strong>1 pc</strong></div><div><b>WARRANTY</b><strong>{product.warranty || "Confirm"}</strong></div></div>
           <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>
           <p className="customizationNote">Product logo · Boot logo · Hardware configuration · Keyboard language · Retail packaging</p>
           <nav className="detailRelatedLinks" aria-label="Related dual-screen platforms">

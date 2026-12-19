@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy Notice | Weiboer",
+  alternates: { canonical: "/privacy/" },
   description: "How Weiboer uses anonymous website traffic and WhatsApp click analytics.",
 };
 

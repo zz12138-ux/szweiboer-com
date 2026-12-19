@@ -123,7 +123,7 @@ export default function WBLT02Page() {
             <span>Wi-Fi 6 + BT 5.3</span>
           </div>
           <div className="detailFacts">
-            <div><b>MOQ</b><strong>1 pc</strong></div>
+            <div><b>SAMPLE MOQ</b><strong>1 pc</strong></div>
             <div><b>LEAD TIME</b><strong>7-15 days</strong></div>
           </div>
           <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>

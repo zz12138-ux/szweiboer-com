@@ -182,7 +182,7 @@ export default function Home() {
     </section>
 
     <section id="products" className="products">
-      <div className="sectionHead"><div><p className="eyebrow ink">PRODUCT CATEGORIES</p><h2>Start with a platform.<br /><span>Make it your own.</span></h2></div><div className="sectionHeadLinks"><a href="/dual-screen-laptop-oem" className="textLink">Dual-screen OEM platforms <b>↗</b></a><a href="#quote" className="textLink">Need a custom shortlist <b>↗</b></a></div></div>
+      <div className="sectionHead"><div><p className="eyebrow ink">PRODUCT CATEGORIES</p><h2>Start with a platform.<br /><span>Make it your own.</span></h2></div><div className="sectionHeadLinks"><a href="/wholesale-laptops/" className="textLink">Wholesale Laptops <b>↗</b></a><a href="/dual-screen-laptop-oem" className="textLink">Dual-screen OEM platforms <b>↗</b></a><a href="#quote" className="textLink">Need a custom shortlist <b>↗</b></a></div></div>
       <div className="productGrid">{products.map(p => { return <article className="productCard" key={p.name}><div className={`productImage ${p.visual}`}><img src={p.image} alt={p.name} width="1000" height="1000" loading="lazy" decoding="async" /></div><div className="productInfo"><p>{p.number} / PRODUCT CATEGORY</p><h3>{p.name}</h3><h4>{p.title}</h4><span>{p.text}</span><em>OEM / ODM customization available</em><a href={p.link}>View {p.name} <b>↗</b></a></div></article>; })}</div>
     </section>
 
