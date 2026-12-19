@@ -16,21 +16,21 @@ const names: Record<string, string> = {
   "wb-mc-01": "EXR1", "wb-mc-02": "N5", "wb-mc-03": "N1",
 };
 
-export default function CatalogQuote() {
+export default function CatalogQuote({ guide }: { guide?: { category: string; action: string } }) {
   const path = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
   const parts = path.split("/").filter(Boolean);
-  const category = parts[1] === "dual-screen" ? "Dual-screen laptops" : categories[parts[0]];
+  const category = guide?.category ?? (parts[1] === "dual-screen" ? "Dual-screen laptops" : categories[parts[0]]);
   if (!category) return null;
-  const slug = parts.length > 1 && parts.at(-1) !== "dual-screen" ? parts.at(-1)! : "";
+  const slug = !guide && parts.length > 1 && parts.at(-1) !== "dual-screen" ? parts.at(-1)! : "";
   const model = names[slug] ? names[slug] + " (" + slug.toUpperCase() + ")" : slug.toUpperCase();
   const product = model ? category + " · " + model : category;
   const text = "Hello Weiboer, please quote " + product + ". Please include sample terms, bulk MOQ and lead time.";
-  return <div className="wbContact" key={path}>
-    <aside aria-label="Product inquiries">
+  return <div className={guide ? "wbContact wbGuideQuote" : "wbContact"} key={path}>
+    {guide ? <button className="wbAsk" type="button" aria-haspopup="dialog" onClick={() => dialog.current?.showModal()}>{guide.action} ↗</button> : <aside aria-label="Product inquiries">
       <button type="button" aria-haspopup="dialog" onClick={() => dialog.current?.showModal()}>Request a Quote</button>
       <a data-product-code={slug || undefined} href={"https://wa.me/8613556351212?text=" + encodeURIComponent(text)} target="_blank" rel="noreferrer">Chat on WhatsApp</a>
-    </aside>
+    </aside>}
     <dialog ref={dialog} aria-labelledby="wbTitle">
       <button className="wbClose" aria-label="Close" type="button" onClick={() => dialog.current?.close()}>×</button>
       <h2 id="wbTitle">Request a quote</h2>
