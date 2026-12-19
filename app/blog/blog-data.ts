@@ -5,6 +5,7 @@ export type BlogPost = {
   published: string;
   updated: string;
   intro: string;
+  comparison?: { category: string; caption: string; columns: string[]; rows: string[][]; link: string; href: string; action: string; prompt: string };
   sections: Array<{ heading: string; paragraphs: string[]; bullets?: string[] }>;
   faq: Array<[string, string]>;
   links: Array<[string, string]>;
@@ -265,7 +266,7 @@ export const blogPosts: Record<string, BlogPost> = {
     slug: "choose-android-tablet-supplier", title: "How to Choose an Android Tablet Supplier", description: "A B2B checklist for comparing Android tablet suppliers, chipsets, displays, storage, 4G, cameras, education use and private-label support.", published: "2026-08-21", updated: "2026-08-21", intro: "An Android tablet supplier should be evaluated as a product and program partner, not only by screen size or Android version. Buyers need to confirm the chipset, memory, storage, network bands, camera, battery, software image and packaging before sampling.", sections: [{ heading: "Start with the use case", paragraphs: ["Business tablets, education tablets, retail tablets and kids learning tablets can have very different requirements. Define the application first: field communication may need 4G, classroom deployment may need a durable shell, and retail may need branded boot screens and packaging."], bullets: ["Business and field work", "Education and classroom programs", "Kids learning and family use", "Retail and private-label distribution"] }, { heading: "Confirm the Android and chipset combination", paragraphs: ["The Android version should be checked together with the chipset, available RAM, storage and update policy. A newer Android label alone does not guarantee the same performance or long-term support across platforms. Ask for the final software image and language list before production."] }, { heading: "Check connectivity and regional compatibility", paragraphs: ["For a 4G tablet, ask which LTE bands are supported in the target countries and whether the device supports the required voice, data and SIM functions. For WiFi-only products, confirm the wireless standard, Bluetooth module and destination-market requirements."] }, { heading: "Make the physical specification measurable", paragraphs: ["Confirm panel resolution, brightness, touch response, battery capacity, camera modules, ports and enclosure material. If the product is for children, also review the case, grip, charging protection and age-appropriate software experience."] }, { heading: "Review OEM and delivery terms", paragraphs: ["Ask for sample timing, MOQ, logo method, boot logo, packaging, manuals, spare parts and warranty workflow. Weiboer tablet platforms range from compact kids learning tablets to larger 4G camera tablets, with final configurations confirmed before production."] }], faq: [["What should I confirm first when choosing a tablet supplier?", "Start with use case, target countries, Android version, chipset, memory, storage, network bands and required branding."], ["Does every Android tablet support 4G SIM?", "No. 4G, SIM type and LTE bands must be confirmed for the exact model and destination market."], ["Can a tablet supplier customize the boot logo and packaging?", "Many OEM programs support logo, boot logo, packaging and language changes; confirm MOQ and sample process."], ["What is important for kids educational tablets?", "Review the protective case, battery and charging design, display, software experience, parental requirements and target age group."], ["Should I request a sample?", "Yes. A sample helps confirm screen, camera, network, battery, software image and physical finish before a bulk order."]], links: [["Android Tablets", "/tablets/"], ["4G camera tablet", "/tablets/wb-tb-02/"], ["Kids educational tablet", "/tablets/wb-tb-05/"], ["Contact Weiboer", "/#quote"]], sources: [["Android Developers", "https://developer.android.com/"], ["Android Enterprise", "https://www.android.com/enterprise/"]]
   },
   "projector-brightness-guide": {
-    slug: "projector-brightness-guide", title: "How Bright Should a Portable Projector Be?", description: "Understand ANSI brightness, room light, screen size and native resolution before buying or sourcing a portable LED projector.", published: "2026-08-21", updated: "2026-08-21", intro: "Projector brightness should be evaluated with room light, screen size, throw distance and native resolution. A headline lumen number is not enough to compare two portable projectors, especially when one uses LED lumens and another reports ANSI lumens.", sections: [{ heading: "Separate native resolution from supported input", paragraphs: ["A projector may accept a 1080P or 4K signal while using a lower native panel resolution. For a product listing, clearly distinguish native resolution from supported input so buyers know what the projected image can actually display."] }, { heading: "Use ANSI lumens when comparing brightness", paragraphs: ["ANSI lumens are a standardized measurement approach, while LED lumens and other marketing terms may not be directly comparable. Ask the supplier for the measurement method and exact brightness of the final model."], bullets: ["Dark bedroom or small room: lower brightness may be acceptable", "Living room with ambient light: higher brightness is usually needed", "Large screen: brightness requirements increase", "Outdoor use: control ambient light and expectations"] }, { heading: "Check the complete optical system", paragraphs: ["Projection size, throw distance, focus, keystone, contrast, light source life and cooling affect the experience. Automatic keystone can improve setup convenience, but buyers should still confirm image geometry and supported placement range."] }, { heading: "Smart features and connectivity", paragraphs: ["Android, WiFi, Bluetooth, HDMI, USB and audio options affect the use case. Confirm software language, app compatibility, firmware update process and input limitations for the destination market."] }, { heading: "OEM questions before sampling", paragraphs: ["Request a sample or specification confirmation for native resolution, ANSI brightness, supported input, throw distance, operating system, ports, remote control, packaging and logo placement."] }], faq: [["Is 1080P input the same as native 1080P?", "No. A projector can accept a 1080P signal while its native display panel uses a lower resolution. Confirm both values."], ["What does ANSI lumens mean?", "ANSI lumens is a standardized brightness measurement approach. Ask how the supplier measured the quoted brightness."], ["How bright should a bedroom projector be?", "It depends on screen size and ambient light. A dark small room has lower requirements than a bright living room or outdoor setup."], ["What should I ask a projector supplier before ordering?", "Ask for native resolution, brightness method, throw distance, focus, keystone, OS, ports, light life, packaging and final model confirmation."], ["Can Weiboer customize projector branding?", "Selected projector platforms support logo, packaging and language customization; confirm the exact program before sampling."]], links: [["Projectors", "/projectors/"], ["Smart mini projector", "/projectors/wb-pj-01/"], ["Portable M6 projector", "/projectors/wb-pj-02/"], ["Contact Weiboer", "/#quote"]], sources: [["ProjectorCentral glossary", "https://www.projectorcentral.com/glossary.htm"], ["ANSI lumens overview", "https://www.projectorcentral.com/what-are-ansi-lumens.htm"]]
+    slug: "projector-brightness-guide", title: "How Bright Should a Portable Projector Be?", description: "Understand ANSI brightness, room light, screen size and native resolution before buying or sourcing a portable LED projector.", published: "2026-08-21", updated: "2026-08-21", intro: "Projector brightness should be evaluated with room light, screen size, throw distance and native resolution. A headline lumen number is not enough to compare two portable projectors, especially when one uses LED lumens and another reports ANSI lumens.", sections: [{ heading: "Separate native resolution from supported input", paragraphs: ["A projector may accept a 1080P or 4K signal while using a lower native panel resolution. For a product listing, clearly distinguish native resolution from supported input so buyers know what the projected image can actually display."] }, { heading: "Use ANSI lumens when comparing brightness", paragraphs: ["ANSI lumens are a standardized measurement approach, while LED lumens and other marketing terms may not be directly comparable. Ask the supplier for the measurement method and exact brightness of the final model."], bullets: ["Dark bedroom or small room: lower brightness may be acceptable", "Living room with ambient light: higher brightness is usually needed", "Large screen: brightness requirements increase", "Outdoor use: control ambient light and expectations"] }, { heading: "Check the complete optical system", paragraphs: ["Projection size, throw distance, focus, keystone, contrast, light source life and cooling affect the experience. Automatic keystone can improve setup convenience, but buyers should still confirm image geometry and supported placement range."] }, { heading: "Smart features and connectivity", paragraphs: ["Android, WiFi, Bluetooth, HDMI, USB and audio options affect the use case. Confirm software language, app compatibility, firmware update process and input limitations for the destination market."] }, { heading: "OEM questions before sampling", paragraphs: ["Request a sample or specification confirmation for native resolution, ANSI brightness, supported input, throw distance, operating system, ports, remote control, packaging and logo placement."] }], faq: [["Is 1080P input the same as native 1080P?", "No. A projector can accept a 1080P signal while its native display panel uses a lower resolution. Confirm both values."], ["What does ANSI lumens mean?", "ANSI lumens is a standardized brightness measurement approach. Ask how the supplier measured the quoted brightness."], ["How bright should a bedroom projector be?", "It depends on screen size and ambient light. A dark small room has lower requirements than a bright living room or outdoor setup."], ["What should I ask a projector supplier before ordering?", "Ask for native resolution, brightness method, throw distance, focus, keystone, OS, ports, light life, packaging and final model confirmation."], ["Can Weiboer customize projector branding?", "Selected projector platforms support logo, packaging and language customization; confirm the exact program before sampling."]], links: [["Projectors", "/projectors/"], ["Smart mini projector", "/projectors/wb-pj-01/"], ["Portable M6 projector", "/projectors/wb-pj-04/"], ["Contact Weiboer", "/#quote"]], sources: [["ProjectorCentral glossary", "https://www.projectorcentral.com/glossary.htm"], ["ANSI lumens overview", "https://www.projectorcentral.com/what-are-ansi-lumens.htm"]]
   },
   "dual-screen-laptop-productivity-buyer-guide": {
     slug: "dual-screen-laptop-productivity-buyer-guide", title: "Dual-Screen Laptop for Productivity: Buyer & OEM Guide", description: "Choose a dual-screen laptop for productivity by matching the second display to real tasks, then verify Windows mode, touch mapping, ergonomics, thermals and the approved OEM sample.", published: "2026-08-24", updated: "2026-10-17", intro: "A second display only improves productivity when it keeps a useful task visible without disrupting the main workflow. This guide helps B2B buyers define that workflow first, choose a suitable screen layout, and turn the decision into a testable OEM sample brief.", sections: [{ heading: "Map the second screen to a real work sequence", paragraphs: ["Write down the main task and what must remain visible beside it. Examples include a document with meeting notes, a sales dashboard with chat, or a design workspace with reference material. If the second screen is only used occasionally, a separate portable monitor may be a better fit than an integrated dual-screen notebook. Decide the daily workflow before selecting the panel layout."], bullets: ["Primary application and task", "Secondary content that must stay visible", "Whether both screens are used every workday", "Desk, travel or presentation environment", "Whether the buyer needs an integrated device or an optional display"] }, { heading: "Choose the layout, then define the sample test", paragraphs: ["A second panel may be the same size as the main display or a smaller auxiliary screen; each layout changes viewing distance, posture and available workspace. On a sample, verify native extended mode versus mirroring, display order, rotation, scaling, touch mapping, brightness controls and whether settings survive sleep, restart and external-monitor connection. Record pass/fail observations rather than relying on a feature label."], bullets: ["Confirm main and secondary panel size and resolution", "Test extended versus mirrored behavior", "Check touch mapping, rotation and scaling on each display", "Repeat after sleep, wake, restart and driver update", "Record the approved Windows image and driver version"] }, { heading: "Check ergonomics and all-day usability", paragraphs: ["The second screen can add weight, hinge movement and heat to a laptop workflow. Review viewing angles, keyboard and touchpad reach, screen reflections, fan noise, cable routing and whether the secondary panel is comfortable for its intended task. Have representative users try the actual workflow during sample approval; a specification list cannot establish comfort."] }, { heading: "Match configuration and deployment support to the buyer", paragraphs: ["Office and education deployments may prioritize keyboard language, Wi-Fi policy, device imaging and serviceability. Creative or performance users may need more memory, faster storage, stronger graphics and a larger power adapter. Before a fleet or private-label launch, confirm the regional adapter, operating-system image, warranty route, spare-parts process and which party handles end-user support."] }, { heading: "OEM questions before production", paragraphs: ["Confirm logo method, boot logo, BIOS strings, keyboard layout, packaging, manuals, spare parts, warranty, MOQ and exclusivity. Weiboer lists a dual-screen touch laptop platform, and the final configuration should be confirmed before sampling and mass production."] }], faq: [["Is a dual-screen laptop the same as a laptop with a portable monitor?", "No. A dual-screen laptop integrates the second display into the chassis, while a portable monitor is a separate accessory."], ["Can the second display be used as an extended Windows screen?", "Some platforms support native extended display behavior and others use mirrored or software-controlled modes. Confirm the exact platform on a sample."], ["What is the main productivity benefit?", "The second display can keep a secondary task visible without carrying a separate monitor, helping communication, dashboards, reference work and creative workflows."], ["What should OEM buyers confirm?", "Confirm display behavior, panel specifications, hinge testing, cooling, drivers, keyboard language, branding, packaging, MOQ and the final configuration sheet."], ["Which Weiboer pages are relevant?", "The Laptops catalog and 16-inch dual-screen touch laptop page are the most relevant starting points."]], links: [["Business Laptops", "/laptops/"], ["Dual-screen laptop platform", "/laptops/dual-screen/wb-lt-09/"], ["Gaming Laptops", "/gaming-laptops/"], ["Contact Weiboer", "/#quote"]], sources: [["Microsoft Windows multiple displays", "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-7f74e1d5-7a0b-4b8c-b6f4-2c5a6c4d9a45"], ["USB Type-C overview", "https://www.usb.org/usb-typec"]]
@@ -2572,17 +2573,50 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "projector-native-resolution-screen-size-guide": {
     slug: "projector-native-resolution-screen-size-guide",
-    title: "Projector Resolution for Screen Size: 720P vs 1080P Buyer Guide",
-    description: "Native vs supported resolution for LED projectors, and how to match 320x240, 720P and 1080P models to screen sizes and venues.",
+    title: "What Is Native Projector Resolution? 720p vs 1080p",
+    description: "Compare native 720p and 1080p projectors at the same screen size. See how supported input differs from displayed detail and what to check on a sample.",
     published: "2026-10-29",
-    updated: "2026-10-29",
-    intro: "Two projectors with the same brightness can look completely different on the same wall, and the reason is usually native resolution. It defines how many physical pixels the projector can actually throw, while the screen size decides how large each pixel becomes. This guide explains the difference between native and supported resolution and maps Weiboer's four listed projector platforms, from the 320x240 YG300 to the 1080P HY300 Pro, to the venues and screen sizes where each one makes sense.",
+    updated: "2026-12-19",
+    intro: "Native resolution is the pixel grid a projector uses to display an image. A native 720p projector can accept a 1080p signal if it supports that input, but it scales the picture to 1280 × 720 pixels. A native 1080p panel has 1920 × 1080 pixels, or 2.25 times as many.",
+    comparison: {
+      "category": "Projectors",
+      "caption": "Compare listed native resolutions",
+      "columns": [
+        "Model",
+        "Native pixels",
+        "Pixel count"
+      ],
+      "rows": [
+        [
+          "HY320 mini",
+          "1280 × 720",
+          "0.92 MP",
+          "/projectors/wb-pj-03/"
+        ],
+        [
+          "M6",
+          "1280 × 720",
+          "0.92 MP",
+          "/projectors/wb-pj-04/"
+        ],
+        [
+          "HY300 Pro",
+          "1920 × 1080",
+          "2.07 MP",
+          "/projectors/wb-pj-01/"
+        ]
+      ],
+      "link": "Compare projector models",
+      "href": "/projectors/",
+      "action": "Request a projector quote",
+      "prompt": "Share your screen size, throw distance, room lighting and quantity. Ask us to confirm the native panel resolution before sampling."
+    },
     sections: [
       {
-        heading: "Native resolution is the spec that matters",
+        heading: "How much difference does 1080p make at the same screen size?",
         paragraphs: [
-          "Native resolution is the physical pixel count of the projector's imaging panel. A 1080P panel has about 2.1 million pixels; a 720P panel about 0.9 million; a 320x240 panel fewer than 80 thousand. Supported resolution, by contrast, only tells you which input signals the projector accepts and rescales. A projector that 'supports 4K input' but lists 720P native still displays a 720P image.",
-          "In Weiboer's catalog the HY300 Pro lists 1920x1080, the HY320 and M6 list 720P native, and the entry-level YG300 lists 320x240 native. When you compare quotations, ask for the native figure in writing, because marketing sheets often lead with the supported number."
+          "On a 100-inch, 16:9 screen, the image is about 87 inches wide. A 720p image puts about 15 pixels across each inch. A 1080p image puts about 22 across that same inch. The extra detail is easiest to check with small text, spreadsheet lines or subtitles.",
+          "For a sample comparison, project the same file at the same image width and room brightness. Focus each projector, then read the smallest text from the back row. Check that the available mounting distance lets both models fill the screen."
         ]
       },
       {
@@ -3189,20 +3223,56 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "gaming-laptop-gpu-tgp-guide": {
     slug: "gaming-laptop-gpu-tgp-guide",
-    title: "Gaming Laptop GPU TGP: What 115W, 140W and 175W Mean in OEM Specs",
-    description: "How to read GPU model, VRAM and TGP together on Weiboer's BYD16, Colorful X16, G16 Pro and X18 MAX gaming laptops, and what to confirm about cooling and power.",
+    title: "What Is TGP in a Laptop? 115W vs 140W vs 175W",
+    description: "Learn what laptop GPU wattage means, compare 115W, 140W and 175W gaming laptops, and check the power limit before ordering a sample.",
     published: "2026-11-03",
-    updated: "2026-11-03",
-    intro: "Two laptops can carry the same GPU name and still be configured very differently. The number that usually explains the gap is TGP, the total graphics power the laptop is designed to give the GPU. Weiboer's gaming laptop range lists TGP alongside the GPU model, which makes it possible to compare platforms on more than the badge. This guide explains how to read those lines using the four gaming platforms on the site.",
+    updated: "2026-12-19",
+    intro: "TGP stands for Total Graphics Power. It tells you the power budget for a laptop’s graphics subsystem in watts. Two laptops with the same GPU can have different power limits. To compare them, check the GPU model, its TGP and the cooling system together.",
+    comparison: {
+      "category": "Gaming laptops",
+      "caption": "Compare listed GPU power limits",
+      "columns": [
+        "Model",
+        "Laptop GPU",
+        "TGP"
+      ],
+      "rows": [
+        [
+          "BYD16",
+          "RTX 5060 · 8 GB",
+          "115 W",
+          "/laptops/wb-lt-08/"
+        ],
+        [
+          "X16",
+          "RTX 5070 · 8 GB",
+          "115 W",
+          "/laptops/wb-lt-07/"
+        ],
+        [
+          "G16 Pro",
+          "RTX 5070 Ti · 12 GB",
+          "140 W",
+          "/laptops/wb-lt-06/"
+        ],
+        [
+          "X18 MAX",
+          "RTX 5090 · 24 GB",
+          "175 W",
+          "/laptops/wb-lt-05/"
+        ]
+      ],
+      "link": "Compare gaming laptops",
+      "href": "/gaming-laptops/",
+      "action": "Request a gaming laptop quote",
+      "prompt": "Include your GPU, target power limit and order quantity. Ask us to confirm the exact configuration for your sample."
+    },
     sections: [
       {
-        heading: "What TGP means on a laptop spec sheet",
-        paragraphs: ["On a desktop, a graphics card model mostly defines its power budget. On a laptop, the manufacturer sets the GPU power limit to fit the chassis, cooling and adapter. TGP is that designed power figure, written in watts next to the GPU model.", "For a buyer, TGP is a configuration attribute, not a marketing extra. It tells you how the platform was designed to run the GPU, and it should appear on the quotation together with the GPU model and VRAM so that the sample and the production units can be matched against the same line."],
-        bullets: [
-          "GPU model: the chip family and tier.",
-          "VRAM: listed capacity and memory type, such as 8GB GDDR7.",
-          "TGP: the designed graphics power in watts.",
-          "Cooling and adapter: the hardware that has to sustain that power."
+        heading: "How to check the TGP of a gaming laptop",
+        paragraphs: [
+          "Find the full model number on the laptop or quotation. Look up that exact configuration in the manufacturer’s specifications and check the GPU row for TGP or maximum graphics power. The wattage printed on the charger applies to the whole laptop.",
+          "If the listing says “up to 140W,” ask whether the figure includes Dynamic Boost. For a fair sample test, plug in both laptops, select the same performance mode and run the same workload at the same resolution. Compare sustained frame rates as well as power readings."
         ]
       },
       {
@@ -4412,7 +4482,7 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer HY300 Pro Smart Mini Projector", "/projectors/wb-pj-01/"],
       ["Weiboer HY320 Portable Android Projector", "/projectors/wb-pj-03/"],
       ["Weiboer M6 Pocket Projector", "/projectors/wb-pj-04/"],
-      ["Weiboer M6 LED Projector", "/projectors/wb-pj-06/"]
+      ["Weiboer M6 LED Projector", "/projectors/wb-pj-04/"]
     ]
   },
   "hy320-projector-rotation-placement-buyer-guide": {
