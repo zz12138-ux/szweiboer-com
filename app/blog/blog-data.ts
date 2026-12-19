@@ -5862,4 +5862,130 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer MAX16 supplier listing", "https://www.alibaba.com/product-detail/Tri-Screen-for-Laptop-MAX16-16_1601971801368.html"]
     ]
   },
+  "laptop-cpu-suffixes-u-h-hk-hx-hs-n-buyer-guide": {
+    slug: "laptop-cpu-suffixes-u-h-hk-hx-hs-n-buyer-guide",
+    title: "Laptop CPU Suffixes Explained: U, H, HK, HX, HS and N on an OEM Quote",
+    description: "How to read the letters after Intel and AMD laptop processor names — U, H, HK, HX, HS and N — using Weiboer listings such as WB-LT-02, WB-LT-03, DS15, the EXR1 mini PC and the gaming range.",
+    published: "2026-12-19",
+    updated: "2026-12-19",
+    intro: "An OEM quotation rarely stops at Core i7. It names a full processor such as Core i5-1235U or Core i7-13620H, and those last letters decide whether the laptop is built for battery life or for sustained work. This guide explains what each suffix on Weiboer's laptop and mini PC listings means, and what to confirm in writing before a sample is approved.",
+    sections: [
+      {
+        heading: "What the suffix after the CPU model number means",
+        paragraphs: [
+          "Take the CPU line on Weiboer's NUC GR180 15.6-inch business laptop: Intel Core i5-1235U or Core i7-13620H. Both sit on the same chassis, yet they belong to different power classes. The model number gives the tier and generation; the letter suffix gives the class the chip was designed for.",
+          "Read the line in four parts: tier, generation and model number, suffix, and platform family. An i5 with an H suffix and an i5 with a U suffix are not interchangeable, so a quotation should carry the full processor string rather than the tier alone."
+        ],
+        bullets: [
+          "Tier: Core i3 / i5 / i7 / i9, Ryzen 3 / 5 / 7 / 9, or Intel Processor N-series and Celeron",
+          "Generation and model: the digits after the tier, for example 12th gen in i5-1235U and 13th gen in i7-13620H",
+          "Suffix: U, H, HK, HX, HS or N, which marks the power and performance class",
+          "Platform: Core, Core Ultra, Intel Processor N-series or Celeron"
+        ]
+      },
+      {
+        heading: "U suffix: the low-power option for thin laptops and long shifts",
+        paragraphs: [
+          "On the NUC GR180 (WB-LT-02), the U-suffix choice is Core i5-1235U. Weiboer's product FAQ describes it as the option for everyday office, remote-work and education workloads with battery life as the priority, while Core i7-13620H is recommended when buyers need heavier multitasking, virtualization or light content creation.",
+          "U-suffix processors also appear on smaller platforms. The P10 10.1-inch Yoga 2-in-1 touch laptop lists Core i3-1215U, and the AMD-156 15.6-inch business laptop lists AMD Ryzen 7 2700U, where the U is AMD's low-power mobile suffix. These machines fit front desk, study, POS and field data-entry work, where runtime and low heat matter more than peak performance."
+        ],
+        bullets: [
+          "Core i5-1235U on WB-LT-02, listed with DDR4 memory up to 64GB, Wi-Fi 6 and a 90W adapter",
+          "Core i3-1215U on the P10 10.1-inch Yoga 2-in-1 touch laptop",
+          "AMD Ryzen 7 2700U on the AMD-156 15.6-inch business laptop",
+          "Choose U-suffix models when battery life and fan noise matter more than sustained heavy loads"
+        ]
+      },
+      {
+        heading: "H and HK suffixes: more sustained power on the same chassis",
+        paragraphs: [
+          "H-suffix processors are designed for a higher sustained power range. WB-LT-02 shows the trade-off directly: the same 15.6-inch laptop can be ordered with Core i5-1235U or Core i7-13620H, and Weiboer's FAQ steers buyers to the H option when the workload includes heavier multitasking, virtualization or light content creation.",
+          "The GX50 (WB-LT-03) 15.6-inch Core i9 business laptop lists two H-family options: Intel Core i9-11900H at 8 cores and 16 threads up to 4.9 GHz, or Core i9-12900HK at 14 cores and 20 threads up to 5.0 GHz. Its product FAQ describes the 11900H as an 11th-gen Tiger Lake H chip suited to corporate deployment, and the 12900HK as a 12th-gen hybrid chip for content creation and virtualization.",
+          "The K in HK marks an unlocked multiplier, a feature aimed at overclocking. On a factory-built laptop the more useful questions are core and thread count, sustained clocks, cooling design and adapter rating, because the chassis decides how long an H-class chip can stay near its boost figures."
+        ],
+        bullets: [
+          "Core i7-13620H on WB-LT-02: Weiboer's listed option for heavier multitasking, virtualization and light content creation",
+          "Core i9-11900H (8C/16T, up to 4.9 GHz) or Core i9-12900HK (14C/20T, up to 5.0 GHz) on WB-LT-03",
+          "HK is an H-class chip with an unlocked multiplier; put sustained power and cooling in the quotation",
+          "Gaming platforms reuse the H and HK suffixes: BYD16 lists Core i7-13620H (10C/16T, up to 4.9 GHz) and X16 lists Core i9-13900HK (14C/20T, up to 5.4 GHz)"
+        ]
+      },
+      {
+        heading: "HX and Core Ultra: the top of the laptop power range",
+        paragraphs: [
+          "HX processors sit above H as Intel's highest-power laptop tier, and they appear on Weiboer's gaming and workstation platforms. The Colorful G16 Pro lists Core i9-13900HX or Core i9-14900HX, the Colorful P16 Pro lists Core i7-13650HX or Core i9-13900HX, and the Colorful X18 MAX lists Core Ultra 9 275HX with 24 cores and 24 threads up to 5.4 GHz.",
+          "Core Ultra uses a different pattern: tier 5, 7 or 9, then a three-digit model number, then the suffix. The AI-156 15.6-inch business laptop shows Core Ultra 5 125H and Core Ultra 5 225H, Ultra 7 255H and Ultra 9 285H options, all with an H suffix, while its product page notes that the title mentions another number that does not appear in the visible option list. That is a reminder to write the exact Core Ultra SKU on the quotation."
+        ],
+        bullets: [
+          "Core i9-13900HX / i9-14900HX on the G16 Pro; Core i7-13650HX / i9-13900HX on the P16 Pro",
+          "Core Ultra 9 275HX (24C/24T, up to 5.4 GHz) on the X18 MAX",
+          "Core Ultra 5 125H, 5 225H, 7 255H and 9 285H options shown on the AI-156; confirm the exact SKU",
+          "These gaming platforms list DDR5 memory and multi-fan or heat-pipe cooling; confirm memory, storage and adapter lines per configuration"
+        ]
+      },
+      {
+        heading: "N-series and Celeron: entry-level laptops, dual-screen models and mini PCs",
+        paragraphs: [
+          "Intel Processor N95, N100 and N150 are the entry-level efficiency line, and they are listed across Weiboer's budget laptops and mini PCs. The DS15 dual-screen laptop (WB-LT-04) offers Intel Alder Lake-N N100 at 2.0-3.4 GHz or Twin Lake N150 at 2.0-3.6 GHz, both 4 cores and 4 threads. Its product FAQ calls N100 the 2023 model and N150 the 2025 refresh with slightly better efficiency, and notes that the two share a platform and can be interchanged in the DS15 during production planning.",
+          "The same family covers mini PCs and older budget platforms. The WB-MC-02 mini PC lists Intel N95, N100 or N150, the GA10 3-in-1 and P15 15.6-inch laptop list N95, and the FD15 lists N150. Lower in the range, the Jasper Lake N5095 (4 cores, 4 threads, 2.0-2.9 GHz listed) appears on the A9 and N16, the Celeron N4020 on the YG11, the Celeron N3350 on the A7, and a Celeron J4105 version on the S15.",
+          "The N suffix says little about sustained heavy load. It tells a buyer to expect an efficient chip for documents, browsing, POS, learning and signage, and to compare memory and storage lines rather than choose on the processor name alone."
+        ],
+        bullets: [
+          "Intel N100 (2.0-3.4 GHz) or N150 (2.0-3.6 GHz), 4C/4T, on the DS15 dual-screen laptop (WB-LT-04)",
+          "Intel N95 / N100 / N150 options on the WB-MC-02 mini PC",
+          "Intel N5095 (4C/4T, 2.0-2.9 GHz listed) on the A9 and N16",
+          "Celeron N4020 on the YG11, Celeron N3350 on the A7, Celeron J4105 version on the S15"
+        ]
+      },
+      {
+        heading: "HS and F: the suffixes you will meet on mini PCs",
+        paragraphs: [
+          "AMD's HS suffix belongs to its high-performance mobile family, tuned below the H parts in power. The EXR1 mini PC (WB-MC-01) lists Ryzen 5 7640HS at 6 cores and 12 threads up to 4.9 GHz, or Ryzen 7 8745HS at 8 cores and 16 threads up to 4.9 GHz. Its FAQ positions the 7640HS for everyday office, browsing and light multitasking, and the 8745HS for heavier multitasking, virtualization or light content creation.",
+          "The WB-MC-04 mini gaming PC shows a desktop suffix instead: Core i5-14400F, i7-14700F or i9-14900F with an RTX 4060 Ti or RTX 5070 12GB. On Intel desktop chips the F suffix indicates no integrated graphics, which is why the platform is listed with a dedicated graphics card to drive the displays."
+        ],
+        bullets: [
+          "AMD Ryzen 5 7640HS (6C/12T, up to 4.9 GHz) or Ryzen 7 8745HS (8C/16T, up to 4.9 GHz) on the WB-MC-01",
+          "HS marks AMD's high-performance mobile silicon below the H power level; check cooling and adapter in the quotation",
+          "Core i5-14400F / i7-14700F / i9-14900F on the WB-MC-04, paired with RTX 4060 Ti or RTX 5070 12GB",
+          "F on these desktop chips means no integrated graphics; the discrete card drives the display"
+        ]
+      },
+      {
+        heading: "What to write on the quotation and check on the sample",
+        paragraphs: [
+          "A quotation that says only Core i7 or Ryzen 7 leaves the real specification open. Write the full model string with its suffix and generation on the configuration sheet, next to memory, storage, display, adapter and the cooling description for that build. Where a platform offers several suffixes, list each one as a separate line item with its own price.",
+          "On the approved sample, open the system information screen and compare the reported processor, core count and clock with the quotation, then run the buyer's real workload for a full shift to see how long the chassis holds its clocks. WB-LT-02, WB-LT-03 and WB-LT-04 list a MOQ of 1 pc for samples and 100 pcs for bulk pricing, with a lead time of 7-15 days depending on configuration. Bulk pricing, warranty terms and any OEM branding should be confirmed in writing with the quotation."
+        ],
+        bullets: [
+          "Full CPU model with suffix, for example Core i5-1235U rather than Core i5",
+          "Generation, core and thread count where the product page lists them",
+          "Cooling description and adapter rating for the chosen configuration",
+          "Memory, storage and display lines for the same build",
+          "MOQ listed as 1 pc for samples and 100 pcs for bulk pricing on WB-LT-02, WB-LT-03 and WB-LT-04; lead time 7-15 days listed"
+        ]
+      }
+    ],
+    faq: [
+      ["What do U and H mean in Intel laptop CPU names?", "U is the low-power tier for thin laptops and H is the higher-power tier for sustained heavier work. WB-LT-02 lists both on one chassis: Core i5-1235U for everyday office, remote-work and education use, and Core i7-13620H for heavier multitasking, virtualization and light content creation."],
+      ["What does HK mean in Core i9-12900HK?", "HK is an H-class chip with an unlocked multiplier. WB-LT-03 lists Core i9-11900H at 8C/16T up to 4.9 GHz or Core i9-12900HK at 14C/20T up to 5.0 GHz."],
+      ["What is the difference between Intel N100 and N150?", "Both are 4-core, 4-thread low-power chips listed on the DS15 (WB-LT-04). The product page describes N100 as the 2023 model with a 3.4 GHz turbo and N150 as the 2025 refresh with a 3.6 GHz turbo and slightly better efficiency, interchangeable in the DS15 during production planning."],
+      ["What does HS mean on Ryzen 7 8745HS?", "HS is AMD's high-performance mobile suffix below the H power level. The WB-MC-01 mini PC lists Ryzen 5 7640HS at 6C/12T or Ryzen 7 8745HS at 8C/16T, both up to 4.9 GHz."],
+      ["Does the CPU suffix change the MOQ?", "No. MOQ is set per platform: WB-LT-02, WB-LT-03 and WB-LT-04 each list 1 pc for samples and 100 pcs for bulk pricing. Confirm configuration terms in the written quotation."]
+    ],
+    links: [
+      ["Business Laptops Catalog", "/laptops/"],
+      ["NUC GR180 15.6-inch Business Laptop (WB-LT-02)", "/laptops/wb-lt-02/"],
+      ["GX50 Core i9 Business Laptop (WB-LT-03)", "/laptops/wb-lt-03/"],
+      ["DS15 Dual-Screen Touch Laptop (WB-LT-04)", "/laptops/wb-lt-04/"],
+      ["Gaming Laptops", "/gaming-laptops/"]
+    ],
+    sources: [
+      ["Weiboer WB-LT-02 NUC GR180 product page", "/laptops/wb-lt-02/"],
+      ["Weiboer WB-LT-03 GX50 product page", "/laptops/wb-lt-03/"],
+      ["Weiboer WB-LT-04 DS15 product page", "/laptops/wb-lt-04/"],
+      ["Weiboer EXR1 mini PC (WB-MC-01)", "/mini-pcs/wb-mc-01/"],
+      ["Weiboer gaming laptops", "/gaming-laptops/"]
+    ]
+  },
+
 };
