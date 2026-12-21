@@ -6227,5 +6227,112 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer R17 10.1-inch business tablet specification", "/tablets/wb-tb-04/"]
     ]
   },
+  "24-27-inch-all-in-one-picks-d4-d3-d1": {
+    slug: "24-27-inch-all-in-one-picks-d4-d3-d1",
+    title: "24 and 27-Inch All-in-One Picks: D4, D3 and D1 for Counters, Offices and Showrooms",
+    description: "Which Weiboer 24, 27 or 32-inch all-in-one PC suits a shop counter, a video-call office or a showroom: D4, D3 and D1 compared on touch, camera, size and graphics wording, plus what to confirm on a sample.",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    intro: "The D-series all-in-one PCs share one platform recipe: Intel Core i3/i5/i7 options, DDR4 memory up to 32GB, SSD storage up to 2TB and a choice of Windows 10 or Windows 11. That moves the buying decision to the panel and the features around it. This shortlist matches three of those platforms to the desk or counter they fit best, using only the specifications published on each Weiboer product page, and flags the lines that still need confirmation.",
+    sections: [
+      {
+        heading: "Start with what the three D-series platforms share",
+        paragraphs: [
+          "Weiboer's D1, D3 and D4 listings all describe the same base recipe: Intel Core i3, i5 or i7 processor options, DDR4 memory in 8GB, 16GB or 32GB steps, SSD storage from 128GB to 2TB, Windows 10 or Windows 11, and Bluetooth 4.2 with Wi-Fi as standard, with Bluetooth 5.2 and Wi-Fi 6 listed as an option. Each lists a MOQ of 1 piece on the supplier page, so a single desk can be trialled before a fleet order.",
+          "Because the platform lines match, the differences that matter are the panel sizes, whether touch is offered, the camera, and how graphics are described. Read those four lines first; the rest is a configuration choice."
+        ],
+        bullets: [
+          "Shared: Intel Core i3 / i5 / i7 options, DDR4 up to 32GB, SSD up to 2TB",
+          "Shared: Windows 10 or Windows 11; Bluetooth 4.2 + Wi-Fi listed, Bluetooth 5.2 + Wi-Fi 6 optional",
+          "Shared: MOQ of 1 piece listed on each supplier page; bulk pricing is not published"
+        ]
+      },
+      {
+        heading: "Shop counters and reception desks: D4",
+        paragraphs: [
+          "The D4 is listed in 24-inch and 27-inch sizes with a 1920 x 1080 IPS panel, 1000:1 contrast and a 5 ms response time, and touch is listed as optional without being split by size. It is described in black with a keyboard and mouse, and the interfaces line names HDMI, VGA / COM, LAN and six USB ports in the description, with a note to confirm the final I/O.",
+          "That makes the D4 the straightforward pick for a checkout counter or reception desk that needs one clean Full HD screen, with touch added only if staff actually use it. The specification table does not list a camera, so if the desk also runs video calls, confirm the camera on the sample or step up to the D3."
+        ],
+        bullets: [
+          "24-inch and 27-inch, 1920 x 1080 IPS, touch optional",
+          "Integrated graphics; Intel Core i3 / i5 / i7 options",
+          "No camera listed on the D4 specification table; confirm before ordering for video calls"
+        ]
+      },
+      {
+        heading: "Offices that run video calls: D3",
+        paragraphs: [
+          "The D3 lists a pop-up privacy camera and dual microphones, which is the feature that separates it from the D4 for a desk that joins meetings all day. Its sizes are split by touch: a 24-inch touch option and a 27-inch non-touch version, on a 16:9 LED / IPS panel.",
+          "Two lines on the D3 listing need to be fixed before you sample. The title gives 1920 x 1080 while the description also mentions 2560 x 1440, so ask for the exact panel per size. The graphics line lists integrated graphics, while GTX 1650 4GB and RTX 3060 12GB appear as options in the listing text, so treat the GPU as a configuration item to confirm, including its power and cooling."
+        ],
+        bullets: [
+          "24-inch touch option / 27-inch non-touch, 16:9 LED / IPS",
+          "Pop-up privacy camera and dual microphones listed",
+          "Confirm the panel resolution and the GPU SKU (if any) on the quotation and the sample"
+        ]
+      },
+      {
+        heading: "Showroom walls and 32-inch statements: D1",
+        paragraphs: [
+          "The D1 is the only one of the three listed at 32 inches, alongside 24-inch and 27-inch options, all at 1920 x 1080 IPS with no touch listed. It is also the model that names its chassis: an aluminum-alloy stand and ABS enclosure.",
+          "The listing uses gaming-ready and discrete-GPU-ready wording, but the specification table lists integrated graphics and no confirmed discrete GPU SKU. If a showroom or lobby display is the job, a 32-inch screen on a counter-height stand with no touch requirement, the D1 is the size pick; if the program expects a discrete GPU, get the exact SKU in writing first."
+        ],
+        bullets: [
+          "24-inch, 27-inch or 32-inch, 1920 x 1080 IPS, no touch listed",
+          "Aluminum-alloy stand and ABS enclosure listed",
+          "Discrete-GPU wording only; no confirmed GPU SKU in the specification table"
+        ]
+      },
+      {
+        heading: "Match the model to the job before you compare price",
+        paragraphs: [
+          "Put the three side by side in the order a buyer actually asks the question. A counter that needs touch should look at the D4 or the 24-inch D3; an office desk with video calls should start at the D3 because of the camera and microphones; a lobby or showroom that needs the largest screen should look at the 32-inch D1.",
+          "If the requirement includes a VESA mount or a rotating, height-adjustable stand, check the T3 in the same catalog: it lists 22, 24 and 27-inch sizes, a fixed or height-adjustable rotating stand, VESA mounting and a 24-inch touch option. That is a stand decision rather than a panel decision, so settle it before choosing between the three D-series platforms."
+        ],
+        bullets: [
+          "Touch on a counter: D4 with optional touch, or the 24-inch D3",
+          "Video calls with a privacy camera: D3",
+          "Largest screen, no touch: D1 at 32 inches",
+          "VESA or rotating stand required: compare the T3 before ordering"
+        ]
+      },
+      {
+        heading: "What to fix on the quotation and the sample",
+        paragraphs: [
+          "Each of these platforms is configurable, so the quotation should read like a bill of materials rather than a model name. The D1, D3 and D4 pages all list minor, drawing-based, sample-based and full customization options, and the D3 page also names size, touch, resolution, CPU, GPU, RAM, SSD, camera, wireless, colour and branding as configurable items.",
+          "The supplier pages do not publish bulk prices, lead times or warranty terms, and the D-series pages list a MOQ of 1 piece. Ask for those in writing together with the configuration below, and keep one approved sample as the reference for the production run."
+        ],
+        bullets: [
+          "Exact CPU tier, memory size, SSD capacity and Windows version",
+          "Touch by size, camera and microphones, and the panel resolution per size",
+          "GPU SKU (if any) plus its power and cooling",
+          "Wireless option: Bluetooth 4.2 + Wi-Fi or Bluetooth 5.2 + Wi-Fi 6",
+          "Port list as it will ship, plus logo, boot logo and packaging proof",
+          "Written bulk MOQ, lead time and warranty terms"
+        ]
+      }
+    ],
+    faq: [
+      ["What is the difference between the D3 and the D4?", "Both are listed at 24 and 27 inches with Intel Core i3/i5/i7 options, DDR4 up to 32GB and SSD up to 2TB. The D3 adds a pop-up privacy camera and dual microphones and splits touch by size (24-inch touch option, 27-inch non-touch). The D4 lists touch as optional without splitting it by size and does not list a camera."],
+      ["Does the D3 have a 2560 x 1440 panel?", "The D3 title states 1920 x 1080, while its description also mentions 2560 x 1440. Confirm the exact panel for the size and SKU you order on the quotation and the approved sample."],
+      ["Which model comes in 32 inches?", "The D1 is listed at 24, 27 and 32 inches, all 1920 x 1080 IPS with no touch listed. The D3 and D4 are listed at 24 and 27 inches."],
+      ["Is a discrete GPU included on the D3 or D1?", "The specification tables list integrated graphics. The D3 text mentions GTX 1650 4GB and RTX 3060 12GB options, and the D1 uses discrete-GPU-ready wording, but no confirmed GPU SKU is published. Confirm the SKU, its power and cooling in writing."],
+      ["What is the MOQ?", "The supplier pages for the D1, D3 and D4 list a MOQ of 1 piece. Bulk pricing, lead time and warranty terms are not published on the catalog pages, so request a quotation for your configuration, quantity and destination."]
+    ],
+    links: [
+      ["D4 24 / 27-inch All-in-One PC", "/all-in-one-pcs/d4/"],
+      ["D3 24 / 27-inch All-in-One PC", "/all-in-one-pcs/d3/"],
+      ["D1 24 / 27 / 32-inch All-in-One PC", "/all-in-one-pcs/d1/"],
+      ["T3 22 / 24 / 27-inch All-in-One PC", "/all-in-one-pcs/t3/"],
+      ["All-in-One PCs", "/all-in-one-pcs/"]
+    ],
+    sources: [
+      ["Weiboer D4 24 / 27-inch all-in-one PC specification", "/all-in-one-pcs/d4/"],
+      ["Weiboer D3 24 / 27-inch all-in-one PC specification", "/all-in-one-pcs/d3/"],
+      ["Weiboer D1 24 / 27 / 32-inch all-in-one PC specification", "/all-in-one-pcs/d1/"],
+      ["Weiboer T3 22 / 24 / 27-inch all-in-one PC specification", "/all-in-one-pcs/t3/"],
+      ["Weiboer All-in-One PC catalog", "/all-in-one-pcs/"]
+    ]
+  },
 
 };
