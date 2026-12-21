@@ -48,10 +48,10 @@ export const industrialProducts: IndustrialProduct[] = [
   },
   {
     slug: "kp-18", code: "KP-18", name: "KP-18 Rugged Mobile Computer", segment: "MOBILE COMPUTER",
-    summary: "A rugged handheld computer listing for mobile field tasks. The source highlights 4G connectivity and an Android interface.",
+    summary: "Evaluate the KP-18 Android 12 handheld for field data entry. Confirm LTE bands, NFC and scanner options for your application.",
     highlights: ["Android 12 listed", "4G LTE shown", "NFC mentioned", "Handheld format"],
     specs: [["System", "Android 12 listed"], ["Network", "Supplier title mentions 4G / 5G; product artwork shows 4G LTE. Confirm selected version."], ["NFC / scanner", "Mentioned in supplier title; exact module and implementation require confirmation"], ["Processor / memory", "Not confirmed in accessible supplier specifications"], ["Battery / protection", "Not confirmed in accessible supplier specifications"]],
-    detailCount: 1, note: "Supplier images for this listing also include graphics of other product families; those cross-model images have been excluded from this page.",
+    detailCount: 1, note: "For a KP-18 pilot, send your carrier, app version and a sample barcode or NFC tag type. Ask for the scanner part number and radio bands in writing. Test one offline entry and check that it syncs exactly once when coverage returns.",
   },
   {
     slug: "ks-10", code: "KS-10", name: "KS-10 Rugged Smartphone", segment: "RUGGED PHONE",

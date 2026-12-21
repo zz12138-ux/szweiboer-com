@@ -13,6 +13,48 @@ export type BlogPost = {
 };
 
 export const blogPosts: Record<string, BlogPost> = {
+  "kp-18-vs-kp-36-warehouse-scanner-test": {
+    slug: "kp-18-vs-kp-36-warehouse-scanner-test",
+    title: "KP-18 vs KP-36: A Warehouse Scanner Sample Test",
+    description: "Compare two Android handhelds for warehouse picking. Test barcode entry, keypad corrections and offline sync before approving a bulk order.",
+    published: "2026-12-19",
+    updated: "2026-12-19",
+    intro: "Start with the KP-36 if pickers enter quantities on physical keys throughout a shift. Consider the KP-18 for field forms that may also require NFC. Ask for the exact scan engine on both samples before comparing speed.",
+    comparison: {
+      category: "Industrial equipment", caption: "What to verify on each sample",
+      columns: ["Check", "KP-18", "KP-36"],
+      rows: [
+        ["App compatibility", "Android 12 listed", "Android 14 listed"],
+        ["Manual corrections", "Check the input method with your field app", "Test the physical keypad with gloves"],
+        ["Data capture", "Confirm NFC and scanner modules", "Confirm which scanner option is fitted"],
+        ["Shift coverage", "Request battery capacity and runtime test", "Removable 5000 mAh battery listed. Verify swap procedure"]
+      ],
+      link: "Compare industrial handhelds", href: "/industrial-equipment/", action: "Request a handheld sample quote",
+      prompt: "Include KP-18 or KP-36, label format, destination country, sample quantity and expected order volume."
+    },
+    sections: [
+      { heading: "Run the same pick on both devices", paragraphs: [
+        "Use a test account in your warehouse app. Prepare a clean label, a faded label and a glossy label under the lighting used at the picking station. Keep the distance and operator the same for each device.",
+        "Scan a location, scan the item, enter a quantity of 12 and correct it to 10. Check that the saved line contains the right item and quantity. A scanner that sends Enter automatically may submit the form before the operator can correct it."
+      ] },
+      { heading: "Check what happens when coverage drops", paragraphs: [
+        "If the app supports offline work, disconnect the test unit, save a pick and reconnect. Check the server record against the local queue. A duplicate stock movement matters even if the scan itself was fast."
+      ], bullets: [
+        "Record the model, scanner module, Android build and app version.",
+        "For each label, log first-read successes out of ten attempts and any incorrect values.",
+        "Record correction time, missed key presses and the number of records after reconnecting."
+      ] },
+      { heading: "Translate the result into a purchase order", paragraphs: [
+        "Require accurate inventory records before comparing speed. If both samples pass, use correction time and battery handling to break the tie. Attach the approved configuration to the order and agree which component substitutions require another sample."
+      ] }
+    ],
+    faq: [
+      ["Can a camera scan stand in for the requested scan engine?", "A camera test only verifies that camera workflow. Repeat the test with the quoted module and trigger if those are required in production."],
+      ["Does either listing guarantee compatibility with our warehouse app?", "No. Ask your software provider which Android builds and scanner input modes it supports, then run the test on the proposed hardware."]
+    ],
+    links: [["KP-18 mobile computer", "/industrial-equipment/kp-18/"], ["KP-36 keypad PDA", "/industrial-equipment/kp-36/"]],
+    sources: [["KP-18 configuration notes", "/industrial-equipment/kp-18/"], ["KP-36 configuration notes", "/industrial-equipment/kp-36/"]]
+  },
   "projector-ports-android-wireless-buyer-guide": {
     slug: "projector-ports-android-wireless-buyer-guide",
     title: "Projector Ports, Android Version and Wireless: What to Check Before You Order",
