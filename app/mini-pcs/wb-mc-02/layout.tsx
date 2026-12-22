@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Intel N95 / N100 / N150 Mini PC OEM & ODM | DDR5, WiFi 6, Dual LAN | Weiboer",
+  title: "N5 Mini PC | Intel N95, N100 or N150 | Weiboer",
   description:
-    "Shenzhen OEM/ODM Intel N95/N100/N150 mini PC with 12GB LPDDR5, dual HDMI, DisplayPort, WiFi 6 and dual RJ45 LAN. Low MOQ, custom logo and packaging.",
+    "Compare N95, N100 and N150 versions of the Weiboer N5 Mini PC. Request a 1-unit sample or a bulk quote with your storage, OS and branding requirements.",
   alternates: { canonical: "/mini-pcs/wb-mc-02" },
   openGraph: {
     title: "Intel N95 / N100 / N150 Mini PC OEM & ODM — Weiboer",

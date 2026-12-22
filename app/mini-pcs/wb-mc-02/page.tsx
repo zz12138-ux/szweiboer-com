@@ -3,6 +3,7 @@
 import { useState } from "react";
 import "../../laptops/fd16/product-detail.css";
 import "../../laptops/product-spec.css";
+import "./buying.css";
 import { ProductStructuredData } from "../../components/StructuredData";
 
 const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
@@ -50,11 +51,34 @@ const specs: Array<[string, string]> = [
   ["MOQ", "1 pc for samples · bulk pricing available"],
   ["Lead Time", "About 7 days for standard orders; customization and bulk schedules are confirmed in your quotation"],
 ];
+const cpuChoices = [
+  ["N95 · Basic tasks", "Consider N95 for simple POS stations, browser-based work and light office tasks. Ask for an itemized quote to see whether it offers a cost advantage for your build."],
+  ["N100 · Standard office fleet", "Start with N100 for shared desks, classrooms or routine office work. It has the same 3.4 GHz maximum turbo as N95 and a lower Intel processor power rating."],
+  ["N150 · Compare for busier workloads", "Sample N150 alongside N100 if users run several browser tabs and office apps at the same time. Its maximum turbo is 3.6 GHz. Run your own apps to see whether the higher clock is worth the quoted price difference."],
+];
+const sampleInquiry = whatsapp + encodeURIComponent([
+  "Hello Weiboer, I would like to quote an N5 mini PC sample.",
+  "CPU (N95 / N100 / N150 / please recommend):",
+  "RAM and SSD capacity:",
+  "Operating system and license required:",
+  "Sample quantity:",
+  "Destination country and postal code:",
+  "Please confirm the sample price, availability, shipping cost and dispatch date.",
+].join("\n"));
+const bulkInquiry = whatsapp + encodeURIComponent([
+  "Hello Weiboer, please quote a bulk order for the N5 mini PC.",
+  "CPU (N95 / N100 / N150 / please recommend):",
+  "RAM, SSD capacity and operating system:",
+  "Quantity or volume tiers to quote:",
+  "Logo, boot logo and packaging requirements:",
+  "Destination country and required delivery date:",
+  "Please confirm unit pricing by quantity, bulk MOQ, production lead time and shipping terms.",
+].join("\n"));
+
 const sampleBulkTerms: Array<[string, string]> = [
-  ["Sample", "Sample orders from 1 unit. Confirm the configuration sheet before ordering samples."],
-  ["Bulk order", "Bulk pricing and production schedule are quoted for your target configuration, quantity and branding scope."],
-  ["Lead time", "7 days applies to confirmed standard orders only. Customization and bulk schedules are confirmed in your quote."],
-  ["Approval", "Approve the sample configuration in writing before bulk production begins."],
+  ["Request a sample", "Samples start at 1 unit. Send the CPU, RAM, SSD, operating system, sample quantity and destination postcode. Ask for the configuration sheet, sample price, shipping cost and dispatch date."],
+  ["Request bulk pricing", "Send the exact build, estimated quantity, branding or packaging requirements, destination and delivery target. Ask for unit prices by quantity, bulk MOQ, production lead time and shipping terms."],
+  ["Approve the build", "Test your apps, storage, ports and displays on the sample. Confirm the approved configuration and any branding in writing before bulk production."],
 ];
 const supportTerms: Array<[string, string]> = [
   ["Warranty", "1 year standard warranty for the listed configuration. Confirm the warranty terms for your selected configuration in writing."],
@@ -110,11 +134,27 @@ export default function WBMC02Page() {
           <h1>{title}</h1>
           <p className="detailLead">A compact Intel mini PC for office deployment, remote workstations, digital signage, learning and multi-screen projects. Choose N95, N100 or N150 with custom branding and packaging.</p>
           <div className="detailHighlights"><span>Intel N95 / N100 / N150</span><span>12GB LPDDR5</span><span>Up to 2TB M.2 SSD</span><span>WiFi 6 + dual LAN</span><span>Triple-screen 4K</span></div>
-          <div className="detailFacts"><div><b>MOQ</b><strong>1 pc</strong></div><div><b>LEAD TIME</b><strong>About 7 days (standard)</strong></div></div>
-          <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>
+          <div className="detailFacts"><div><b>SAMPLE MOQ</b><strong>1 unit</strong></div><div><b>BULK ORDERS</b><strong>Pricing by quotation</strong></div></div>
+          <div className="n5BuyingActions">
+            <a className="detailWhatsapp" href={sampleInquiry} target="_blank" rel="noreferrer" data-track-event="whatsapp-wb-mc-02-sample">Chat on WhatsApp for a Sample <b>↗</b></a>
+            <a className="detailWhatsapp n5BulkQuote" href={bulkInquiry} target="_blank" rel="noreferrer" data-track-event="whatsapp-wb-mc-02-bulk">Get Bulk Pricing <b>↗</b></a>
+          </div>
           <p className="customizationNote">Product logo · Boot logo · OS language · Hardware configuration · Retail packaging</p>
         </div>
       </section>
+
+      <section className="detailSpecs" aria-labelledby="n5-cpu-heading">
+        <div className="specHead">
+          <h2 id="n5-cpu-heading">Which N5 Mini PC configuration should you choose?</h2>
+          <p className="n5CpuNote">All three CPUs have four cores and four threads. Compare the same RAM, SSD and OS when requesting prices. Processor power ratings describe the CPU. Ask for whole-unit power measurements if energy use matters to your project.</p>
+          <a href="https://www.intel.com/content/www/us/en/support/articles/000100305/processors.html">See Intel processor specifications ↗</a>
+        </div>
+        <div className="specGrid">
+          {cpuChoices.map(([label, details]) => <dl key={label}><dt>{label}</dt><dd>{details}</dd></dl>)}
+        </div>
+      </section>
+
+      <section className="detailSpecs" aria-label="Sample and bulk order terms"><div className="specHead"><p>SAMPLE &amp; BULK ORDER TERMS · {productCode}</p><h2>How to move from sample<br /><span>to bulk order.</span></h2></div><div className="specGrid">{sampleBulkTerms.map(([label, value]) => <dl key={label}><dt>{label}</dt><dd>{value}</dd></dl>)}</div></section>
 
       <section className="detailIntro"><p>PRODUCT DETAILS</p><h2>Compact computing.<br /><span>Ready for your brand.</span></h2></section>
       <section className="detailImages">{details.map((image, index) => <img src={image} alt={`${productCode} product detail ${index + 1}`} key={image} width="1400" height="1400" loading="lazy" decoding="async" />)}</section>
@@ -122,7 +162,6 @@ export default function WBMC02Page() {
       <section className="detailSpecs"><div className="specHead"><p>TECHNICAL SPECIFICATIONS · {productCode}</p><h2>Flexible configurations for<br /><span>every compact workstation.</span></h2></div><div className="specGrid">{specs.map(([label, value]) => <dl key={label}><dt>{label}</dt><dd>{value}</dd></dl>)}</div></section>
       <section className="detailFaq"><div className="faqHead"><p>FAQ · N5 OEM / ODM</p><h2>Buyer questions,<br /><span>answered before sampling.</span></h2></div><div className="faqList">{faqs.map(([question, answer]) => <article className="faqItem" key={question}><h3>{question}</h3><p>{answer}</p></article>)}</div></section>
       <section className="detailBottomCta" data-track-event="whatsapp-wb-mc-02-cta"><p>LOW MOQ · OEM / ODM · FACTORY DIRECT</p><h2>Ready to launch your<br /><span>mini PC product line?</span></h2><a href={inquiry} target="_blank" rel="noreferrer">Ask for {productCode} specifications on WhatsApp <b>↗</b></a></section>
-      <section className="detailSpecs" aria-label="Sample and bulk order terms"><div className="specHead"><p>SAMPLE &amp; BULK ORDER TERMS · {productCode}</p><h2>How to move from sample<br /><span>to bulk order.</span></h2></div><div className="specGrid">{sampleBulkTerms.map(([label, value]) => <dl key={label}><dt>{label}</dt><dd>{value}</dd></dl>)}</div></section>
       <section className="detailSpecs" aria-label="Warranty and support"><div className="specHead"><p>WARRANTY &amp; SUPPORT · {productCode}</p><h2>Who to contact<br /><span>if something goes wrong.</span></h2></div><div className="specGrid">{supportTerms.map(([label, value]) => <dl key={label}><dt>{label}</dt><dd>{value}</dd></dl>)}</div></section>
       <section className="detailBottomCta" data-track-event="whatsapp-wb-mc-02-request"><p>SPECIFICATION SHEET · {productCode}</p><h2>Request the current<br /><span>configuration sheet.</span></h2><a href={specInquiry} target="_blank" rel="noreferrer">Request the Current Configuration Sheet <b>↗</b></a></section>
 

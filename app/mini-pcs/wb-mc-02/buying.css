@@ -1,0 +1,29 @@
+.n5BuyingActions {
+  display: grid;
+  gap: 10px;
+  max-width: 390px;
+}
+
+.n5BuyingActions .detailWhatsapp {
+  gap: 12px;
+  background: #087549;
+}
+
+.n5BuyingActions .n5BulkQuote {
+  background: var(--fd-navy);
+}
+
+.detailSpecs .specHead .n5CpuNote {
+  margin: 14px 0 8px;
+  color: #48546b;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.55;
+  text-transform: none;
+}
+
+.n5CpuNote + a {
+  color: var(--fd-blue);
+  text-decoration: underline;
+}
