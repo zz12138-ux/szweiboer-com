@@ -6334,5 +6334,113 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer All-in-One PC catalog", "/all-in-one-pcs/"]
     ]
   },
+  "all-in-one-pc-ddr3-vs-ddr4-ssd-hdd-buyer-guide": {
+    slug: "all-in-one-pc-ddr3-vs-ddr4-ssd-hdd-buyer-guide",
+    title: "All-in-One PC Memory and Storage: DDR3 vs DDR4 and SSD vs HDD on an OEM Quote",
+    description: "Which Weiboer all-in-one PC platforms list DDR3 and which list DDR4, where HDD options or a 2.5-inch drive bay still appear, and what to write on the quotation before you approve a sample.",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    intro: "Two all-in-one PCs can look identical on a quotation and still sit on different memory generations. In the Weiboer catalog, the 21.5-inch K2 and K4, the 24-inch K7 and the 24 / 27-inch Z5 list DDR3 memory, while the F1-Y, T3, N-S, T1-S, HWC, D3, D4, D1, UW-2, F6-ST and UW30 platforms list DDR4. This guide explains what those lines mean on an OEM quote, where HDD storage still appears, and which questions to settle before a sample is approved.",
+    sections: [
+      {
+        heading: "Read the memory line first: DDR3 and DDR4 split the catalog",
+        paragraphs: [
+          "Each all-in-one PC page in the Weiboer catalog names its memory generation in the highlights row. The older platforms — K2, K4, Z5 and K7 — list DDR3, with capacities starting at 4GB. The flat-panel and ultrawide platforms list DDR4, most of them in 8GB, 16GB or 32GB steps.",
+          "DDR3 and DDR4 are different memory generations and are not interchangeable on the same board, so this line is not a cosmetic detail. It tells you which platform family a quotation is built on, which operating system versions that family lists, and which processor options are attached to it."
+        ],
+        bullets: [
+          "DDR3 listed: K2 (21.5-inch), K4 (21.5 / 23.8-inch), Z5 (24 / 27-inch), K7 (24-inch)",
+          "DDR4 listed: F1-Y, T3, N-S, T1-S, HWC, D3, D4, D1, UW-2, F6-ST, UW30",
+          "Treat the memory line as a platform identifier, not a later upgrade option"
+        ]
+      },
+      {
+        heading: "The DDR3 platforms: K2, K4, Z5 and K7",
+        paragraphs: [
+          "The K2 and K4 are the entry point. Both list a 21.5-inch IPS panel at 1920 x 1080 (the K4 adds a 23.8-inch option), Intel Core i3/i5/i7 plus J1900 or AMD A6/A8/A10 processor options, 4GB, 8GB or 16GB of memory, and SSD options of 128GB, 256GB or 512GB alongside HDD options of 500GB, 1TB or 2TB. Both list Windows 7, Windows 8, Windows 10 and Linux compatibility, and both show a MOQ of 5 pieces for logo, packaging and graphic customisation.",
+          "The Z5 moves the same memory generation up to 24-inch and 27-inch screens. It lists Intel Core i5/i7 options, DDR3 memory in 4GB, 8GB, 16GB or 32GB steps, SSD storage from 128GB to 2TB, Windows 10 or Linux, and a MOQ of 1 piece.",
+          "The K7 is the 24-inch office model: Intel Core i3/i5/i7/i9 options, DDR3 memory in 4GB or 8GB, SSD storage from 128GB to 1TB, Windows 10 listed, and a MOQ of 1 piece."
+        ],
+        bullets: [
+          "K2 / K4: 4 / 8 / 16GB, SSD 128–512GB or HDD 500GB–2TB, MOQ 5 pieces listed",
+          "Z5: 4 / 8 / 16 / 32GB, SSD 128GB–2TB, Windows 10 or Linux, MOQ 1 piece listed",
+          "K7: 4 / 8GB, SSD 128GB–1TB, Windows 10, MOQ 1 piece listed"
+        ]
+      },
+      {
+        heading: "The DDR4 platforms: 8GB to 32GB from 21.5 to 34 inches",
+        paragraphs: [
+          "The current flat-panel families — F1-Y, T3, N-S, T1-S, HWC and the D-series D3, D4 and D1 — list DDR4 memory in 8GB, 16GB or 32GB steps with SSD storage from 128GB to 2TB, Intel Core i3/i5/i7 options and Windows 10 or Windows 11. The same pages carry the panel and feature choices described on each product page: the T3 lists 22, 24 and 27-inch sizes with a VESA-compatible stand option, the D3 lists a pop-up privacy camera and dual microphones, and the HWC lists a metal stand in gunmetal grey or white.",
+          "The ultrawide pair sits on the same DDR4 footing but with wider options. The UW-2 lists a 30-inch 21:9 2560 x 1080 panel with DDR4 8 / 16 / 32GB and SSD up to 2TB. The UW30 lists a 34-inch curved 3440 x 1440 panel with DDR4 options from 4GB to 32GB, SSD up to 2TB and HDD options also listed, at a MOQ of 5 pieces."
+        ],
+        bullets: [
+          "F1-Y, T3, N-S, T1-S, HWC, D3, D4, D1: DDR4 8 / 16 / 32GB, SSD 128GB–2TB",
+          "UW-2: DDR4 8 / 16 / 32GB, SSD 128GB–2TB, 30-inch ultrawide",
+          "UW30: DDR4 4 / 8 / 16 / 32GB options, SSD up to 2TB plus HDD options, MOQ 5 pieces listed"
+        ]
+      },
+      {
+        heading: "Where HDD storage and a 2.5-inch bay still appear",
+        paragraphs: [
+          "Most DDR4 platforms in the catalog list SSD only, which keeps the bill of materials simple. Three listings still put HDD on the table: K2 and K4 list HDD options of 500GB, 1TB or 2TB beside the SSD choices, and UW30 lists HDD options alongside SSD storage up to 2TB.",
+          "If the project needs room for a second drive rather than a bigger one, look at the F6-ST. It is listed at 24 or 27 inches with an internal 2.5-inch drive bay for storage expansion, plus USB-C and an SD card reader among the listed interfaces — the only page in the catalog that names a drive bay outright."
+        ],
+        bullets: [
+          "HDD options listed: K2, K4, UW30",
+          "2.5-inch drive bay listed: F6-ST (24 / 27-inch)",
+          "SSD-only listings: the remaining DDR4 platforms, from 128GB to 2TB"
+        ]
+      },
+      {
+        heading: "What the memory generation drags along with it",
+        paragraphs: [
+          "Two further lines change with the platform family and are easy to miss on a short quotation. The first is the operating system: K2 and K4 list Windows 7, Windows 8, Windows 10 and Linux compatibility, Z5 lists Windows 10 or Linux, and K7 lists Windows 10; the DDR4 families list Windows 10 or Windows 11. If your deployment image is Windows 11, that line alone decides which family to quote.",
+          "The second is the processor list. Only K2 and K4 name J1900 and AMD A6/A8/A10 options beside Intel Core i3/i5/i7; the other platforms list Intel Core options, with K7 adding i9. Memory ceiling is the third: 8GB on K7, 16GB on K2 and K4, and up to 32GB on Z5 and the DDR4 families."
+        ],
+        bullets: [
+          "Windows 11 required: quote from the DDR4 families",
+          "Entry CPU or AMD option: only K2 and K4 list J1900 and AMD A6/A8/A10",
+          "Memory ceiling: 8GB on K7, 16GB on K2 / K4, 32GB on Z5 and the DDR4 platforms"
+        ]
+      },
+      {
+        heading: "What to write on the quotation and check on the sample",
+        paragraphs: [
+          "Because these platforms are configurable, a quotation that says only the model name leaves the memory, storage and operating system open. Ask for each of those lines in writing, together with the MOQ that applies to the platform: K2, K4 and UW30 list 5 pieces for logo, packaging and graphic customisation, while the other pages list 1 piece. The catalog does not publish prices, lead times or warranty terms, so request them for your configuration, quantity and destination.",
+          "Then confirm on the approved sample. Check the installed memory type and capacity in the system information, the drive that is actually fitted and its free capacity, and the Windows edition and build. If the project relies on a second drive bay or on HDD storage, verify it on the sample unit rather than on the listing text, and keep that unit as the reference for the production run."
+        ],
+        bullets: [
+          "Memory generation and capacity as fitted, confirmed in system information",
+          "SSD or HDD model and capacity; second bay if ordered",
+          "Windows edition and build, matching your deployment image",
+          "MOQ for the platform (1 piece or 5 pieces listed) plus written bulk terms",
+          "Logo, boot logo, packaging proof and final port list"
+        ]
+      }
+    ],
+    faq: [
+      ["Is DDR4 better than DDR3 on an all-in-one PC?", "DDR4 is the newer memory generation and is what the F1-Y, T3, N-S, T1-S, HWC, D3, D4, D1, UW-2, F6-ST and UW30 platforms list. DDR3 appears on K2, K4, Z5 and K7. The two are not interchangeable on one board, so choose the platform family first and then the capacity."],
+      ["Which all-in-one PCs still offer an HDD?", "K2 and K4 list HDD options of 500GB, 1TB or 2TB beside SSD options of 128GB to 512GB. UW30 lists HDD options as well as SSD storage up to 2TB. The F6-ST instead lists a 2.5-inch drive bay for adding a drive later."],
+      ["Which platforms can be quoted with Windows 11?", "The DDR4 families list Windows 10 or Windows 11. K2 and K4 list Windows 7, Windows 8, Windows 10 and Linux compatibility, Z5 lists Windows 10 or Linux, and K7 lists Windows 10. Confirm the exact edition and build on the quotation."],
+      ["What is the memory ceiling on each platform?", "K7 lists 4GB or 8GB. K2 and K4 list 4GB, 8GB or 16GB. Z5 lists up to 32GB, and the DDR4 platforms list 8GB, 16GB or 32GB, with UW30 listing options from 4GB to 32GB."],
+      ["What is the MOQ for these all-in-one PCs?", "K2, K4 and UW30 list a MOQ of 5 pieces for logo, packaging and graphic customisation. The other all-in-one platforms list a MOQ of 1 piece on the supplier page. Bulk pricing, lead time and warranty terms are not published in the catalog."]
+    ],
+    links: [
+      ["K2 21.5-inch All-in-One PC", "/all-in-one-pcs/k2/"],
+      ["K4 23.8-inch Business All-in-One PC", "/all-in-one-pcs/k4/"],
+      ["F6-ST 24 / 27-inch Expandable All-in-One PC", "/all-in-one-pcs/f6-st/"],
+      ["D4 24 / 27-inch All-in-One PC", "/all-in-one-pcs/d4/"],
+      ["All-in-One PCs", "/all-in-one-pcs/"]
+    ],
+    sources: [
+      ["Weiboer K2 21.5-inch all-in-one PC specification", "/all-in-one-pcs/k2/"],
+      ["Weiboer K4 23.8-inch all-in-one PC specification", "/all-in-one-pcs/k4/"],
+      ["Weiboer Z5 24 / 27-inch all-in-one PC specification", "/all-in-one-pcs/z5/"],
+      ["Weiboer K7 24-inch all-in-one PC specification", "/all-in-one-pcs/k7/"],
+      ["Weiboer F6-ST 24 / 27-inch expandable all-in-one PC specification", "/all-in-one-pcs/f6-st/"],
+      ["Weiboer UW30 34-inch curved all-in-one PC specification", "/all-in-one-pcs/uw30/"],
+      ["Weiboer All-in-One PC catalog", "/all-in-one-pcs/"]
+    ]
+  }
 
 };
