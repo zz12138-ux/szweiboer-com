@@ -6591,6 +6591,132 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer GR8 8-inch kids tablet specification", "/tablets/gr8/"],
       ["Weiboer All-in-One PC catalog", "/all-in-one-pcs/"]
     ]
+  },
+  "intel-n95-n100-n150-mini-pc-laptop-buyer-guide": {
+    slug: "intel-n95-n100-n150-mini-pc-laptop-buyer-guide",
+    title: "Intel N95 vs N100 vs N150: What the Three 4-Core Chips Change on an OEM Quote",
+    description: "How Intel Processor N95, N100 and N150 differ on Weiboer listings — turbo clocks, memory type, platform options — and which mini PCs and laptops list each one.",
+    published: "2026-12-23",
+    updated: "2026-12-23",
+    intro: "N95, N100 and N150 are all four-core, four-thread Intel Processor chips, so a quotation that only says \"Intel N-series\" hides the one choice that moves the price. This guide reads the three chips off Weiboer's own product pages, shows which mini PCs and laptops list each one, and explains what to put in writing before a sample is approved.",
+    comparison: {
+      category: "OEM platforms",
+      caption: "Where each Intel N-series chip is listed on Weiboer pages",
+      columns: ["Platform", "Listed CPU", "What the page says", "MOQ listed"],
+      rows: [
+        ["N5 mini PC (WB-MC-02)", "N95 / N100 / N150", "12GB LPDDR5 4800MHz, M.2 2242 up to 2TB, dual LAN", "1 pc for samples", "/mini-pcs/wb-mc-02/"],
+        ["N1 mini PC (WB-MC-03)", "N150", "Intel Processor N150 (4C/4T, up to 3.6GHz), DDR4 up to 64GB", "1 pc for sample", "/mini-pcs/wb-mc-03/"],
+        ["DS15 dual-screen laptop (WB-LT-04)", "N100 or N150", "N100 2.0-3.4 GHz or N150 2.0-3.6 GHz, 4C/4T", "1 pc for samples", "/laptops/wb-lt-04/"],
+        ["YG10 11-inch Yoga touch", "N100", "DDR4 up to 32GB, M.2 up to 2TB, 1kg listed", "1 piece listed", "/laptops/yg10/"],
+        ["FD15 dual 14-inch touch", "N150", "Dual 1920 x 1200 touch, DDR4 up to 32GB, Wi-Fi 6", "1 piece listed", "/laptops/fd15/"]
+      ],
+      link: "Browse Weiboer mini PCs", href: "/mini-pcs/",
+      action: "Request an N95, N100 or N150 configuration sheet",
+      prompt: "Name the platform, the CPU tier you are considering, memory, storage, operating system, sample quantity and destination country."
+    },
+    sections: [
+      {
+        heading: "One family, three chips: what actually changes",
+        paragraphs: [
+          "The three processors sit in the same Intel Processor N-series line and share the same core layout: four cores, four threads, integrated Intel UHD graphics and a low power envelope aimed at thin laptops, mini PCs, point-of-sale terminals and digital signage. What separates them is the maximum turbo clock, the launch generation and the small efficiency differences Intel published between them.",
+          "Weiboer's own DS15 page states the comparison plainly: N100 is the 2023 model with a 3.4 GHz turbo, while N150 is the 2025 refresh with a 3.6 GHz turbo and slightly better efficiency, and the two share the same platform. The N5 mini PC page adds the N95 to that picture, listing all three as configuration options on one chassis."
+        ],
+        bullets: [
+          "All three: 4 cores / 4 threads, Intel UHD integrated graphics, Windows 10 Pro / Windows 11 Pro / Linux listed",
+          "N100: listed at 2.0-3.4 GHz on the DS15 page",
+          "N150: listed at 2.0-3.6 GHz on the DS15 page and up to 3.6GHz on the N1 page",
+          "N95: offered as the entry option on the N5 mini PC and on Weiboer's N95 laptops"
+        ]
+      },
+      {
+        heading: "N95: the entry option for light, fixed tasks",
+        paragraphs: [
+          "Weiboer's N5 page positions N95 for simple POS stations, browser-based work and light office tasks, and suggests asking for an itemised quote to see whether it offers a cost advantage for that build. That is an honest way to read the chip: it is the lowest-cost route into the platform, not a different class of machine.",
+          "On laptops the N95 appears across several platforms, each aimed at a different size: the GA10 10.5-inch 3-in-1 with a 1920 x 1280 touchscreen and a 4500mAh battery, the YG14 14-inch Yoga touch with a 1920 x 1080 IPS panel and DDR4 16GB / 32GB listed, and the P15 15.6-inch, which is listed in two styles — a slim business model and a pink home/student model — both 1920 x 1080 with Intel N95."
+        ],
+        bullets: [
+          "N5 mini PC: N95 offered alongside N100 and N150 on the same chassis",
+          "GA10 10.5-inch 3-in-1: N95, DDR4 8/16/32GB, M.2 128GB-2TB listed, MOQ 1 piece",
+          "YG14 14-inch Yoga touch: N95, DDR4 16GB / 32GB, 5000mAh, 1 year warranty listed",
+          "P15 15.6-inch: N95, DDR4 up to 16GB on the business style, dual M.2 slots, 5000mAh"
+        ]
+      },
+      {
+        heading: "N100: the standard office fleet choice",
+        paragraphs: [
+          "Weiboer's N5 page steers buyers to start with N100 for shared desks, classrooms or routine office work, and notes that it has the same 3.4 GHz maximum turbo as the N95 with a lower Intel processor power rating. For a fleet of identical machines, that is the argument for N100: the same burst clock as the entry chip, positioned as the more efficient baseline.",
+          "On laptops the N100 is listed on the YG10 11-inch Yoga touch (1920 x 1280, DDR4 8/16/32GB, M.2 up to 2TB, 1kg, 2-year warranty listed) and on the P8 8-inch Yoga 2-in-1, where the product title names N95 while the options show an N100 variant. If a program is built around N100, ask for the exact CPU string on the configuration sheet rather than the family name."
+        ],
+        bullets: [
+          "N5 mini PC: N100 listed with the same 3.4 GHz maximum turbo as N95 and a lower processor power rating",
+          "DS15 dual-screen laptop (WB-LT-04): Intel Alder Lake-N N100 at 2.0-3.4 GHz, 4C/4T",
+          "YG10 11-inch Yoga touch: N100, DDR4 up to 32GB, 1kg listed, 2 years warranty listed",
+          "P8 8-inch 2-in-1: Intel N95 in the title, N100 option shown — confirm which one ships"
+        ]
+      },
+      {
+        heading: "N150: the refresh chip for busier desktops",
+        paragraphs: [
+          "The N5 page recommends sampling N150 alongside N100 if users run several browser tabs and office apps at the same time, and points out that its maximum turbo is 3.6 GHz — then adds the sentence that matters for a buyer: run your own apps to see whether the higher clock is worth the quoted price difference. Weiboer's DS15 page makes the same point from the laptop side, calling N150 the 2025 refresh with slightly better efficiency on the same platform.",
+          "Two platforms list N150 as the only or primary choice. The N1 mini PC (WB-MC-03) lists Intel Processor N150, 4C/4T, up to 3.6GHz with DDR4 3200MHz up to 64GB, an M.2 2280 SATA slot up to 2TB plus an optional 2.5-inch SSD/HDD bay, and dual HDMI 2.0. The FD15 dual 14-inch Yoga touch lists N150 with dual 1920 x 1200 touch displays, DDR4 up to 32GB and Wi-Fi 6 with Bluetooth 5.2."
+        ],
+        bullets: [
+          "N5 mini PC: N150 offered as the higher-turbo option, 3.6 GHz listed",
+          "N1 mini PC (WB-MC-03): N150 listed as the platform CPU, MOQ 1 pc for sample",
+          "FD15 dual 14-inch touch: N150 listed, 6500mAh battery, Wi-Fi 6 + Bluetooth 5.2",
+          "DS15 (WB-LT-04): N100 and N150 interchangeable on the same platform during production planning"
+        ]
+      },
+      {
+        heading: "Reading the N150 listings: one label to confirm",
+        paragraphs: [
+          "The N150 listings are not written identically. The DS15 page describes N150 as a Twin Lake refresh, while the FD15 product data records the same chip as Intel Alder Lake-N N150. The clock figures agree at 2.0-3.6 GHz, but the platform family label does not, so it is worth asking Weiboer to confirm the exact Intel part number on the quotation if the platform family matters to your project documentation.",
+          "Memory type also differs between N-series platforms, and it is not set by the CPU. The N5 mini PC lists 12GB LPDDR5 4800MHz, the N1 mini PC lists DDR4 3200MHz in 8GB to 64GB capacities, the DS15 lists DDR4 8GB to 32GB, and the P8 8-inch lists DDR5 12GB. Two machines with the same N100 or N150 can therefore have different upgrade paths, so the memory line belongs in the checklist next to the processor."
+        ],
+        bullets: [
+          "Ask for the full Intel part number and platform family in writing",
+          "Confirm whether memory is soldered LPDDR5/DDR5 or SO-DIMM DDR4 — upgrade paths differ",
+          "Compare the same RAM, SSD and operating system when requesting prices"
+        ]
+      },
+      {
+        heading: "A five-line checklist for an N-series quotation",
+        paragraphs: [
+          "A useful habit is to treat the processor line as a hypothesis and the rest of the configuration as the test. Ask for one sample per CPU you are seriously considering, on the same chassis where the platform allows it — the N5 mini PC and the DS15 both offer two or three of these chips — and load the real application mix: the browser tabs, the spreadsheet, the label printer software, the video wall player.",
+          "Then write down what you approved. The model code, the CPU string, the memory type and capacity, the storage interface (the N5 uses M.2 2242, the N1 uses M.2 2280 with an optional 2.5-inch bay), the operating system edition and the warranty terms all belong on the configuration sheet that the production batch is compared against."
+        ],
+        bullets: [
+          "One sample per CPU tier, same RAM / SSD / OS where the platform allows it",
+          "CPU: full Intel string, not just \"N-series\"",
+          "Memory: type, capacity, soldered or socketed",
+          "Storage: interface and form factor (M.2 2242 vs M.2 2280 vs 2.5-inch bay)",
+          "Ask separately for sample price, shipping cost, dispatch date, bulk MOQ and warranty terms"
+        ]
+      }
+    ],
+    faq: [
+      ["What is the difference between Intel N95, N100 and N150?", "All three are 4-core, 4-thread Intel Processor chips with integrated UHD graphics. Weiboer's DS15 page lists N100 at 2.0-3.4 GHz as the 2023 model and N150 at 2.0-3.6 GHz as the 2025 refresh with slightly better efficiency on the same platform. The N5 page lists N95 alongside both as the entry option."],
+      ["Which Weiboer mini PCs list these CPUs?", "The N5 mini PC (WB-MC-02) lists Intel N95, N100 or N150 with 12GB LPDDR5 and 1 pc for samples. The N1 mini PC (WB-MC-03) lists Intel Processor N150 with DDR4 up to 64GB, M.2 2280 plus an optional 2.5-inch bay, and 1 pc for sample."],
+      ["Which laptops list N95, N100 or N150?", "N95 appears on the GA10 10.5-inch 3-in-1, the YG14 14-inch Yoga touch and the P15 15.6-inch. N100 is listed on the YG10 11-inch Yoga touch and as an option on the P8 8-inch. N150 is listed on the DS15 dual-screen laptop (as an alternative to N100) and on the FD15 dual 14-inch touch. All of these pages list a 1-piece MOQ."],
+      ["Is N150 worth more than N100?", "The N5 page puts it as a test rather than a claim: sample N150 alongside N100 if users run several browser tabs and office apps at once, then judge whether the 3.6 GHz turbo is worth the quoted price difference. Ask for both prices against the same RAM, SSD and operating system."],
+      ["Do these chips support three displays or dual LAN?", "That depends on the platform, not the CPU. The N5 mini PC lists HDMI x2 plus DisplayPort 1.4 for triple-screen 4K output and dual RJ45 LAN. The N1 mini PC lists HDMI 2.0 x2 and one RJ45 port. Confirm the exact port set on the configuration sheet."]
+    ],
+    links: [
+      ["N5 Intel N95 / N100 / N150 mini PC", "/mini-pcs/wb-mc-02/"],
+      ["N1 Intel N150 mini PC", "/mini-pcs/wb-mc-03/"],
+      ["DS15 dual-screen laptop (N100 / N150)", "/laptops/wb-lt-04/"],
+      ["YG10 11-inch Yoga touch laptop (Intel N100)", "/laptops/yg10/"],
+      ["FD15 dual 14-inch touch laptop (Intel N150)", "/laptops/fd15/"]
+    ],
+    sources: [
+      ["Weiboer N5 mini PC specification", "/mini-pcs/wb-mc-02/"],
+      ["Weiboer N1 mini PC specification", "/mini-pcs/wb-mc-03/"],
+      ["Weiboer DS15 dual-screen laptop specification", "/laptops/wb-lt-04/"],
+      ["Weiboer YG10 11-inch Yoga touch laptop specification", "/laptops/yg10/"],
+      ["Weiboer FD15 dual 14-inch touch laptop specification", "/laptops/fd15/"],
+      ["Weiboer laptop CPU suffixes guide", "/blog/laptop-cpu-suffixes-u-h-hk-hx-hs-n-buyer-guide/"],
+      ["Weiboer Mini PC catalog", "/mini-pcs/"]
+    ]
   }
 
 };
