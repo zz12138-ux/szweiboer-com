@@ -6717,6 +6717,128 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer laptop CPU suffixes guide", "/blog/laptop-cpu-suffixes-u-h-hk-hx-hs-n-buyer-guide/"],
       ["Weiboer Mini PC catalog", "/mini-pcs/"]
     ]
+  },
+  "rugged-phone-picks-x27-x16-ks20-ks10": {
+    slug: "rugged-phone-picks-x27-x16-ks20-ks10",
+    title: "Rugged Phone Picks: X27, X16, KS-20 and KS-10 Compared",
+    description: "Four Weiboer rugged Android phones compared on display, chipset, Android version, battery, extra features and listed MOQ, plus what to confirm on a sample.",
+    published: "2026-12-23",
+    updated: "2026-12-23",
+    intro: "Weiboer lists four rugged Android phones across its phone and industrial catalogs: the X27, the X16, the KS-20 and the KS-10. All four are 6.8-inch IP68 designs with 128GB of storage, so a quotation that only says rugged phone hides the differences that matter. This shortlist compares what each product page states and separates the confirmed lines from the ones that still need to be settled on a sample.",
+    comparison: {
+      category: "Rugged phones",
+      caption: "Four rugged phones on Weiboer pages, line by line",
+      columns: ["Model", "What the page lists", "MOQ listed"],
+      rows: [
+        ["X27 rugged phone", "6.8-inch 1640 × 720 · G85 octa-core · Android 14 · 8GB + 128GB · 10000mAh · IP68 · NFC, night vision camera, IR remote", "1 piece", "/phones/x27/"],
+        ["X16 rugged phone", "6.8-inch 1640 × 720 · G85 octa-core · Android 14 · 8GB + 128GB · 10000mAh · IP68 · NFC listed", "1 piece", "/phones/x16/"],
+        ["KS-20 rugged smartphone", "6.8-inch 2048 × 1020 · 4G / 5G versions · 6GB + 128GB · Android 12 / 13 by version · 9600mAh, 66W charging · IP68", "Confirm on quotation", "/industrial-equipment/ks-20/"],
+        ["KS-10 rugged smartphone", "6.8-inch 2048 × 1020 · MT6789 (4G) / MT6877 (5G) · 6GB + 128GB · Android 12 (4G) / 13 (5G) · 9600mAh (4G) / 6200mAh (5G), 66W · IP68", "Confirm on quotation", "/industrial-equipment/ks-10/"]
+      ],
+      link: "Compare rugged phones and handhelds", href: "/industrial-equipment/",
+      action: "Request a rugged phone sample quote",
+      prompt: "Name the model or models, the 4G or 5G version where it applies, the sample quantity, the destination country and your expected order volume."
+    },
+    sections: [
+      {
+        heading: "Four 6.8-inch rugged phones, two catalogs",
+        paragraphs: [
+          "Weiboer's phone catalog lists the X27 and the X16, and the industrial equipment catalog lists the KS-20 and the KS-10. All four are 6.8-inch Android phones with an IP68 rating and NFC listed, so on a quick scan they look interchangeable. The differences sit in the Android version, the listed battery capacity, the display resolution and how much of the specification the page leaves for confirmation.",
+          "Where a page states a single value, that value can be checked against the approved sample. Where a page records two values for the same field, or notes that processor and camera fields conflict, those lines belong in the quotation as open questions rather than in marketing copy."
+        ],
+        bullets: [
+          "X27 and X16: Android 14.0 listed, 8GB RAM, 10000mAh, MOQ 1 piece.",
+          "KS-20 and KS-10: 2048 × 1020 display listed, 6GB RAM, 4G and 5G versions.",
+          "All four: 6.8-inch display, 128GB storage, IP68 and NFC listed."
+        ]
+      },
+      {
+        heading: "X27: the Android 14 option with night vision and an IR remote",
+        paragraphs: [
+          "The X27 is listed with a 6.8-inch 1640 × 720 display, a G85 octa-core processor, 8GB RAM and 128GB storage with TF card expansion up to 512GB. It runs Android 14.0, supports 4G LTE dual-SIM, and lists a 32MP front camera and a 64MP rear camera. A 10000mAh battery, fingerprint and face unlock, NFC, a night vision camera and an infrared remote make up the rest of the specification table.",
+          "That makes the X27 the pick when the device also works as a field tool. The night vision camera and infrared remote are listed on the X27 page and not on the X16 page, and the 8GB memory with Android 14 sits above the 6GB and Android 12 or 13 lines of the KS models. Durability is listed as IP68 water-resistant, shock-resistant and dust-resistant; request test documentation for the exact model if your tender or customer requires it."
+        ],
+        bullets: [
+          "Listed: 6.8-inch 1640 × 720, G85 octa-core, 8GB + 128GB, TF expansion up to 512GB.",
+          "Listed: Android 14.0, 4G LTE dual-SIM, 32MP front and 64MP rear cameras.",
+          "Listed: 10000mAh, IP68, fingerprint and face unlock, NFC, night vision camera, IR remote.",
+          "MOQ: 1 piece listed."
+        ]
+      },
+      {
+        heading: "X16: the same core platform without the extra tools",
+        paragraphs: [
+          "The X16 page carries the same core specification as the X27: 6.8-inch 1640 × 720 display, G85 octa-core, 8GB RAM, 128GB storage with TF expansion up to 512GB, Android 14.0, 4G LTE dual-SIM, 32MP front and 64MP rear cameras, 10000mAh battery, IP68, and fingerprint plus face unlock.",
+          "The difference is on the feature line. The X16 table lists NFC, while the night vision camera and infrared remote appear only on the X27 page. For a fleet that wants a standard Android 14 rugged phone with a one-piece MOQ, the X16 keeps the specification sheet simpler. If those two tools are required, ask for them in writing against the X16 quotation instead of assuming they carry over from the X27."
+        ],
+        bullets: [
+          "Same listed display, chipset, memory, storage, cameras, battery and IP68 rating as the X27.",
+          "Feature line lists NFC; night vision camera and IR remote are not listed.",
+          "MOQ: 1 piece listed."
+        ]
+      },
+      {
+        heading: "KS-20: a 2048 × 1020 display and a 4G or 5G version",
+        paragraphs: [
+          "The KS-20 trades some of the X-series detail for a higher listed display resolution: 6.8 inches at 2048 × 1020, with 6GB RAM, 128GB storage, a 9600mAh battery and 66W charging. It is offered as separate 4G and 5G versions, with Android 12 or Android 13 depending on the version, and IP68 and NFC listed.",
+          "The catalog page records two open points. Processor codes conflict between listing fields, and camera values conflict between listing sections, so both need to be fixed in writing per order. Two supplier listings also share the KS20 name, and the page notes that the gallery artwork retains supplier branding. Treat the KS-20 as a candidate for programs that need 5G or the 2048 × 1020 panel, and settle the chipset, camera module, version, branding and MOQ on the quotation and approved sample."
+        ],
+        bullets: [
+          "Listed: 6.8-inch 2048 × 1020, 6GB + 128GB, 9600mAh, 66W charging, IP68, NFC.",
+          "Listed: separate 4G and 5G versions with Android 12 or 13 depending on the version.",
+          "Confirm: exact processor, camera configuration, supplier branding and MOQ."
+        ]
+      },
+      {
+        heading: "KS-10: choose the 4G or 5G version by battery",
+        paragraphs: [
+          "The KS-10 uses the same 6.8-inch 2048 × 1020 panel and 6GB plus 128GB memory configuration, but the two network versions differ more clearly. The 4G version lists an MT6789 processor, Android 12 and a 9600mAh battery; the 5G version lists an MT6877 processor, Android 13 and a 6200mAh battery. Both list 66W charging, IP68 and NFC.",
+          "For a buyer, the battery choice and the network choice are the same decision on this model. If the deployment is 4G and shift length dominates, the 4G version carries the larger listed battery. If 5G is required, plan charging around the smaller listed capacity of the 5G version. Camera values conflict between listing sections on the KS-10 as well, so confirm the final camera module on the sample."
+        ],
+        bullets: [
+          "KS-10 4G: MT6789, Android 12, 9600mAh, 66W charging, IP68, NFC.",
+          "KS-10 5G: MT6877, Android 13, 6200mAh, 66W charging, IP68, NFC.",
+          "Confirm: camera module, final processor version, network bands and MOQ."
+        ]
+      },
+      {
+        heading: "Which rugged phone should you sample?",
+        paragraphs: [
+          "Start from the Android version your field app supports, then the network, then the battery. Android 14 narrows the shortlist to the X27 or the X16. A 5G requirement narrows it to the KS-20 or the 5G version of the KS-10. A night vision camera or infrared remote requirement points to the X27. If none of those constraints apply, the one-piece MOQ on the X27 and X16 makes either an easy first sample, while the KS models need their MOQ and branding terms confirmed on the quotation.",
+          "Whichever model is chosen, the same approval list applies. Ask for sample price, shipping cost, dispatch date, bulk MOQ and warranty terms separately, write down the exact configuration, and keep the approved unit as the reference for the production run."
+        ],
+        bullets: [
+          "Android version and build: 14.0 on X27 and X16; 12 or 13 by version on KS-20 and KS-10.",
+          "Chipset: G85 on X27 and X16; confirm the KS-20 processor code; MT6789 on KS-10 4G or MT6877 on KS-10 5G.",
+          "Camera module: confirm on KS-20 and KS-10, where listing sections differ.",
+          "Battery runtime under your own app, brightness and radio use — listed capacity is not measured runtime.",
+          "Network bands for your carrier, NFC, IP68 test documentation, accessories and packaging.",
+          "MOQ, lead time and branding scope in writing."
+        ]
+      }
+    ],
+    faq: [
+      ["Which Weiboer rugged phones are listed?", "The phones catalog lists the X27 and X16; the industrial equipment catalog lists the KS-20 and KS-10. All four are listed as 6.8-inch Android phones with IP68 and NFC."],
+      ["What is the difference between the X27 and the X16?", "The listed display, chipset, memory, storage, Android version, cameras, battery and IP68 rating are the same. The X27 page also lists a night vision camera and an infrared remote; the X16 page lists NFC only. Both list an MOQ of 1 piece."],
+      ["Which of these rugged phones runs Android 14?", "The X27 and X16 list Android 14.0. The KS-20 lists Android 12 or 13 depending on the 4G or 5G version, and the KS-10 lists Android 12 on the 4G version and Android 13 on the 5G version."],
+      ["Which rugged phone has the largest listed battery?", "The X27 and X16 list 10000mAh. The KS-20 lists 9600mAh, and the KS-10 lists 9600mAh on the 4G version and 6200mAh on the 5G version. The KS-20 and KS-10 also list 66W charging. These are listing values; test runtime with your own app."],
+      ["What is the MOQ for these rugged phones?", "The X27 and X16 pages list an MOQ of 1 piece. The KS-20 and KS-10 catalog pages do not list an MOQ, so confirm it on the quotation together with sample and bulk terms."]
+    ],
+    links: [
+      ["X27 rugged Android 14 phone", "/phones/x27/"],
+      ["X16 rugged Android 14 phone", "/phones/x16/"],
+      ["KS-20 rugged smartphone", "/industrial-equipment/ks-20/"],
+      ["KS-10 rugged smartphone", "/industrial-equipment/ks-10/"],
+      ["Rugged equipment catalog", "/industrial-equipment/"]
+    ],
+    sources: [
+      ["Weiboer X27 rugged phone specification", "/phones/x27/"],
+      ["Weiboer X16 rugged phone specification", "/phones/x16/"],
+      ["Weiboer KS-20 rugged smartphone specification", "/industrial-equipment/ks-20/"],
+      ["Weiboer KS-10 rugged smartphone specification", "/industrial-equipment/ks-10/"],
+      ["Weiboer phones catalog", "/phones/"],
+      ["Weiboer rugged handheld picks by field task", "/blog/rugged-handheld-picks-by-field-task/"]
+    ]
   }
 
 };
