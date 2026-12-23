@@ -6441,6 +6441,156 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer UW30 34-inch curved all-in-one PC specification", "/all-in-one-pcs/uw30/"],
       ["Weiboer All-in-One PC catalog", "/all-in-one-pcs/"]
     ]
+  },
+  "low-moq-oem-picks-sample-from-one-unit": {
+    slug: "low-moq-oem-picks-sample-from-one-unit",
+    title: "Low-MOQ OEM Picks: 5 Weiboer Platforms You Can Sample From One Unit",
+    description: "Five Weiboer platforms that list a one-unit sample MOQ — HY300 Pro projector, GT70 tablet, N5 mini PC, WB-MN-02 portable monitor and NUC GR180 laptop — plus the models that list a higher minimum.",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    intro: "Most buyers want to see one unit before committing to a bulk order, and the Weiboer catalog already says which platforms allow it: the supplier pages for the HY300 Pro projector, the GT70 4G tablet, the N5 mini PC, the WB-MN-02 portable monitor and the NUC GR180 business laptop each list a sample MOQ of one unit. This shortlist explains what each platform is, what its page lists, and where the catalog shows a higher minimum so a sample plan is not built around the wrong model.",
+    comparison: {
+      category: "OEM samples",
+      caption: "Five platforms that list a one-unit sample MOQ",
+      columns: ["Model", "What the page lists", "MOQ listed"],
+      rows: [
+        ["HY300 Pro projector", "Android 13 · 1920 × 1080 listed · 130 ANSI lumens", "1 piece", "/projectors/wb-pj-01/"],
+        ["GT70 tablet", "11.97-inch · Android 13 · 6GB + 128/256GB · 4G", "1 pc for sample", "/tablets/wb-tb-02/"],
+        ["N5 mini PC", "Intel N95 / N100 / N150 · 12GB LPDDR5 · dual LAN", "1 pc for samples", "/mini-pcs/wb-mc-02/"],
+        ["WB-MN-02 portable monitor", "13.3 / 14 / 15.6 / 16-inch · 1920 × 1200 IPS", "1 piece", "/portable-monitors/wb-mn-02/"],
+        ["NUC GR180 laptop", "15.6-inch FHD · Core i5-1235U / i7-13620H", "1 pc for samples", "/laptops/wb-lt-02/"]
+      ],
+      link: "Browse all Weiboer products", href: "/",
+      action: "Request a one-unit sample quote",
+      prompt: "Name the platform, the configuration (processor, memory, storage, operating system, panel size), the sample quantity, the destination country and your expected order volume."
+    },
+    sections: [
+      {
+        heading: "What a one-unit sample MOQ means on these pages",
+        paragraphs: [
+          "The MOQ line on a Weiboer product page states the minimum quantity for ordering that platform as listed. On the five platforms below it reads as one unit: 1 piece, 1 pc for sample or 1 pc for samples. That is what makes them useful for a first order — one unit can be booked against a written configuration, tested with your own apps, power and workflow, and only then turned into a bulk quotation.",
+          "A sample MOQ is not a bulk price. The NUC GR180 page lists 1 pc for samples and 100 pcs for bulk pricing on the same line, and the N5 mini PC page notes that bulk pricing and production schedules are quoted for the target configuration, quantity and branding scope. Read the MOQ line as the entry point to a quotation, not as the terms of a production order."
+        ],
+        bullets: [
+          "HY300 Pro projector — MOQ 1 piece listed",
+          "GT70 tablet — 1 pc for sample, bulk pricing available",
+          "N5 mini PC — 1 pc for samples, bulk pricing available",
+          "WB-MN-02 portable monitor — MOQ 1 piece listed",
+          "NUC GR180 laptop — 1 pc for samples, 100 pcs for bulk pricing"
+        ]
+      },
+      {
+        heading: "Projector: HY300 Pro, a 0.65 kg Android 13 smart mini projector",
+        paragraphs: [
+          "The HY300 Pro is a compact home-theater projector platform: Android 13 on board, a listed resolution of 1920 × 1080, 130 ANSI lumens, a 30-120 inch projection size and a 1-2.5 m throw distance. The page lists an LCD + LED light source with a 30,000 hour light life, 1500:1 contrast, manual focus with automatic keystone, a built-in 3W speaker and 4:3 / 16:9 aspect support.",
+          "One sample unit is enough to judge what a listing cannot: how the automatic keystone behaves at the angle your room allows, how readable the corners are at the screen size you plan to sell, and how the speaker and fan sound in a quiet room. The page lists a 1-piece MOQ with logo, packaging and language options, so the same unit can later anchor a private-label conversation."
+        ],
+        bullets: [
+          "Listed: Android 13, 1920 × 1080, 130 ANSI lumens, 30-120 inches",
+          "Listed: 0.65 kg, 3W speaker, manual focus, automatic keystone",
+          "Sample check: keystone at your mounting angle, corner focus, fan noise"
+        ]
+      },
+      {
+        heading: "Tablet: GT70, an 11.97-inch 4G tablet with 6GB RAM",
+        paragraphs: [
+          "The GT70 is the larger tablet in the Weiboer line: an 11.97-inch panel listed at 1200 × 2000, Android 13, a Spreadtrum T616 at 2.0 GHz, 6GB RAM and 128GB or 256GB storage. The page lists 4G, Wi-Fi and Bluetooth, a 13MP rear camera, an 8000 mAh / 3.8V battery with 6-10 hours listed, NFC, and a dustproof, drop-resistant shell, in a 278.5 × 174 × 7.5 mm body.",
+          "For field reporting, delivery teams or sales staff who need a bigger screen and cellular data, one unit answers the practical questions: whether 6GB and Android 13 keep your line-of-business app responsive, whether the 13MP camera is good enough for proof-of-delivery photos in your warehouse lighting, and how the listed 6-10 hours fits a shift. The page lists 1 pc for sample, with bulk pricing available on request."
+        ],
+        bullets: [
+          "Listed: 11.97-inch 1200 × 2000, Android 13, T616 2.0 GHz",
+          "Listed: 6GB RAM, 128GB / 256GB, 4G + Wi-Fi + Bluetooth, NFC",
+          "Listed: 8000 mAh, 6-10 hours, 13MP rear camera, dustproof and drop-resistant shell"
+        ]
+      },
+      {
+        heading: "Mini PC: N5, an Intel N95 / N100 / N150 office machine with dual LAN",
+        paragraphs: [
+          "The N5 is a 90 × 90 × 38.5 mm mini PC platform with three Intel processor choices — N95, N100 or N150, all four-core four-thread options — paired with 12GB LPDDR5 4800 MHz, an M.2 2242 SATA or NVMe PCIe 3.0 SSD up to 2TB, Intel AX200 Wi-Fi 6 with Bluetooth 5.2, dual HDMI plus DisplayPort 1.4 for triple-screen 4K output, and two RJ45 LAN ports. Windows 10 Pro, Windows 11 Pro and Linux are listed, with a 1 year warranty and CE and RoHS listed for the platform.",
+          "Because the processor is the main variable, a one-unit sample is how you choose between N95, N100 and N150 for your own software rather than by clock speed alone. The page lists 1 pc for samples and about 7 days for standard orders, and notes that customization and bulk schedules are confirmed in your quotation."
+        ],
+        bullets: [
+          "Listed: Intel N95 / N100 / N150 (4C/4T), 12GB LPDDR5 4800 MHz",
+          "Listed: M.2 2242 SSD up to 2TB, Wi-Fi 6 + Bluetooth 5.2, RJ45 ×2",
+          "Listed: HDMI ×2 + DisplayPort 1.4, triple-screen 4K, 1 year warranty, CE and RoHS"
+        ]
+      },
+      {
+        heading: "Portable monitor: WB-MN-02, one platform in 13.3, 14, 15.6 or 16 inches",
+        paragraphs: [
+          "The WB-MN-02 is a multi-size portable monitor platform offered in 13.3, 14, 15.6 and 16-inch options, all listed with a 1920 × 1200 IPS panel at 60 Hz, 250 cd/m² and 1000:1 contrast. The page lists two USB-C ports plus USB 3.0, a 1 ms response figure and no built-in speakers, with private mold, custom logo and packaging options depending on model.",
+          "It is also one of the few pages in the catalog that publishes a price reference: US$352 for 1-9 pieces, with bulk tiers listed. A single unit at that tier lets a reseller or distributor test the stand, the USB-C behaviour with their own laptop, and the panel under office lighting before quoting customers. Confirm the exact size, port layout and finish on the sample."
+        ],
+        bullets: [
+          "Listed: 13.3 / 14 / 15.6 / 16-inch, 1920 × 1200 IPS, 60 Hz, 250 cd/m²",
+          "Listed: 2 × USB-C + USB 3.0, no built-in speakers, MOQ 1 piece",
+          "Listed price reference: US$352 for 1-9 pieces, bulk tiers listed"
+        ]
+      },
+      {
+        heading: "Laptop: NUC GR180, a 15.6-inch business laptop at 1.6 kg",
+        paragraphs: [
+          "The NUC GR180 is a 15.6-inch IPS laptop listed at 1920 × 1080 anti-glare, with Intel Core i5-1235U or Core i7-13620H, integrated Intel UHD graphics, DDR4 in 8GB, 16GB, 32GB or 64GB across two SO-DIMM slots, and two M.2 slots for 128GB up to 4TB of storage. The page also lists Wi-Fi 6 (Intel AX201 / AX210) with Bluetooth 5.3, a backlit full-size keyboard with numeric keypad, a 1.0 MP webcam, capacitive fingerprint unlock, an 11.4 V / 5000 mAh battery, a 19 V / 90 W adapter, and USB-C ×2, USB 3.2 ×3, USB 3.1 ×1, HDMI and RJ45.",
+          "The page lists 1 pc for samples and 100 pcs for bulk pricing, with a lead time of 7-15 days depending on configuration. For a reseller building a fleet, the single sample is where keyboard layout, BIOS strings, the fingerprint reader and the port set get approved before that configuration is replicated."
+        ],
+        bullets: [
+          "Listed: 15.6-inch 1920 × 1080 IPS anti-glare, i5-1235U / i7-13620H",
+          "Listed: DDR4 up to 64GB (2 slots), M.2 up to 4TB (2 slots), Wi-Fi 6 + Bluetooth 5.3",
+          "Listed: 1.6 kg, USB-C ×2, HDMI, RJ45, fingerprint unlock; MOQ 1 pc for samples"
+        ]
+      },
+      {
+        heading: "Where the catalog lists a higher minimum",
+        paragraphs: [
+          "Not every platform starts at one unit, and the difference is printed on the page. The YG300 pocket projector lists an MOQ of 10 sets. The GR8 8-inch kids tablet lists 50 pieces, with a note to confirm current terms. The K2, K4 and UW30 all-in-one PCs list 5 pcs, while the other all-in-one platforms — including the D1, D3, D4, T3, T1-S, N-S, F1-Y, HWC, F6-ST, UW-2, Z5 and K7 — list 1 pc. Among the portable monitors, the WB-MN-01, WB-MN-03 and WB-MN-04 list 10 pieces, while the WB-MN-02, WB-MN-05 and WB-MN-06 list 1 piece.",
+          "If a program starts with a single evaluation unit, check that line before shortlisting. For a model that lists a higher minimum, ask Weiboer whether an evaluation unit can be arranged and on what terms. That is a written question for the quotation rather than something to assume from the catalog."
+        ],
+        bullets: [
+          "YG300 projector: 10 sets listed",
+          "GR8 8-inch kids tablet: 50 pieces listed",
+          "K2, K4, UW30 all-in-one PCs: 5 pcs listed",
+          "WB-MN-01, WB-MN-03, WB-MN-04 portable monitors: 10 pieces listed"
+        ]
+      },
+      {
+        heading: "What to send with a one-unit sample request",
+        paragraphs: [
+          "A sample request moves faster when it reads like a small purchase order. Name the platform, the configuration and the destination, then ask for the sample price, shipping cost and dispatch date separately from the bulk terms. Most of these pages do not publish bulk prices, lead times or warranty terms, so those lines have to come from a quotation.",
+          "Once the unit arrives, test the items that decide the bulk order and record the results against the model and firmware or application version. Approve that unit in writing as the reference, and keep the configuration sheet attached to the purchase order so the production batch is compared with something concrete."
+        ],
+        bullets: [
+          "Model code and exact configuration: processor tier, memory, storage, operating system, panel size",
+          "Sample quantity of one unit, destination country and postal code",
+          "Ask separately for sample price, shipping cost, dispatch date, bulk MOQ, unit prices by quantity and warranty terms",
+          "Branding scope: logo, boot logo, packaging and language, and which of those apply to the sample",
+          "Keep the approved unit as the reference for the production run"
+        ]
+      }
+    ],
+    faq: [
+      ["Which Weiboer platforms list a MOQ of one unit?", "The HY300 Pro projector and the WB-MN-02 portable monitor list 1 piece; the GT70 tablet, the N5 mini PC and the NUC GR180 laptop list 1 pc for sample or 1 pc for samples. Most all-in-one PC platforms also list 1 pc. Confirm the current terms on the quotation."],
+      ["Does a one-unit MOQ mean the bulk price applies to one unit?", "No. The MOQ line states the minimum quantity for ordering the platform as listed. The NUC GR180 page lists 1 pc for samples and 100 pcs for bulk pricing, and the N5 page notes that bulk pricing is quoted for the target configuration, quantity and branding scope."],
+      ["Which Weiboer models list a higher minimum order?", "The YG300 pocket projector lists 10 sets, the GR8 8-inch kids tablet lists 50 pieces, the K2, K4 and UW30 all-in-one PCs list 5 pcs, and the WB-MN-01, WB-MN-03 and WB-MN-04 portable monitors list 10 pieces."],
+      ["Do the product pages publish prices?", "The WB-MN-02 portable monitor page lists a price reference of US$352 for 1-9 pieces with bulk tiers listed. Most other platforms do not publish prices, so ask for a quotation based on your configuration, quantity and destination."],
+      ["Is the sample the same build as a bulk order?", "It should be, if the configuration is approved in writing. Confirm the configuration sheet, any branding and the warranty terms before bulk production starts, and keep the approved unit as the reference."]
+    ],
+    links: [
+      ["HY300 Pro smart mini projector", "/projectors/wb-pj-01/"],
+      ["GT70 11.97-inch 4G tablet", "/tablets/wb-tb-02/"],
+      ["N5 Intel N95 / N100 / N150 mini PC", "/mini-pcs/wb-mc-02/"],
+      ["WB-MN-02 USB-C portable monitor", "/portable-monitors/wb-mn-02/"],
+      ["NUC GR180 15.6-inch business laptop", "/laptops/wb-lt-02/"]
+    ],
+    sources: [
+      ["Weiboer HY300 Pro projector specification", "/projectors/wb-pj-01/"],
+      ["Weiboer GT70 11.97-inch 4G tablet specification", "/tablets/wb-tb-02/"],
+      ["Weiboer N5 mini PC specification", "/mini-pcs/wb-mc-02/"],
+      ["Weiboer WB-MN-02 portable monitor specification", "/portable-monitors/wb-mn-02/"],
+      ["Weiboer NUC GR180 laptop specification", "/laptops/wb-lt-02/"],
+      ["Weiboer YG300 projector specification", "/projectors/wb-pj-05/"],
+      ["Weiboer GR8 8-inch kids tablet specification", "/tablets/gr8/"],
+      ["Weiboer All-in-One PC catalog", "/all-in-one-pcs/"]
+    ]
   }
 
 };
