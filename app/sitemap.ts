@@ -36,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/laptops/a9`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/laptops/jz58`, changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/laptops/p16-pro`, changeFrequency: "monthly", priority: 0.85 },
+    { url: `${base}/laptops/ah16`, changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/laptops/dual-screen`, changeFrequency: "monthly", priority: 0.95 },
     { url: `${base}/laptops/dual-screen/wb-lt-09`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/laptops/dual-screen/wb-lt-10`, changeFrequency: "monthly", priority: 0.9 },

@@ -16,6 +16,7 @@ const models=[
 ["Colorful X16","X16 RTX 5070 Gaming Laptop","Core i9-13900HK · RTX 5070 8GB · 2.5K 180Hz","/laptops/wb-lt-07","wb-lt-07"],
 ["BYD16","BYD16 RTX 5060 Gaming Laptop","Core i7-13620H · RTX 5060 8GB · 2K 165Hz","/laptops/wb-lt-08","wb-lt-08"],
 ["Colorful P16 Pro","P16 Pro Multi-Configuration Gaming Laptop","i7-13650HX + RTX 5050 · i9-13900HX + RTX 5070 / RTX 5070 Ti","/laptops/p16-pro","p16-pro"],
+["AH16","AH16 RTX 4060 Gaming Laptop","Core i9-13900H · RTX 4060 8GB · 16-inch Direct GPU","/laptops/ah16","ah16"],
 ["NH60","NH60 RTX 4050 Gaming Laptop","Core i7-12650H · RTX 4050 6GB · 17.3-inch 144Hz","/laptops/nh60","nh60"],
 ["JZ58","JZ58 RTX 3060 Gaming Laptop","Core i9-11900H · RTX 3060 6GB · 2K IPS","/laptops/jz58","jz58"]
 ];
