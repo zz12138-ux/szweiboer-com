@@ -6839,6 +6839,135 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer phones catalog", "/phones/"],
       ["Weiboer rugged handheld picks by field task", "/blog/rugged-handheld-picks-by-field-task/"]
     ]
+  },
+  "gaming-laptop-refresh-rate-144hz-300hz-buyer-guide": {
+    slug: "gaming-laptop-refresh-rate-144hz-300hz-buyer-guide",
+    title: "Gaming Laptop Refresh Rate: 144Hz to 300Hz on an OEM Quote",
+    description: "What 144Hz, 165Hz, 180Hz, 240Hz and 300Hz mean on a gaming laptop, which Weiboer platforms list each panel, and what to confirm before sampling.",
+    published: "2026-12-24",
+    updated: "2026-12-24",
+    intro: "Refresh rate is the number buyers quote first and verify last. Weiboer's seven gaming platforms list screens from 144Hz on a 17.3-inch 1080p panel to 300Hz on a 16-inch 2.5K panel, with a 4K 240Hz option at the top. This guide explains what the figure measures, how resolution, brightness and response time travel with it, and which lines still need written confirmation before a sample is booked.",
+    comparison: {
+      category: "Gaming laptops",
+      caption: "Refresh rate and the panel lines around it on Weiboer gaming laptops",
+      columns: ["Model", "Panel and GPU listed", "Refresh rate listed"],
+      rows: [
+        ["NH60 (17.3-inch)", "17.3-inch IPS, 1920 × 1080 · Core i7-12650H · RTX 4050 6GB", "144Hz", "/laptops/nh60/"],
+        ["JZ58", "16.1-inch IPS 2560 × 1600, 16:10 · Core i9-11900H · RTX 3060 6GB", "Not stated on the page", "/laptops/jz58/"],
+        ["BYD16", "16.1-inch IPS 2560 × 1600 2K, 400 nits, 3ms, 100% sRGB · Core i7-13620H · RTX 5060 8GB 115W", "165Hz", "/laptops/wb-lt-08/"],
+        ["Colorful X16", "16-inch IPS 2560 × 1600, 16:10, 100% sRGB · Core i9-13900HK · RTX 5070 8GB 115W", "180Hz in the spec table; artwork says 165Hz", "/laptops/wb-lt-07/"],
+        ["Colorful P16 Pro", "16-inch IPS 2560 × 1600 QHD · i7-13650HX + RTX 5050 8GB, i9-13900HX + RTX 5070 8GB / RTX 5070 Ti 12GB", "165Hz or 300Hz shown by configuration", "/laptops/p16-pro/"],
+        ["Colorful G16 Pro", "16-inch IPS 2560 × 1600, 500 nits, 100% sRGB · i9-13900HX / i9-14900HX · RTX 5070 Ti 12GB 140W or RTX 5090 24GB 175W", "300Hz", "/laptops/wb-lt-06/"],
+        ["Colorful X18 MAX", "18-inch IPS 3840 × 2400 4K, 100% sRGB · Core Ultra 9 275HX · RTX 5090 24GB 175W", "240Hz in the main spec; promo images mention 2.5K/300Hz", "/laptops/wb-lt-05/"]
+      ],
+      link: "Compare OEM gaming laptop platforms", href: "/gaming-laptops/",
+      action: "Request a gaming laptop sample quote",
+      prompt: "Name the platform, the panel resolution and refresh rate you want, the GPU configuration, sample quantity and destination country."
+    },
+    sections: [
+      {
+        heading: "What refresh rate actually measures",
+        paragraphs: [
+          "Refresh rate is how many times per second the panel draws a new image, written in hertz. A 144Hz screen refreshes 144 times a second; a 300Hz screen refreshes 300 times. In fast-moving titles the difference shows up as smoother motion and less trailing behind a turning camera, and it only shows at all when the graphics card is producing frames at or above that rate.",
+          "That is why refresh rate never stands alone on a gaming laptop page. It sits next to resolution, brightness in nits, response time in milliseconds and colour coverage, and each of those lines changes what the buyer is paying for. Across the Weiboer gaming platforms the listed panels run from 144Hz at 1920 × 1080 to 300Hz at 2560 × 1600, with one 4K panel at 240Hz."
+        ],
+        bullets: [
+          "144Hz — NH60, 17.3-inch 1920 × 1080 IPS.",
+          "165Hz — BYD16 at 2560 × 1600 with 3ms and 400 nits.",
+          "180Hz — Colorful X16 at 2560 × 1600.",
+          "240Hz — Colorful X18 MAX at 3840 × 2400 (4K).",
+          "300Hz — Colorful G16 Pro at 2560 × 1600 with 500 nits."
+        ]
+      },
+      {
+        heading: "Some models show two refresh values — confirm the panel",
+        paragraphs: [
+          "Three pages already flag a difference between the specification table and the supplier artwork. On the X16, the specification table lists 180Hz while some promotional artwork states 165Hz. On the X18 MAX, the main specification lists 4K 3840 × 2400 at 240Hz while some promotional images mention 2.5K at 300Hz. On the P16 Pro, supplier materials use both P16 Pro and Nebulastar G16 Pro wording across the option images, so the model name as well as the panel belongs on the proforma invoice.",
+          "The JZ58 page lists a 16.1-inch 2560 × 1600 IPS panel without stating a refresh rate at all, which makes it the one line on this list that has to be asked for rather than read. None of this rules out a platform; it is the reason a quotation should name the panel, not only the model."
+        ],
+        bullets: [
+          "X16: specification 180Hz, artwork 165Hz — confirm the final panel.",
+          "X18 MAX: specification 4K 3840 × 2400 at 240Hz, promo images 2.5K at 300Hz — confirm the final panel.",
+          "P16 Pro: 165Hz listed with the RTX 5050 configuration, 300Hz shown with the RTX 5070 Ti configuration — match the refresh rate to the selected configuration.",
+          "JZ58: no refresh rate listed — request it in writing."
+        ]
+      },
+      {
+        heading: "Match the refresh rate to the GPU and cooling behind it",
+        paragraphs: [
+          "A 300Hz panel is only an advantage if the graphics card can fill it. The G16 Pro pairs its 300Hz 2.5K panel with an RTX 5070 Ti 12GB at 140W or an RTX 5090 24GB at 175W, and lists dual-fan Hurricane Cooling 2.0 with six heat pipes. The X18 MAX pairs its 4K 240Hz panel with an RTX 5090 24GB at 175W and multi-fan cooling whose final heat-pipe configuration the page still asks buyers to confirm.",
+          "One tier lower, the X16 pairs its 180Hz panel with an RTX 5070 8GB at 115W in a chassis of about 2.1kg, and the BYD16 pairs 165Hz with an RTX 5060 8GB at 115W behind a vapour chamber heat plate, dual fans and four vents. The P16 Pro spans three configurations from RTX 5050 8GB to RTX 5070 Ti 12GB and notes a discrepancy of its own: the attribute table lists five heat pipes while supplier feature images show a six-heat-pipe Hurricane Cooling System 2.0. That count needs confirming on the quotation for whichever configuration is ordered."
+        ],
+        bullets: [
+          "G16 Pro — 300Hz, RTX 5070 Ti 140W or RTX 5090 175W, six heat pipes listed.",
+          "X16 — 180Hz, RTX 5070 115W, dual-fan cooling, heat-pipe count to confirm.",
+          "BYD16 — 165Hz, RTX 5060 115W, vapour chamber heat plate, dual fans, four vents.",
+          "X18 MAX — 240Hz at 4K, RTX 5090 175W, multi-fan cooling, final heat-pipe configuration to confirm.",
+          "P16 Pro — 165Hz or 300Hz by configuration; heat pipes listed as five in attributes and six in feature images."
+        ]
+      },
+      {
+        heading: "Read the other panel numbers before comparing hertz",
+        paragraphs: [
+          "Two panels can both say 165Hz and still not be the same screen. The BYD16 line lists 165Hz together with 3ms response time, 400 nits brightness and 100% sRGB coverage. The G16 Pro line lists 300Hz with 500 nits and 100% sRGB. The X16 lists 180Hz and 100% sRGB but no brightness figure, and the X18 MAX lists 240Hz at 4K with 100% sRGB without a nits figure on the specification line.",
+          "For a channel program, the practical question is where the laptop will be demonstrated. A 165Hz or 180Hz panel at 2560 × 1600 already sits above the 60Hz and 144Hz screens most retail buyers compare against, and it keeps the GPU at the 115W tier. A 300Hz panel belongs next to the 140W and 175W GPUs, where the frame rate can actually approach the refresh rate. A 4K 240Hz panel is a flagship story more than a volume configuration."
+        ],
+        bullets: [
+          "BYD16: 165Hz · 3ms · 400 nits · 100% sRGB.",
+          "G16 Pro: 300Hz · 500 nits · 100% sRGB.",
+          "X16: 180Hz · 100% sRGB · brightness not stated.",
+          "X18 MAX (4K): 240Hz · 100% sRGB · brightness not stated on the specification line."
+        ]
+      },
+      {
+        heading: "Higher-refresh configurations pull battery, power supply and weight with them",
+        paragraphs: [
+          "The panel choice rarely changes alone. The G16 Pro lists an approximately 61–63Wh polymer battery at around 2.5kg; the X16 lists about 70Wh at around 2.1kg; the BYD16 lists 80Wh with a 230W adapter; the P16 Pro lists 53.35Wh; the JZ58 lists 5800mAh / 88.16Wh at 2.1kg; and the X18 MAX lists a 98Wh eight-cell pack at around 3.6kg with two Thunderbolt 5 ports, two 2.5G RJ45 ports and HDMI 2.1.",
+          "None of these figures is a measured runtime. The pages also list different wireless and port tiers alongside the display — Wi-Fi 6E on the P16 Pro, X16, G16 Pro and BYD16, Wi-Fi 7 BE200 on the X18 MAX — so the quotation should be read as one configuration, with panel, GPU, cooling, battery and ports confirmed together."
+        ]
+      },
+      {
+        heading: "What to confirm on the sample before approving a panel",
+        paragraphs: [
+          "A refresh rate figure is easy to print on a spec sheet and harder to verify on a device. These checks belong in the sample approval, not in the final inspection."
+        ],
+        bullets: [
+          "Panel model, resolution, refresh rate, brightness, response time and colour coverage in writing, listed separately from the model name.",
+          "For the X16, X18 MAX, P16 Pro and G16 Pro, the exact panel paired with the chosen CPU and GPU, given the differences between tables and artwork.",
+          "For the JZ58, a stated refresh rate; for the P16 Pro, the final heat-pipe count.",
+          "On the sample itself: the refresh rate reported in the Windows display settings at the panel's native resolution, and how the screen looks in the titles your channel demonstrates.",
+          "Adaptive sync support, if your program needs it — the product pages state the refresh rate without mentioning adaptive sync.",
+          "Battery life, thermals and fan noise under your own workload; listed battery capacity and cooling descriptions are not measured results.",
+          "MOQ, lead time and branding scope in writing; the catalog lists samples from 1 pc and asks buyers to confirm lead time."
+        ]
+      }
+    ],
+    faq: [
+      ["Which Weiboer gaming laptops state a refresh rate?", "Six of the seven platforms state one: NH60 lists 144Hz, BYD16 165Hz, X16 180Hz, P16 Pro 165Hz or 300Hz depending on configuration, G16 Pro 300Hz and X18 MAX 240Hz. The JZ58 page lists its 16.1-inch 2560 × 1600 panel without a refresh rate."],
+      ["Is a 300Hz panel better than 165Hz?", "Only if the GPU can push frames at or near that rate. The 300Hz G16 Pro is listed with an RTX 5070 Ti 12GB at 140W or an RTX 5090 24GB at 175W, while the 165Hz BYD16 is listed with an RTX 5060 8GB at 115W. Match the panel to the GPU tier you are quoting."],
+      ["Why does the X16 show 180Hz in the specs and 165Hz in some artwork?", "The specification table lists 180Hz and some promotional artwork states 165Hz. The product page asks buyers to confirm the final panel before production."],
+      ["Is the X18 MAX 4K 240Hz or 2.5K 300Hz?", "The main specification lists 4K 3840 × 2400 at 240Hz, while some promotional images mention 2.5K at 300Hz. Confirm the final panel in writing before sampling."],
+      ["What is the MOQ for these gaming laptops?", "The gaming laptop catalog lists samples from 1 pc and asks buyers to confirm lead time. The P16 Pro, G16 Pro, X16, BYD16 and X18 MAX pages list an MOQ of 1 pc. Confirm bulk MOQ, configuration and lead time on the quotation."]
+    ],
+    links: [
+      ["Colorful G16 Pro — 2.5K 300Hz", "/laptops/wb-lt-06/"],
+      ["BYD16 — 2K 165Hz", "/laptops/wb-lt-08/"],
+      ["Colorful X18 MAX — 4K 240Hz", "/laptops/wb-lt-05/"],
+      ["Colorful P16 Pro multi-configuration", "/laptops/p16-pro/"],
+      ["OEM gaming laptops catalog", "/gaming-laptops/"]
+    ],
+    sources: [
+      ["Weiboer OEM gaming laptop catalog", "/gaming-laptops/"],
+      ["Weiboer NH60 specification", "/laptops/nh60/"],
+      ["Weiboer JZ58 specification", "/laptops/jz58/"],
+      ["Weiboer BYD16 specification", "/laptops/wb-lt-08/"],
+      ["Weiboer Colorful X16 specification", "/laptops/wb-lt-07/"],
+      ["Weiboer Colorful P16 Pro specification", "/laptops/p16-pro/"],
+      ["Weiboer Colorful G16 Pro specification", "/laptops/wb-lt-06/"],
+      ["Weiboer Colorful X18 MAX specification", "/laptops/wb-lt-05/"],
+      ["Weiboer gaming laptop GPU TGP guide", "/blog/gaming-laptop-gpu-tgp-guide/"],
+      ["Weiboer laptop screen resolution and panel guide", "/blog/laptop-screen-resolution-panel-guide/"]
+    ]
   }
 
 };
