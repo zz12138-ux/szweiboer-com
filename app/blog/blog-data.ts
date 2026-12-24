@@ -6968,6 +6968,123 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer gaming laptop GPU TGP guide", "/blog/gaming-laptop-gpu-tgp-guide/"],
       ["Weiboer laptop screen resolution and panel guide", "/blog/laptop-screen-resolution-panel-guide/"]
     ]
+  },
+  "wholesale-laptop-picks-gr180-gx50-ds15": {
+    slug: "wholesale-laptop-picks-gr180-gx50-ds15",
+    title: "Wholesale Laptop Picks for Resellers: NUC GR180, GX50 and DS15",
+    description: "A stocking shortlist from the Weiboer laptop catalog: the NUC GR180 office 15.6-inch, the Core i9 GX50 with RJ45, and the DS15 dual-screen — what each page lists and what to confirm.",
+    published: "2026-12-24",
+    updated: "2026-12-24",
+    intro: "The wholesale laptops page narrows the Weiboer range to two 15.6-inch business models for resellers. The full laptop catalog lists 22 platforms, and a third 15.6-inch model — the DS15 with its 7-inch second screen — gives a reseller something different to place next to a standard office notebook. This shortlist sets out what each of the three pages states, where the specifications differ, and how to turn a one-unit sample of each into a bulk order.",
+    comparison: {
+      category: "Wholesale laptops",
+      caption: "Three 15.6-inch Weiboer laptops a reseller can sample and stock side by side",
+      columns: ["Model", "What the page lists", "Where it fits in a stock mix"],
+      rows: [
+        ["NUC GR180", "15.6-inch FHD IPS · Core i5-1235U / i7-13620H · DDR4 up to 64GB in 2 SO-DIMM slots · M.2 up to 4TB · Wi-Fi 6 + Bluetooth 5.3", "The mainstream office unit", "/laptops/wb-lt-02/"],
+        ["GX50", "15.6-inch FHD IPS · Core i9-11900H / i9-12900HK · DDR4 up to 64GB · RJ45 · Wi-Fi 5 + Bluetooth 4.0 · ≈ 1.3 kg", "The high-spec unit for buyers who ask for an i9", "/laptops/wb-lt-03/"],
+        ["DS15", "15.6-inch FHD plus 7-inch 1200 × 1080 touch secondary · Intel N100 / N150 · DDR4 up to 32GB · RGB backlit keyboard", "The shelf differentiator", "/laptops/wb-lt-04/"]
+      ],
+      link: "Wholesale laptops for resellers", href: "/wholesale-laptops/",
+      action: "Ask for a reseller sample quote",
+      prompt: "Name the models, the quantity per model, the configuration (CPU, memory, storage, keyboard language), the branding or packaging you need and the destination country."
+    },
+    sections: [
+      {
+        heading: "Why these three, out of 22 laptop platforms",
+        paragraphs: [
+          "The laptop catalog lists 22 platforms, from 8-inch Yoga convertibles to triple-screen and gaming lines. For a reseller the choice narrows quickly, and the wholesale laptops page is built around two 15.6-inch models: the NUC GR180 for office fleets and the GX50 for buyers who specify a Core i9 and wired networking.",
+          "Both are sensible first calls, but a reseller's shelf usually needs one model that does not look like the unit beside it. That is where the DS15 comes in: the same 15.6-inch footprint, with a 7-inch touch display next to the main screen. Three models, one screen size, three different customer conversations."
+        ],
+        bullets: [
+          "NUC GR180 — Core i5-1235U or Core i7-13620H, Wi-Fi 6 listed.",
+          "GX50 — Core i9-11900H or i9-12900HK, RJ45 listed, net weight ≈ 1.3 kg.",
+          "DS15 — Intel N100 or N150, 15.6-inch main screen plus 7-inch touch secondary."
+        ]
+      },
+      {
+        heading: "NUC GR180: the office fleet workhorse",
+        paragraphs: [
+          "The GR180 is the model to lead with when the customer is equipping desks rather than chasing a benchmark. Its page lists a 15.6-inch IPS 1920 × 1080 anti-glare panel, a choice of Core i5-1235U or Core i7-13620H, integrated Intel UHD graphics, and Windows 10, Windows 11 or Linux. Memory runs from 8GB to 64GB DDR4 across two SO-DIMM slots, and storage is an M.2 SSD in 128GB, 256GB, 512GB, 1TB, 2TB or 4TB across two slots — the widest storage ceiling of the three.",
+          "Connectivity is the other reason it sits at the front of the list: Wi-Fi 6 (Intel AX201 or AX210) with Bluetooth 5.3 and dual antenna, plus USB-C ×2, USB 3.2 ×3, USB 3.1 ×1, HDMI, RJ45 and a 3.5mm audio jack. Around that are a backlit full-size keyboard with numeric keypad, a 1.0MP HD webcam, capacitive fingerprint unlock, an 11.4V / 5000mAh battery and a 19V / 90W adapter. The chassis is an aluminium-alloy A cover with polycarbonate B, C and D covers, 357.5 × 229.5 × 19.5mm and about 1.6kg.",
+          "For private label work the page lists body logo (etched or printed), boot logo, personalised BIOS strings, retail packaging design and manuals in your language, with keyboard layouts covering English, Spanish, Portuguese, French, German, Arabic, Russian and Thai, and further layouts confirmed on request."
+        ],
+        bullets: [
+          "Sample a Core i5-1235U unit first if most of your customers buy for office and remote-work use; book the i7-13620H for multitasking, virtualisation or light content creation.",
+          "Decide whether the shelf configuration should be 16GB / 512GB or 32GB / 1TB, and ask for both on one quotation.",
+          "Fix the keyboard language and boot logo on the sample, not after the bulk order is placed."
+        ]
+      },
+      {
+        heading: "GX50: the Core i9 model, with its trade-offs written down",
+        paragraphs: [
+          "The GX50 answers a different question: a customer who wants the processor badge to say Core i9. The page lists two options — the i9-11900H (8 cores / 16 threads, up to 4.9GHz) or the i9-12900HK (14 cores / 20 threads, up to 5.0GHz) — with integrated Intel UHD Graphics 630, DDR4 in 8GB to 64GB, and an M.2 SSD from 128GB to 2TB. Its own FAQ explains the split: the 11th-generation chip for corporate deployment where single-thread performance and cost matter, the 12th-generation part for content creation and virtualisation.",
+          "Two specification lines separate it from the GR180 and belong in the quotation rather than in a sales pitch. First, wireless: the GX50 lists Intel dual-band Wi-Fi 5 (802.11ac) and Bluetooth 4.0, where the GR180 lists Wi-Fi 6 and Bluetooth 5.3. Second, storage ceiling: 2TB listed on the GX50 against 4TB on the GR180. The page also lists a 1.0MP webcam, backlit full-size keyboard with numeric keypad and fingerprint unlock, a full-size RJ45 gigabit port, Type-C (full-function), USB 3.0, USB 2.0 ×2, HDMI and a 3.5mm jack, a metal A cover, an 11.55V / 5000mAh battery, and a net weight of about 1.3kg.",
+          "One line is missing rather than different: the GX50 page states the battery but does not state the bundled adapter rating, while the GR180 page lists 19V / 90W and the DS15 page 12V / 2.5A. Ask for the GX50 adapter output in writing before the sample is approved."
+        ],
+        bullets: [
+          "Keep the RJ45 port in the pitch — the GX50 page presents it for offices, hospitality and public deployments that do not want USB dongles.",
+          "Ask the customer whether Wi-Fi 6 and Bluetooth 5.3 are on their requirement list; if they are, quote the GR180 instead.",
+          "Put the chosen i9 part number on the proforma invoice, because the two options differ in core count and price tier."
+        ]
+      },
+      {
+        heading: "DS15: a second screen for the shelf",
+        paragraphs: [
+          "The DS15 is the model that gets picked up. Its page lists a 15.6-inch IPS 1920 × 1080 main display paired with a 7-inch touch secondary at 1200 × 1080 with 10-point touch, a 180° open-and-close hinge, an RGB backlit full-size keyboard with numeric keypad, a pluggable magnetic 2MP webcam for privacy, and capacitive fingerprint unlock listed at 0.5 seconds. The processor is Intel Alder Lake-N N100 (2.0–3.4GHz) or Twin Lake N150 (2.0–3.6GHz), both 4 cores / 4 threads, with DDR4 in 8GB, 12GB, 16GB or 32GB and an M.2 2280 SSD from 128GB to 2TB.",
+          "Two things to say out loud before a customer compares it with the other two. It is an N-series platform, so it suits chat windows, dashboards, meeting notes and classroom or retail counters rather than heavy multitasking. And no Ethernet port is listed: the ports are USB 3.0 ×2, Type-C, Mini-HDMI, TF card reader, 3.5mm audio and DC-in. Wireless is Wi-Fi 5 with Bluetooth 4.2, the adapter is 12V / 2.5A, and the 7.4V / 5000mAh battery sits in a 335 × 218 × 17mm chassis listed at 1.7kg net.",
+          "The page FAQ also notes that the N100 and N150 share the same platform and can be interchanged during production planning, which is useful when one chip is short — but the final part number still belongs on the order."
+        ],
+        bullets: [
+          "Sell the second screen by what runs on it: chat windows, dashboards, meeting notes, handwriting input or live-stream controls, as the FAQ describes.",
+          "Show the RGB keyboard and the magnetic webcam on the demo unit; both are visible on a counter in a way a processor badge is not.",
+          "If a customer needs wired networking, move them to the GR180 or GX50 rather than promising a port the DS15 page does not list."
+        ]
+      },
+      {
+        heading: "Sampling one of each, then placing the bulk order",
+        paragraphs: [
+          "All three pages list the same entry terms: 1 pc for samples, 100 pcs for bulk pricing, and a lead time of 7–15 days depending on configuration. That makes a three-unit sample order the cheapest way to compare them on your own counter, and the bulk quotation can then be written against the configurations you actually approved.",
+          "The wholesale laptops page adds how to ask: give the quantity per model for the same configuration (its examples of 50 and 200 units are illustrations, not order minimums), separate sample terms from production terms, and confirm the approved specification, branding, packaging and delivery terms in writing. It also advises asking for written warranty coverage for your market, which none of the three product pages states.",
+          "Quality control is described the same way on all three pages: an eight-step process covering incoming material inspection, mould verification, assembly, functional testing, an aging test, visual QC, packaging and a final shipment audit. Battery figures on the pages are rated capacities — 11.4V / 5000mAh, 11.55V / 5000mAh and 7.4V / 5000mAh — not measured runtime, so hour counts belong in your own sample test."
+        ],
+        bullets: [
+          "One sample of NUC GR180 in the shelf configuration you intend to stock.",
+          "One sample of GX50 with the i9 part number you plan to quote, plus the adapter rating in writing.",
+          "One sample of DS15, tested with the second display set to extended mode and the keyboard backlight configured.",
+          "A bulk quotation that lists each model separately, with keyboard language, logo and boot logo, packaging and destination."
+        ]
+      },
+      {
+        heading: "What these pages do not quote",
+        paragraphs: [
+          "None of the three product pages publishes a price, and none states a warranty period, so sample cost, bulk pricing at your quantity and warranty terms have to come back on a quotation. The pages also do not publish measured battery runtime or drop-test results. Treat any figure you did not receive in writing as unconfirmed, and keep the approved configuration attached to the order so the production unit can be checked against it."
+        ]
+      }
+    ],
+    faq: [
+      ["What is the MOQ for these three laptops?", "All three pages list 1 pc for samples and 100 pcs for bulk pricing, with a lead time of 7–15 days depending on configuration. Confirm the minimum for your exact configuration, branding and packaging on the quotation."],
+      ["Which of the three lists Wi-Fi 6?", "Only the NUC GR180, which lists Wi-Fi 6 (Intel AX201 or AX210) with Bluetooth 5.3. The GX50 lists Intel dual-band Wi-Fi 5 (802.11ac) with Bluetooth 4.0, and the DS15 lists Wi-Fi 5 with Bluetooth 4.2."],
+      ["Does the DS15 have an Ethernet port?", "No Ethernet port is listed on the DS15 page. Its ports are USB 3.0 ×2, Type-C, Mini-HDMI, TF card reader, 3.5mm audio and DC-in. The NUC GR180 and GX50 both list RJ45."],
+      ["Can all three be branded for a private label?", "Yes, according to the pages: product logo, boot logo, custom BIOS strings, keyboard language and retail packaging are listed for all three, and the GR180 page adds manuals in your language."],
+      ["Can a reseller order different quantities of each model?", "The wholesale laptops page says quantities can be compared for the same configuration and gives 50 and 200 units as examples rather than order minimums. Sample and production terms are quoted separately."],
+      ["Is the GX50 lighter than the GR180?", "The GX50 page lists a net weight of about 1.3kg and the GR180 about 1.6kg, though the GX50 carries an i9 processor. Confirm the shipping weight and packaging dimensions on your sample, since the pages list package weight only for the GX50 (about 2.7kg)."]
+    ],
+    links: [
+      ["Wholesale laptops for resellers", "/wholesale-laptops/"],
+      ["NUC GR180 15.6-inch business laptop", "/laptops/wb-lt-02/"],
+      ["GX50 Core i9 business laptop", "/laptops/wb-lt-03/"],
+      ["DS15 15.6-inch dual-screen laptop", "/laptops/wb-lt-04/"],
+      ["All Weiboer laptop platforms", "/laptops/"]
+    ],
+    sources: [
+      ["Weiboer wholesale laptops page", "/wholesale-laptops/"],
+      ["Weiboer laptop catalog", "/laptops/"],
+      ["Weiboer NUC GR180 specification", "/laptops/wb-lt-02/"],
+      ["Weiboer GX50 specification", "/laptops/wb-lt-03/"],
+      ["Weiboer DS15 specification", "/laptops/wb-lt-04/"],
+      ["Weiboer low-MOQ sample picks", "/blog/low-moq-oem-picks-sample-from-one-unit/"],
+      ["Weiboer Intel N95, N100 and N150 guide", "/blog/intel-n95-n100-n150-mini-pc-laptop-buyer-guide/"]
+    ]
   }
-
 };
