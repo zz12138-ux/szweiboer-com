@@ -6,6 +6,7 @@ import "../laptops/nav.css";
 import "../product-nav.css";
 import "../laptops/product-grid.css";
 import "../laptops/product-typography.css";
+import "../laptops/logo.css";
 import "../laptops/mobile.css";
 import "../category-seo.css";
 import CategorySeoContent from "../CategorySeoContent";
@@ -36,12 +37,12 @@ export default function IndustrialEquipmentPage() {
     </section>
     <section className="customBar"><b>RUGGED HANDHELDS</b><b>CONFIGURATION CHECK</b><b>BRANDING OPTIONS</b><b>PROJECT INQUIRIES</b></section>
     <section className="laptopCatalog industrialProducts" id="industrial-products" aria-labelledby="industrial-products-title">
-      <div className="catalogHeading"><p>RUGGED HANDHELD COLLECTION</p><h2 id="industrial-products-title">Explore the models.<br/><span>Seven distinct models.</span></h2><span className="catalogIntro">Seven distinct models from the supplied listings. Supplier imagery may show original branding; final hardware and specifications are confirmed by configuration.</span></div>
+      <div className="catalogHeading"><p>RUGGED HANDHELD COLLECTION</p><h2 id="industrial-products-title">Explore the models.<br/><span>Seven distinct models.</span></h2><span className="catalogIntro">Seven rugged handheld and industrial smartphone platforms for barcode scanning, field service and custom B2B deployment.</span></div>
       <div className="laptopProductGrid">{industrialProducts.map((product, index) => {
         const cardInquiry = `https://api.whatsapp.com/send/?phone=8613556351212&text=${encodeURIComponent(`Hello Weiboer, I would like a quotation for ${product.code}.`)}`;
         return <article className="modelCard modelCardClickable" key={product.slug}>
           <a className="modelImage" href={`/industrial-equipment/${product.slug}/`} aria-label={`View ${product.code} details`}>
-            <img src={`/assets/images/industrial-equipment/${product.slug}-01.webp`} alt={`${product.code} supplier listing artwork`} loading="lazy" decoding="async" />
+            <img src={`/assets/images/industrial-equipment/${product.slug}-01.webp`} alt={`${product.code} ${product.name}`} loading="lazy" decoding="async" />
             <span>{String(index + 1).padStart(2, "0")}</span>
           </a>
           <div className="modelInfo">
@@ -49,11 +50,11 @@ export default function IndustrialEquipmentPage() {
             <h2>{product.name}</h2>
             <p className="productSummary">{product.summary}</p>
             <a className="viewDetails" href={`/industrial-equipment/${product.slug}/`}>View product details ↗</a>
+            <div className="productFacts"><span><b>MOQ</b>Confirm</span><span><b>MODEL</b>{product.code}</span></div>
             <a className="modelWhatsApp" href={cardInquiry} target="_blank" rel="noreferrer">Quote This Product on WhatsApp <b>↗</b></a>
           </div>
         </article>;
       })}</div>
-      <figure className="industrialCollectionNote"><img src="/assets/images/industrial-equipment-pda.webp" alt="Industrial handheld concept" width="112" height="112" loading="lazy" style={{objectFit:"contain",margin:"0 auto"}} /><figcaption><strong>Concept image only.</strong> This is an illustrative category visual, not a listed model. For industrial tablets or laptops, send us your project requirements.</figcaption></figure>
     </section>
     <CategorySeoContent category="industrial" />
     <section className="catalogCta" data-track-scope="industrial-catalog"><p>CAN&apos;T FIND THE EXACT CONFIGURATION?</p><h2>Tell us your target.<br/><span>We will match the platform.</span></h2><a href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a></section>

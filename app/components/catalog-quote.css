@@ -1,4 +1,4 @@
-.wbContact{height:calc(82px + env(safe-area-inset-bottom));font:15px/1.45 Arial,sans-serif;color:#102b47}
+.wbContact{height:0;font:15px/1.45 Arial,sans-serif;color:#102b47}
 .wbContact aside{position:fixed;z-index:90;right:22px;bottom:18px;display:flex;gap:10px;padding:0;background:transparent;border:none;border-radius:0;box-shadow:none}
 .wbContact :is(button,a){font:700 14px/1.25 Arial,sans-serif;cursor:pointer}
 .wbContact aside :is(button,a),.wbContact button[type=submit]{display:grid;place-items:center;background:#065ebd;color:white;border:none;border-radius:10px;padding:13px 18px;text-decoration:none;text-align:center;min-height:46px}
@@ -18,6 +18,7 @@
 .wbContact button:disabled{opacity:.6}
 .wbConsent input[type=checkbox]{width:16px!important;height:16px!important;display:inline-block!important;vertical-align:middle;margin-right:6px}
 @media(max-width:760px){
+.wbContact{height:calc(68px + env(safe-area-inset-bottom))}
 .wbContact aside{bottom:10px;left:10px;right:10px;gap:8px;padding:0 0 env(safe-area-inset-bottom);border-radius:0}
 .wbContact aside :is(button,a){flex:1;padding:9px 3px;font-size:13px}
 .wbContact dialog{padding:20px}

@@ -10,14 +10,16 @@ const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
 
 export default function AioDetail({ product, slug }: { product: AioProduct; slug: string }) {
   const [active, setActive] = useState(0);
+  const [menuOpen, setMenuOpen] = useState(false);
   const gallery = product.galleryUrls ?? Array.from({ length: product.galleryCount }, (_, index) => `/all-in-one-pcs/${slug}/gallery/${String(index + 1).padStart(2, "0")}-gallery.webp`);
   const details = aioDetailImages(slug);
   const inquiry = `${whatsapp}${encodeURIComponent(`Hello Weiboer, I would like specs and an OEM quote for ${product.code}.\n\nTarget configuration:\nEstimated quantity:\nTarget market:\nNeed logo, packaging or graphic customization:`)}`;
 
   return <main className="detailPage">
-    <header className="detailHeader">
-      <a className="detailLogo" href="/"><img src="/weiboer-logo.png" alt="Weiboer" /></a>
-      <nav><a href="/">Home</a><a href="/all-in-one-pcs/">All-in-One PCs</a><a href="/#about">OEM / ODM</a><a href="/#factory">Factory</a></nav>
+    <header className={`detailHeader${menuOpen ? " menuOpen" : ""}`}>
+      <a className="detailLogo" href="/" onClick={() => setMenuOpen(false)}><img src="/weiboer-logo.png" alt="Weiboer" /></a>
+      <button className="detailMenuToggle" type="button" aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="aio-detail-navigation" onClick={() => setMenuOpen(!menuOpen)}><span /><span /></button>
+      <nav id="aio-detail-navigation"><a href="/" onClick={() => setMenuOpen(false)}>Home</a><a href="/all-in-one-pcs/" onClick={() => setMenuOpen(false)}>All-in-One PCs</a><a href="/#about" onClick={() => setMenuOpen(false)}>OEM / ODM</a><a href="/#factory" onClick={() => setMenuOpen(false)}>Factory</a></nav>
       <a className="detailQuote" href={inquiry} target="_blank" rel="noreferrer">Get OEM Quote</a>
     </header>
 

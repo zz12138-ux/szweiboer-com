@@ -305,7 +305,7 @@ export default function Home() {
       </div>
       <div className="footerColumns">
         <div><p className="footerLabel">EXPLORE</p><a href="#top">Home</a><a href="#about">About Weiboer</a><a href="/laptops">Products</a><a href="#quality">Quality control</a></div>
-        <div><p className="footerLabel">PRODUCTS</p><a href="/laptops">Laptops</a><a href="#products">Android tablets</a><a href="#products">LED projectors</a><a href="#products">Portable monitors</a></div>
+        <div><p className="footerLabel">PRODUCTS</p><a href="/laptops/">Laptops</a><a href="/gaming-laptops/">Gaming laptops</a><a href="/mini-pcs/">Mini PCs</a><a href="/all-in-one-pcs/">All-in-One PCs</a><a href="/tablets/">Android tablets</a><a href="/industrial-equipment/">Industrial equipment</a><a href="/projectors/">LED projectors</a><a href="/portable-monitors/">Portable monitors</a></div>
         <div><p className="footerLabel">CONTACT</p><a className="footerWhatsApp" href={whatsapp} target="_blank" rel="noreferrer">WhatsApp <b>↗</b></a><a href="mailto:jack@szweiboer.com">jack@szweiboer.com</a><a href="#email-quote">Get a quotation</a><span>Shenzhen, Guangdong, China</span></div>
       </div>
       <div className="footerActionRow"><a className="footerWaButton" href={whatsapp} target="_blank" rel="noreferrer"><span>Chat on WhatsApp</span><b>↗</b></a><a className="footerQuoteButton" href="#email-quote"><span>Get a Quote by Email</span><b>↗</b></a></div>

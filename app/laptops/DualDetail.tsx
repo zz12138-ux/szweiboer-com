@@ -15,6 +15,7 @@ const commonGallery = [
 
 export default function DualDetail({ product, slug }: { product: DualScreenLaptop; slug: string }) {
   const [active, setActive] = useState(0);
+  const [menuOpen, setMenuOpen] = useState(false);
   const gallery = product.galleryImages || [
     `/laptops/${slug}/gallery/01-main.webp`,
     ...commonGallery,
@@ -29,9 +30,10 @@ export default function DualDetail({ product, slug }: { product: DualScreenLapto
 
   return (
     <main className="detailPage">
-      <header className="detailHeader">
-        <a className="detailLogo" href="/"><img src="/weiboer-logo.png" alt="Weiboer" /></a>
-        <nav><a href="/">Home</a><a href="/laptops">Products</a><a href="/#about">OEM / ODM</a><a href="/#factory">Factory</a></nav>
+      <header className={`detailHeader${menuOpen ? " menuOpen" : ""}`}>
+        <a className="detailLogo" href="/" onClick={() => setMenuOpen(false)}><img src="/weiboer-logo.png" alt="Weiboer" /></a>
+        <button className="detailMenuToggle" type="button" aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="dual-detail-navigation" onClick={() => setMenuOpen(!menuOpen)}><span /><span /></button>
+        <nav id="dual-detail-navigation"><a href="/" onClick={() => setMenuOpen(false)}>Home</a><a href="/laptops" onClick={() => setMenuOpen(false)}>Laptops</a><a href="/#about" onClick={() => setMenuOpen(false)}>OEM / ODM</a><a href="/#factory" onClick={() => setMenuOpen(false)}>Factory</a></nav>
         <a className="detailQuote" href={inquiry} target="_blank" rel="noreferrer">Get a Quotation</a>
       </header>
 
@@ -58,8 +60,8 @@ export default function DualDetail({ product, slug }: { product: DualScreenLapto
         </div>
       </section>
 
-      <section className="detailIntro"><p>PRODUCT DETAILS · ALIBABA SOURCE</p><h2>Built for a differentiated<br /><span>dual-screen product line.</span></h2></section>
-      <section className="detailImages">{details.map((image, index) => <img src={image} alt={`${product.code} Alibaba product detail ${index + 1}`} key={image} width="1400" height="1400" loading="lazy" decoding="async" />)}</section>
+      <section className="detailIntro"><p>PRODUCT DETAILS</p><h2>Built for a differentiated<br /><span>dual-screen product line.</span></h2></section>
+      <section className="detailImages">{details.map((image, index) => <img src={image} alt={`${product.code} product detail ${index + 1}`} key={image} width="1400" height="1400" loading="lazy" decoding="async" />)}</section>
 
       <section className="detailSpecs"><div className="specHead"><p>TECHNICAL SPECIFICATIONS · {product.code}</p><h2>A configurable dual-screen<br /><span>platform for global buyers.</span></h2></div><div className="specGrid">{product.specs.map(([label, value]) => <dl key={label}><dt>{label}</dt><dd>{value}</dd></dl>)}</div></section>
       <section className="detailFaq"><div className="faqHead"><p>FAQ · {product.code} OEM / ODM</p><h2>Buyer questions,<br /><span>answered before sampling.</span></h2></div><div className="faqList">{product.faqs.map(([question, answer]) => <article className="faqItem" key={question}><h3>{question}</h3><p>{answer}</p></article>)}</div></section>

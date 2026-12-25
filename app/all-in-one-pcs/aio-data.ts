@@ -15,9 +15,9 @@ export type AioProduct = {
 };
 
 const baseFaqs: [string, string][] = [
-  ["Can I customize the all-in-one PC with my brand?", "The supplier pages list logo, packaging and graphic customization. Confirm artwork, mold, boot logo and packaging details before sampling."],
-  ["Are CPU, memory and storage fixed?", "No. The listed platforms provide selectable CPU, memory and storage options. Confirm the exact BOM and approved sample configuration before production."],
-  ["Do these platforms have public pricing?", "This catalog intentionally does not publish supplier prices. Request a current quotation based on configuration, quantity and destination."],
+  ["Can I customize the all-in-one PC with my brand?", "Logo, packaging and graphic customization are supported. Confirm artwork, mold, boot logo and packaging details before sampling."],
+  ["Are CPU, memory and storage fixed?", "No. Each platform offers selectable CPU, memory and storage options. Confirm the exact BOM and approved sample configuration before production."],
+  ["How do I get unit pricing for my order?", "Pricing depends on CPU, memory, storage, quantity and destination. Request a current quotation based on your target configuration."],
 ];
 
 export const aioProducts: Record<string, AioProduct> = {
