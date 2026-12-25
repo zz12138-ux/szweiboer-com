@@ -7086,5 +7086,75 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer low-MOQ sample picks", "/blog/low-moq-oem-picks-sample-from-one-unit/"],
       ["Weiboer Intel N95, N100 and N150 guide", "/blog/intel-n95-n100-n150-mini-pc-laptop-buyer-guide/"]
     ]
+  },
+  "wb-mc-04-discrete-gpu-mini-pc-buyer-guide": {
+    slug: "wb-mc-04-discrete-gpu-mini-pc-buyer-guide",
+    title: "WB-MC-04 Discrete-GPU Mini PC: What to Confirm Before You Order",
+    description: "How to read the Core i5, i7 and i9 CPU, RTX 4060 Ti or RTX 5070 GPU, DDR5, dual LAN and output lines on Weiboer's WB-MC-04 mini PC, and what to confirm on a sample.",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    intro: "A compact PC with a discrete graphics card is easy to over-specify on a quotation. The WB-MC-04 listing gives a CPU family, two GPU options, DDR5 memory and dual RJ45 ports, but the exact board layout and output configuration are still open items. This guide reads each line of the listing, separates what it states from what it leaves for confirmation, and lists what to check on a sample before production.",
+    sections: [
+      {
+        heading: "Read the GPU line as a configuration choice",
+        paragraphs: [
+          "The WB-MC-04 product page lists two graphics options: NVIDIA GeForce RTX 4060 Ti and RTX 5070 12GB. These are two separate configurations, not a single product with a graphics upgrade. A quotation should name the GPU model, not only the platform code.",
+          "The page also says to confirm the exact GPU, board layout and output configuration with the factory before sampling. Treat that as a production requirement rather than a formality."
+        ],
+        bullets: [
+          "Write the GPU model (RTX 4060 Ti or RTX 5070 12GB) on the quotation",
+          "Ask for the board layout that the chosen GPU uses",
+          "Confirm the output configuration on the approved sample"
+        ]
+      },
+      {
+        heading: "Match the CPU suffix to the cooling and graphics plan",
+        paragraphs: [
+          "The listing offers Intel Core i5-14400F, i7-14700F and i9-14900F. The F suffix means the chip has no integrated graphics, so the discrete GPU is the only display path. A quotation that says only Core i7 leaves that difference open.",
+          "The product page describes a high-performance cooling platform for discrete graphics but does not publish a thermal figure. Ask for sustained-load test results on the chosen CPU and GPU pair before you commit to a volume."
+        ]
+      },
+      {
+        heading: "Plan memory, storage and networking",
+        paragraphs: [
+          "DDR5 is listed from 8GB to 64GB, with M.2 NVMe storage and dual SATA expansion. The listing gives these as ranges, so the memory size and module layout should be fixed in the configuration sheet.",
+          "Dual RJ45 LAN and Intel AX200 Wi-Fi 6 with Bluetooth 5.2 are listed. Dual LAN lets a deployment separate management traffic from the working network. Confirm the port and adapter model on the sample."
+        ],
+        bullets: [
+          "DDR5 size and module layout: fix in the configuration sheet",
+          "M.2 NVMe and SATA drive counts: confirm on the sample",
+          "Dual RJ45 and Wi-Fi 6 are listed on the product page"
+        ]
+      },
+      {
+        heading: "Check the sample before the bulk order",
+        paragraphs: [
+          "The product page lists a sample MOQ of 1 piece, a 1-year warranty and CE and RoHS certifications. Bulk pricing and production lead time are not stated on the page and must come from a quotation. Certification scope should be confirmed for your target market."
+        ],
+        bullets: [
+          "Run the GPU workload you plan to sell on the sample",
+          "Record sustained CPU and GPU behaviour under load",
+          "Verify HDMI 2.1 and DP 1.4 outputs with your displays",
+          "Ask for the written configuration that matches the approved sample"
+        ]
+      }
+    ],
+    faq: [
+      ["Which GPU options does the WB-MC-04 list?", "The product page lists NVIDIA GeForce RTX 4060 Ti and RTX 5070 12GB. Confirm the exact board layout and output configuration before sampling."],
+      ["Which CPUs are available?", "Intel Core i5-14400F, i7-14700F and i9-14900F are listed. The F suffix indicates no integrated graphics on these Intel desktop chips."],
+      ["How much memory can it take?", "DDR5 configurations from 8GB to 64GB are listed. Fix the module layout and memory speed in the quotation."],
+      ["Can I order a single sample?", "The product page lists an MOQ of 1 piece for samples. Bulk pricing is quoted separately."]
+    ],
+    links: [
+      ["RTX 5070 Mini Gaming PC (WB-MC-04)", "/mini-pcs/wb-mc-04/"],
+      ["Mini PC Picks by Use Case", "/blog/mini-pc-picks-by-use-case/"],
+      ["Mini PC Cooling and Sustained Performance", "/blog/mini-pc-cooling-sustained-performance-guide/"],
+      ["Mini PC Ports and Display Output", "/blog/mini-pc-ports-display-output-buyer-guide/"]
+    ],
+    sources: [
+      ["Weiboer WB-MC-04 product specifications", "/mini-pcs/wb-mc-04/"],
+      ["Weiboer mini PC catalog", "/mini-pcs/"],
+      ["Weiboer mini PC ports and output guide", "/blog/mini-pc-ports-display-output-buyer-guide/"]
+    ]
   }
 };
