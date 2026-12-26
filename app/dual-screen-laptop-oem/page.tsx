@@ -6,7 +6,7 @@ const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
 
 export const metadata: Metadata = {
   title: "Dual-Screen Laptop OEM & ODM Platforms | Weiboer",
-  description: "Compare Weiboer dual-screen laptop platforms, configurations and branding options. Request current specifications, sample terms and an OEM quote.",
+  description: "Compare FD16, DS16 and FD14 dual-screen laptops for OEM orders. Check display layouts, touch options and sample tests before you request a quote.",
   alternates: { canonical: "/dual-screen-laptop-oem/" },
   openGraph: {
     title: "Dual-Screen Laptop OEM & ODM Platforms | Weiboer",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 };
 
-const inquiry = `${whatsapp}${encodeURIComponent("Hello Weiboer, I need a dual-screen laptop OEM quote.\n\nTarget market: \nEstimated quantity: \nPreferred platform: FD16 / DS16 / Need recommendation\nNeed logo, keyboard language or packaging: ")}`;
+const inquiry = `${whatsapp}${encodeURIComponent("Hello Weiboer, I need a dual-screen laptop OEM quote.\n\nTarget market: \nEstimated quantity: \nPreferred platform: FD16 / DS16 / FD14 / Need recommendation\nNeed logo, keyboard language or packaging: ")}`;
 const modelInquiry = (model: string) => `${whatsapp}${encodeURIComponent(`Hello Weiboer, I would like the current specifications and sample terms for ${model}.\n\nTarget market: \nEstimated quantity: \nProduct page: https://www.szweiboer.com/dual-screen-laptop-oem/`)}`;
 
 
@@ -35,22 +35,27 @@ const sampleToBulk = [
   ["After-sales handling", "Report defects with model, batch and photos to the B2B contact for warranty review."],
 ];
 
+const platforms = [
+  { name: "FD16", href: "/laptops/dual-screen/wb-lt-09/" },
+  { name: "DS16", href: "/laptops/dual-screen/wb-lt-10/" },
+  { name: "FD14", href: "/laptops/dual-screen/fd14/" },
+];
+
 const comparison = [
-  ["Model", "FD16", "DS16"],
-  ["Screen layout", "Dual 16-inch touch displays", "16.1-inch main + 14-inch secondary"],
-  ["Confirmed CPU", "Intel Core i5-12450H (listed)", "Intel platform options (confirm on sample)"],
-  ["Memory / storage", "DDR4 up to 64GB; M.2 SSD (capacity to confirm)", "DDR4 8GB–64GB; dual SSD slots (confirm on sample)"],
-  ["Display behavior", "IPS, 1920 × 1200, 65Hz listed", "IPS touch, 1920 × 1200 main display"],
-  ["Ports", "USB 3.0 ×3, Type-C, HDMI listed", "Confirm on sample"],
-  ["Customization", "Logo, boot logo, configuration, packaging", "Logo, configuration, keyboard language, packaging"],
-  ["Sample MOQ / bulk", "Sample from 1 pc; bulk MOQ confirmed per configuration", "Sample from 1 pc; bulk MOQ confirmed per configuration"],
+  ["Typical fit", "Two equally sized work areas", "Larger primary workspace with a smaller secondary panel", "Smaller foldable setup for travel or demos"],
+  ["Display layout", "Two 16-inch IPS panels, 1920 × 1200 listed", "16.1-inch IPS main panel (1920 × 1200) and 14-inch secondary panel", "Two 14.1-inch IPS panels, 2240 × 1440 listed"],
+  ["Touch", "Both panels listed as touch", "Secondary touch listed. Confirm main-panel touch for your build.", "Both panels listed as touch"],
+  ["Processor", "Intel Core i5-12450H listed", "Confirm CPU for your build", "Intel Processor N100 listed"],
+  ["Memory", "DDR4 up to 64 GB listed", "DDR4 up to 64 GB listed", "DDR4 up to 32 GB listed"],
 ];
 
 const faqs: Array<[string, string]> = [
   ["What should I confirm before ordering a dual-screen laptop sample?", "Confirm the display layout, Windows extended-display behavior, touch behavior if selected, hinge operation, CPU, memory, storage, ports, keyboard language, branding and packaging."],
   ["Can a dual-screen laptop be private labeled?", "The current platforms support OEM and ODM discussions for product logo, boot logo, configuration, keyboard language and retail packaging. Confirm the final scope before sampling."],
   ["What is the minimum order quantity?", "Catalog samples can begin from 1 pc. Confirm the final bulk MOQ, configuration and production lead time for the selected platform before placing an order."],
-  ["How should buyers compare FD16 and DS16?", "FD16 is a dual 16-inch touch platform with an Intel Core i5-12450H listing. DS16 is a 16-inch plus 14-inch dual-screen platform. Confirm the final CPU, panel behavior and configuration on the production sample."],
+  ["Can the secondary panel work as an extended Windows display?", "Confirm Extend mode on the sample with your chosen Windows image and drivers. Move an app window between panels, then check that the display arrangement still works after sleep and restart."],
+  ["Which dual-screen laptop panels support touch?", "FD16 and FD14 list touch on both panels. DS16 lists touch on its 14-inch secondary screen. Ask for written confirmation of main-screen touch on the DS16 build you quote."],
+  ["How should I test a dual-screen laptop sample before approving a bulk order?", "Run your own apps across both panels, test touch on each specified screen, and open the hinge through your intended working positions. Check the required ports and driver setup using the same accessories and Windows image planned for deployment."],
 ];
 
 export default function DualScreenLaptopOemPage() {
@@ -94,50 +99,26 @@ export default function DualScreenLaptopOemPage() {
       <section className="dualOemSection" id="platforms">
         <p className="dualOemEyebrow">CURRENT DUAL-SCREEN PLATFORMS</p>
         <h2>Start with a platform.<br /><span>Confirm the final build.</span></h2>
-        <div className="dualOemCards">
-          <article>
-            <p>FD16 · DUAL 16-INCH TOUCH</p>
-            <h3>16-inch Dual-Screen Touch Laptop</h3>
-            <ul>
-              <li>Intel Core i5-12450H listed</li>
-              <li>Dual 16-inch touch displays</li>
-              <li>DDR4 up to 64GB listed</li>
-              <li>Windows 10 / 11 Pro listed</li>
-            </ul>
-            <a href="/laptops/dual-screen/">Compare all dual-screen platforms ↗</a>
-            <a href="/laptops/dual-screen/wb-lt-09/">View FD16 platform ↗</a>
-          </article>
-          <article>
-            <p>DS16 · 16-INCH + 14-INCH</p>
-            <h3>Large-Format Dual-Screen Laptop</h3>
-            <ul>
-              <li>16-inch main and 14-inch secondary display</li>
-              <li>IPS touch platform</li>
-              <li>Intel platform options listed</li>
-              <li>Windows 10 / 11 references listed</li>
-            </ul>
-            <a href="/laptops/dual-screen/wb-lt-10/">View DS16 platform ↗</a>
-          </article>
-        </div>
-        <p className="dualOemNote">Final CPU, panel, memory, storage, display behavior and accessory configuration should be confirmed on the selected sample before production.</p>
-        <div className="dualOemCompare" role="region" aria-label="Dual-screen platform comparison">
-          <table>
+        <p className="dualOemNote">Choose FD16 for two equal screens, DS16 when you want a larger main screen and a smaller secondary screen, or FD14 when portability matters. Confirm the exact configuration on the sample before approving a bulk order.</p>
+        <div className="dualOemCompare" role="region" aria-label="Dual-screen platform comparison" tabIndex={0}>
+          <table aria-label="Compare FD16, DS16 and FD14">
             <thead>
-              <tr>{comparison[0].map((cell) => <th key={cell} scope="col">{cell}</th>)}</tr>
+              <tr><th scope="col">Configuration</th>{platforms.map(({ name }) => <th key={name} scope="col">{name}</th>)}</tr>
             </thead>
             <tbody>
-              {comparison.slice(1).map(([label, fd16, ds16]) => (
-                <tr key={label}><th scope="row">{label}</th><td>{fd16}</td><td>{ds16}</td></tr>
+              {comparison.map(([label, ...values]) => (
+                <tr key={label}><th scope="row">{label}</th>{values.map((value, index) => <td key={platforms[index].name}>{value}</td>)}</tr>
               ))}
               <tr>
-                <th scope="row">Request</th>
-                <td><a href="/laptops/dual-screen/wb-lt-09/">View Platform Details (FD16)</a> · <a href={modelInquiry("FD16")} target="_blank" rel="noreferrer">Request Specs &amp; Sample Terms</a></td>
-                <td><a href="/laptops/dual-screen/wb-lt-10/">View Platform Details (DS16)</a> · <a href={modelInquiry("DS16")} target="_blank" rel="noreferrer">Request Specs &amp; Sample Terms</a></td>
-
+                <th scope="row">Details and sample requests</th>
+                {platforms.map(({ name, href }) => (
+                  <td key={name}><a href={href}>View {name} details</a><br /><a href={modelInquiry(name)} target="_blank" rel="noreferrer">Ask about a {name} sample</a></td>
+                ))}
               </tr>
             </tbody>
           </table>
         </div>
+        <p className="dualOemNote"><a className="dualOemSecondary" href="#inquiry-form">Send your OEM project brief</a></p>
       </section>
 
       <section className="dualOemSection dualOemProcess">
