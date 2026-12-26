@@ -190,6 +190,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
      { url: `${base}/blog/gaming-laptop-refresh-rate-144hz-300hz-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
       { url: `${base}/blog/wholesale-laptop-picks-gr180-gx50-ds15`, changeFrequency: "monthly", priority: 0.75 },
       { url: `${base}/blog/wb-mc-04-discrete-gpu-mini-pc-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
+      { url: `${base}/blog/gaming-laptop-picks-ah16-nh60-jz58`, changeFrequency: "monthly", priority: 0.75 },
   ];
   return urls.map((entry) => ({ ...entry, url: entry.url.endsWith("/") ? entry.url : `${entry.url}/` }));
 }
