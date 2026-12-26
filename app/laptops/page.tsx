@@ -11,9 +11,15 @@ import "./mobile.css";
 import "../category-seo.css";
 import CategorySeoContent from "../CategorySeoContent";
 
+import { transferredGamingSlugs, transferredLaptops, transferredRuggedSlugs } from "./transferred-catalog";
+
 const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
 
 const models: Array<{code:string;displayName:string;title:string;main:string;specs?:string;tone:string;tags:string[];detail:string;sourceUrl?:string;moq?:string;leadTime?:string}> = [
+  ...Object.entries(transferredLaptops).filter(([slug]) => !transferredGamingSlugs.includes(slug) && !transferredRuggedSlugs.includes(slug)).map(([slug, product]) => ({
+    code: product.code, displayName: product.h1, title: product.title, main: product.galleryImages![0],
+    tone: "directTone", tags: product.highlights, detail: `/laptops/${slug}`,
+  })),
   {
     code: "NUC GR180",
     displayName: "15.6-inch Intel Business Laptop",

@@ -1,3 +1,4 @@
+import { transferredLaptops } from "./laptops/transferred-catalog";
 import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
@@ -5,6 +6,7 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://www.szweiboer.com";
   const urls: MetadataRoute.Sitemap = [
+    ...Object.keys(transferredLaptops).map(slug => ({ url: `${base}/laptops/${slug}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: base + "/blog/kp-18-vs-kp-36-warehouse-scanner-test", changeFrequency: "monthly", priority: 0.75 },
     { url: base, changeFrequency: "weekly", priority: 1 },
     { url: `${base}/laptops`, changeFrequency: "weekly", priority: 0.9 },

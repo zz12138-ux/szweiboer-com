@@ -9,8 +9,14 @@ import "../laptops/logo.css";
 import "../laptops/mobile.css";
 import "../category-seo.css";
 import CategorySeoContent from "../CategorySeoContent";
+import { transferredGamingSlugs, transferredLaptops } from "../laptops/transferred-catalog";
+
 const whatsapp="https://api.whatsapp.com/send/?phone=8613556351212&text=";
 const models=[
+...transferredGamingSlugs.map(slug => {
+  const product = transferredLaptops[slug];
+  return [product.code, product.h1, product.highlights.join(" · "), `/laptops/${slug}`, slug];
+}),
 ["Colorful X18 MAX","X18 MAX RTX 5090 Gaming Laptop","Core Ultra 9 275HX · RTX 5090 24GB · 18-inch 4K 240Hz","/laptops/wb-lt-05","wb-lt-05"],
 ["Colorful G16 Pro","G16 Pro RTX Gaming Laptop","Core i9 · RTX 5070 Ti / RTX 5090 · 2.5K 300Hz","/laptops/wb-lt-06","wb-lt-06"],
 ["Colorful X16","X16 RTX 5070 Gaming Laptop","Core i9-13900HK · RTX 5070 8GB · 2.5K 180Hz","/laptops/wb-lt-07","wb-lt-07"],
