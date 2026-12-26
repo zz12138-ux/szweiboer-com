@@ -68,6 +68,7 @@ export default function DualOemInquiryForm({ item }: { item?: string }) {
         <select name="product" required defaultValue="Not sure">
           <option value="FD16">FD16 · Dual 16-inch touch</option>
           <option value="DS16">DS16 · 16-inch + 14-inch</option>
+          <option value="FD14">FD14 · Dual 14.1-inch touch</option>
           <option value="Not sure">Not sure yet</option>
         </select>
       </label>

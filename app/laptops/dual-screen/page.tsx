@@ -6,6 +6,13 @@ const inquiry = `${whatsapp}${encodeURIComponent("Hello Weiboer, I would like a 
 
 const platforms = [
   {
+    code: "FD10",
+    title: "10.5-inch Dual-Screen Laptop",
+    description: "A compact dual-touchscreen laptop with Intel N95.",
+    specs: ["Dual 10.5-inch touch displays", "1920 × 1280 resolution listed", "Intel N95"],
+    href: "/laptops/fd10/",
+  },
+  {
     code: "FD14",
     title: "14.1-inch Foldable Dual-Screen Touch Laptop",
     description: "A compact dual 14.1-inch 2K touch platform with a 360° Yoga hinge for mobile productivity and private-label programs.",

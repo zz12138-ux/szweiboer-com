@@ -13,6 +13,8 @@ import CategorySeoContent from "../CategorySeoContent";
 import "./industrial-equipment.css";
 import { industrialProducts } from "./product-data";
 
+import { transferredLaptops, transferredRuggedSlugs } from "../laptops/transferred-catalog";
+
 const inquiry = "https://api.whatsapp.com/send/?phone=8613556351212&text=" + encodeURIComponent("Hello Weiboer, I would like to discuss an industrial device project. Please confirm available models, specifications, minimum order quantity and lead time.");
 
 export default function IndustrialEquipmentPage() {
@@ -33,7 +35,7 @@ export default function IndustrialEquipmentPage() {
     <section className="laptopHero">
       <p>INDUSTRIAL EQUIPMENT / B2B PRODUCT CATALOG</p>
       <h1>Industrial equipment.<br /><em>Ready for your brief.</em></h1>
-      <span>Browse our rugged handheld models below. Industrial tablets and laptops are also in scope for project inquiries.</span>
+      <span>Browse our rugged handheld and laptop models for industrial deployments.</span>
     </section>
     <section className="customBar"><b>RUGGED HANDHELDS</b><b>CONFIGURATION CHECK</b><b>BRANDING OPTIONS</b><b>PROJECT INQUIRIES</b></section>
     <section className="laptopCatalog industrialProducts" id="industrial-products" aria-labelledby="industrial-products-title">
@@ -55,6 +57,24 @@ export default function IndustrialEquipmentPage() {
           </div>
         </article>;
       })}</div>
+    </section>
+    <section className="laptopCatalog industrialProducts" aria-labelledby="rugged-laptops-title">
+      <div className="catalogHeading"><p>INDUSTRIAL LAPTOPS</p><h2 id="rugged-laptops-title">Rugged laptops</h2></div>
+      <div className="laptopProductGrid">
+        {transferredRuggedSlugs.map(slug => {
+          const product = transferredLaptops[slug];
+          const detail = `/laptops/${slug}/`;
+          return <article className="modelCard" key={slug}>
+            <a className="modelImage" href={detail}><img src={product.galleryImages![0]} alt={product.h1} loading="lazy" decoding="async" /></a>
+            <div className="modelInfo">
+              <p className="modelCode">{product.code} · INDUSTRIAL LAPTOP</p>
+              <h2>{product.h1}</h2>
+              <p className="productSummary">{product.highlights.join(" · ")}</p>
+              <a className="viewDetails" href={detail}>View product details ↗</a>
+            </div>
+          </article>;
+        })}
+      </div>
     </section>
     <CategorySeoContent category="industrial" />
     <section className="catalogCta" data-track-scope="industrial-catalog"><p>CAN&apos;T FIND THE EXACT CONFIGURATION?</p><h2>Tell us your target.<br/><span>We will match the platform.</span></h2><a href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a></section>
