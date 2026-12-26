@@ -2615,43 +2615,49 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "projector-native-resolution-screen-size-guide": {
     slug: "projector-native-resolution-screen-size-guide",
-    title: "What Is Native Projector Resolution? 720p vs 1080p",
-    description: "Compare native 720p and 1080p projectors at the same screen size. See how supported input differs from displayed detail and what to check on a sample.",
+    title: "Native 720p vs 1080p Projector: Screen Size & Pixel Chart",
+    description: "Compare 1280×720 vs 1920×1080 native projector pixels from 60 to 120 inches, see how 1080p/4K input scaling differs from true panel clarity, and check OEM samples.",
     published: "2026-10-29",
-    updated: "2026-12-19",
-    intro: "Native resolution is the pixel grid a projector uses to display an image. A native 720p projector can accept a 1080p signal if it supports that input, but it scales the picture to 1280 × 720 pixels. A native 1080p panel has 1920 × 1080 pixels, or 2.25 times as many.",
+    updated: "2026-12-26",
+    intro: "Native resolution is the physical pixel grid a projector uses to form an image. A native 720p projector can accept a 1080p or 4K input signal, but it scales every frame to 1280 × 720 pixels (0.92 MP). A native 1080p panel delivers 1920 × 1080 pixels (2.07 MP) — 2.25× more pixels at the same throw distance.",
     comparison: {
       "category": "Projectors",
-      "caption": "Compare listed native resolutions",
+      "caption": "Weiboer OEM projector platforms: native panel pixels vs listed size & brightness",
       "columns": [
         "Model",
-        "Native pixels",
-        "Pixel count"
+        "Native resolution",
+        "Listed size & brightness"
       ],
       "rows": [
         [
+          "YG300",
+          "320 × 240 (0.08 MP)",
+          "24–60 in · 10–20 ANSI",
+          "/projectors/wb-pj-05/"
+        ],
+        [
           "HY320 mini",
-          "1280 × 720",
-          "0.92 MP",
+          "1280 × 720 (0.92 MP)",
+          "200 ANSI · 180° stand",
           "/projectors/wb-pj-03/"
         ],
         [
           "M6",
-          "1280 × 720",
-          "0.92 MP",
+          "1280 × 720 (0.92 MP)",
+          "32–150 in · 380 ANSI",
           "/projectors/wb-pj-04/"
         ],
         [
           "HY300 Pro",
-          "1920 × 1080",
-          "2.07 MP",
+          "1920 × 1080 (2.07 MP)",
+          "30–120 in · 130 ANSI",
           "/projectors/wb-pj-01/"
         ]
       ],
-      "link": "Compare projector models",
+      "link": "Compare all OEM projector models",
       "href": "/projectors/",
-      "action": "Request a projector quote",
-      "prompt": "Share your screen size, throw distance, room lighting and quantity. Ask us to confirm the native panel resolution before sampling."
+      "action": "Request a projector sample quote",
+      "prompt": "Share your target screen size, throw distance, room lighting and order quantity. Ask us to confirm native panel resolution and ANSI lumens before sampling."
     },
     sections: [
       {
@@ -3264,49 +3270,61 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "gaming-laptop-gpu-tgp-guide": {
     slug: "gaming-laptop-gpu-tgp-guide",
-    title: "What Is TGP in a Laptop? 115W vs 140W vs 175W",
-    description: "Learn what laptop GPU wattage means, compare 115W, 140W and 175W gaming laptops, and check the power limit before ordering a sample.",
+    title: "Laptop GPU TGP Guide: 115W vs 140W vs 175W (RTX 50 Series)",
+    description: "115W vs 140W vs 175W laptop GPU TGP compared across RTX 5060, RTX 5070, RTX 5070 Ti and RTX 5090 OEM builds — check real wattage limits and cooling before sampling.",
     published: "2026-11-03",
-    updated: "2026-12-19",
-    intro: "TGP stands for Total Graphics Power. It tells you the power budget for a laptop’s graphics subsystem in watts. Two laptops with the same GPU can have different power limits. To compare them, check the GPU model, its TGP and the cooling system together.",
+    updated: "2026-12-26",
+    intro: "TGP (Total Graphics Power) sets the actual wattage budget delivered to a laptop GPU. Two laptops with the same RTX badge can perform a tier apart if one is capped lower than the other — compare the exact GPU model, VRAM, listed TGP and thermal design side by side below.",
     comparison: {
       "category": "Gaming laptops",
-      "caption": "Compare listed GPU power limits",
+      "caption": "Weiboer OEM gaming laptops: listed GPU, VRAM and TGP power tier",
       "columns": [
         "Model",
-        "Laptop GPU",
-        "TGP"
+        "Laptop GPU & VRAM",
+        "Listed TGP / Display"
       ],
       "rows": [
         [
-          "BYD16",
+          "NH60",
+          "RTX 4050 · 6 GB",
+          "Confirm TGP · 17.3\" 144Hz",
+          "/laptops/nh60/"
+        ],
+        [
+          "AH16",
           "RTX 5060 · 8 GB",
-          "115 W",
+          "Confirm TGP · 16\" 165Hz",
+          "/laptops/ah16/"
+        ],
+        [
+          "BYD16",
+          "RTX 5060 · 8 GB GDDR7",
+          "115 W TGP",
           "/laptops/wb-lt-08/"
         ],
         [
-          "X16",
-          "RTX 5070 · 8 GB",
-          "115 W",
+          "Colorful X16",
+          "RTX 5070 · 8 GB GDDR7",
+          "115 W TGP",
           "/laptops/wb-lt-07/"
         ],
         [
-          "G16 Pro",
-          "RTX 5070 Ti · 12 GB",
-          "140 W",
+          "Colorful G16 Pro",
+          "RTX 5070 Ti · 12 GB GDDR7",
+          "140 W TGP (5090: 175 W)",
           "/laptops/wb-lt-06/"
         ],
         [
-          "X18 MAX",
-          "RTX 5090 · 24 GB",
-          "175 W",
+          "Colorful X18 MAX",
+          "RTX 5090 · 24 GB GDDR7",
+          "175 W TGP",
           "/laptops/wb-lt-05/"
         ]
       ],
-      "link": "Compare gaming laptops",
+      "link": "Compare all OEM gaming laptops",
       "href": "/gaming-laptops/",
-      "action": "Request a gaming laptop quote",
-      "prompt": "Include your GPU, target power limit and order quantity. Ask us to confirm the exact configuration for your sample."
+      "action": "Request a gaming laptop OEM quote",
+      "prompt": "Include your target RTX GPU, TGP power limit, display refresh rate and order quantity. Ask us to confirm the exact BIOS power cap for your sample."
     },
     sections: [
       {
@@ -4124,11 +4142,56 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "tablet-ram-storage-buyer-guide": {
     slug: "tablet-ram-storage-buyer-guide",
-    title: "Tablet RAM and Storage: How to Read Memory Specs on Android Tablets Before You Order",
-    description: "How to read the RAM, storage and expansion lines on Weiboer's Android tablet listings, and what to confirm on a sample before a bulk order.",
+    title: "Android Tablet RAM & Storage Guide: 1GB to 6GB / 256GB OEM",
+    description: "Compare 1GB/16GB, 3GB/32GB, 4GB/128GB and 6GB/256GB Android tablet configurations across 7-inch to 11.97-inch OEM models, plus TF slot and free-space checks.",
     published: "2026-11-21",
-    updated: "2026-11-21",
-    intro: "On an Android tablet, RAM decides how many apps can stay open at once, and storage decides how many apps, videos and files the device can hold. Weiboer's tablet listings show these values in different ways: some list a fixed memory and storage pair, some offer several storage options, and some mention expansion. This guide shows how to read each line in the published specifications and what to confirm before you approve a sample.",
+    updated: "2026-12-26",
+    intro: "On an Android OEM tablet, RAM determines how many classroom, retail or field apps run smoothly without reloads, while internal storage and TF expansion decide offline media capacity. Compare Weiboer's five current Android tablet memory tiers below before locking your sample BOM.",
+    comparison: {
+      "category": "Android tablets",
+      "caption": "Weiboer Android OEM tablets: listed RAM, storage and OS tier",
+      "columns": [
+        "Model",
+        "Listed RAM & storage",
+        "Display & OS"
+      ],
+      "rows": [
+        [
+          "KM03 Kids Tablet",
+          "1GB RAM · 16GB ROM",
+          "7-inch · Android 9.0",
+          "/tablets/wb-tb-05/"
+        ],
+        [
+          "R17 4G Tablet",
+          "3GB RAM · 32GB ROM",
+          "10.1-inch · Android 10",
+          "/tablets/wb-tb-04/"
+        ],
+        [
+          "IP17 4G Tablet",
+          "4GB RAM · 32/64/128GB (+TF)",
+          "10.1-inch · Android 12*",
+          "/tablets/wb-tb-03/"
+        ],
+        [
+          "GT35 Learning Tablet",
+          "4GB RAM · 128GB ROM",
+          "10.95-inch · Android 14",
+          "/tablets/wb-tb-01/"
+        ],
+        [
+          "GT70 4G Camera Tablet",
+          "6GB RAM · 128/256GB ROM",
+          "11.97-inch · Android 13",
+          "/tablets/wb-tb-02/"
+        ]
+      ],
+      "link": "Compare all Android OEM tablets",
+      "href": "/tablets/",
+      "action": "Request an Android tablet quote",
+      "prompt": "Specify your required RAM/ROM pair, Android version, WiFi or 4G connectivity, and target quantity so we can confirm usable storage on a sample."
+    },
     sections: [
       {
         heading: "Match RAM to the workload, not to the storage number",

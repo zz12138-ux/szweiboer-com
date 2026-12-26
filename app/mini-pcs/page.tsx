@@ -44,7 +44,15 @@ const models = [
     title: "Intel Core & RTX Mini PC OEM & ODM Supplier | Weiboer",
     main: "/mini-pcs/wb-mc-04/gallery/01-main.webp",
     tags: ["Core i5 / i7 / i9", "RTX 4060 Ti / RTX 5070", "DDR5 up to 64GB", "Dual LAN"],
-    detail: "/mini-pcs/wb-mc-04",
+    detail: "/mini-pcs/wb-mc-04/",
+  },
+  {
+    code: "MK800",
+    displayName: "Fanless Industrial Mini PC (6× RS232)",
+    title: "Fanless Industrial Mini PC OEM with Dual 2.5G LAN & 6× RS232 | Weiboer",
+    main: "/assets/images/mini-pcs/wb-mc-05-01.webp",
+    tags: ["Core i3 / i5 / i7-8550U / i7-1165G7", "Dual 2.5G LAN", "6 × RS232 COM", "Fanless · PXE · WOL"],
+    detail: "/mini-pcs/wb-mc-05/",
   },
 ];
 

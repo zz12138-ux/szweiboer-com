@@ -1,0 +1,156 @@
+.overview:global(.productOverview) {
+  align-items: start;
+  background: #fff;
+  gap: clamp(24px, 3vw, 48px);
+  grid-template-columns: minmax(0, 1.03fr) minmax(0, 1fr);
+  max-width: none;
+  padding: clamp(20px, 3vw, 40px) max(24px, calc((100% - 1264px) / 2)) clamp(28px, 4vw, 56px);
+}
+
+.overview :global(.mainProductImage) {
+  aspect-ratio: 1.25;
+  background: #f7f8fa;
+  border-color: #e5eaf0;
+  border-radius: 10px;
+}
+
+.overview :global(.thumbnailRow) {
+  gap: clamp(4px, 1vw, 10px);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.overview :global(.thumbnailRow) button {
+  border-radius: 6px;
+  min-width: 0;
+}
+
+.overview :global(.productSummaryPanel) {
+  justify-content: flex-start;
+  min-width: 0;
+}
+
+.overview :global(.detailEyebrow) {
+  font-size: 12px;
+  margin: 0 0 10px;
+}
+
+.overview :global(.productSummaryPanel) h1 {
+  font-size: clamp(26px, 2.6vw, 39px);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.overview :global(.detailLead) {
+  color: #394d61;
+  line-height: 1.55;
+  margin: 14px 0 18px;
+}
+
+.keySpecs,
+.overview :global(.detailFacts) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.keySpecs {
+  background: #fff;
+  border: 1px solid #d7e2ed;
+  border-radius: 10px;
+  gap: 12px 16px;
+  margin: 0;
+  padding: 14px 16px;
+}
+
+.keySpecs dt,
+.overview :global(.detailFacts) b {
+  color: #435970;
+  font-size: 13px;
+  letter-spacing: normal;
+}
+
+.keySpecs dd {
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+  margin: 4px 0 0;
+}
+
+.overview :global(.detailFacts) {
+  background: #f4f7fa;
+  border: 1px solid #dfe7ef;
+  border-radius: 9px;
+  margin: 14px 0;
+}
+
+.overview :global(.detailFacts) > div {
+  padding: 12px 16px;
+}
+
+.overview :global(.detailFacts) > div + div {
+  border-inline-start: 1px solid #dfe7ef;
+}
+
+.overview :global(.detailFacts) strong {
+  font-size: 18px;
+}
+
+.actionRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+.actionRow :global(.detailWhatsapp) {
+  background: #08783c;
+  border-radius: 7px;
+  flex: 1 1 230px;
+  font-size: 16px;
+  margin: 0;
+  max-width: none;
+  min-height: 48px;
+  width: auto;
+}
+
+.actionRow .specLink {
+  align-items: center;
+  border: 1px solid #a9bdd2;
+  border-radius: 7px;
+  color: #173f65;
+  display: inline-flex;
+  font-size: 15px;
+  font-weight: 650;
+  justify-content: center;
+  min-height: 48px;
+  padding: 8px 14px;
+}
+
+.actionRow .specLink:hover {
+  background: #fff;
+}
+
+.overview :global(.customizationNote) {
+  color: #435970;
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 10px 0 0;
+}
+
+.specSection {
+  scroll-margin-top: 90px;
+}
+
+@media (max-width: 900px) {
+  .overview:global(.productOverview) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .actionRow :global(.detailWhatsapp),
+  .actionRow .specLink {
+    flex: 1 1 100%;
+  }
+}

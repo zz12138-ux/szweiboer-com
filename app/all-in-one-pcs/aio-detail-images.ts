@@ -12,7 +12,7 @@ const reviewed: Record<string, { files: number[]; extension: "webp" | "mixed" }>
   "t1-s": { files: [1, 2, 3, 4, 5, 6, 7, 8, 9], extension: "mixed" },
   "n-s": { files: [1, 2, 3, 4, 5, 6, 7, 8, 9], extension: "webp" },
   d3: { files: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], extension: "webp" },
-  d4: { files: [1, 3, 9, 11], extension: "webp" },
+  d4: { files: [1, 3, 4, 9, 10, 11], extension: "webp" },
   d1: { files: [1, 5, 6, 9, 10], extension: "webp" },
   hwc: { files: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], extension: "webp" },
 };

@@ -3,6 +3,8 @@
 import { useState } from "react";
 import "../fd16/product-detail.css";
 import "../product-spec.css";
+import styles from "./overview.module.css";
+import { ProductStructuredData } from "../../components/StructuredData";
 
 const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
 const title = "15.6-inch Intel Business Laptop — OEM / ODM Ready";
@@ -70,22 +72,47 @@ const faqs: Array<[string, string]> = [
 
 export default function WBLT02Page() {
   const [active, setActive] = useState(0);
+  const [menuOpen, setMenuOpen] = useState(false);
   const inquiryText = `Hello Weiboer, I would like a quotation for the ${productCode} 15.6-inch Intel business laptop.`;
   const inquiry = `${whatsapp}${encodeURIComponent(inquiryText)}`;
   return (
-    <main className="detailPage">
-      <header className="detailHeader">
-        <a className="detailLogo" href="/"><img src="/weiboer-logo.png" alt="Weiboer" /></a>
-        <nav>
-          <a href="/">Home</a>
-          <a href="/laptops">Products</a>
-          <a href="/#about">OEM / ODM</a>
-          <a href="/#factory">Factory</a>
+    <>
+      <ProductStructuredData
+        product={{
+          code: productCode,
+          title: "NUC GR180 15.6-inch Intel Business Laptop",
+          h1: title,
+          description:
+            "Configurable 15.6-inch Intel Core i5-1235U / i7-13620H business laptop with up to 64GB DDR4, dual M.2 SSD slots, Wi-Fi 6 and OEM branding.",
+          imagePath: "/laptops/wb-lt-02/gallery/01-hero.webp",
+        }}
+        category="laptops"
+        slug="wb-lt-02"
+      />
+      <main className="detailPage">
+      <header className={`detailHeader${menuOpen ? " menuOpen" : ""}`}>
+        <a className="detailLogo" href="/" onClick={() => setMenuOpen(false)}><img src="/weiboer-logo.png" alt="Weiboer" /></a>
+        <button
+          className="detailMenuToggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+          aria-controls="lt02-detail-navigation"
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          <span />
+          <span />
+        </button>
+        <nav id="lt02-detail-navigation">
+          <a href="/" onClick={() => setMenuOpen(false)}>Home</a>
+          <a href="/laptops/" onClick={() => setMenuOpen(false)}>Products</a>
+          <a href="/#about" onClick={() => setMenuOpen(false)}>OEM / ODM</a>
+          <a href="/#factory" onClick={() => setMenuOpen(false)}>Factory</a>
         </nav>
         <a className="detailQuote" href={inquiry} target="_blank" rel="noreferrer">Get a Quotation</a>
       </header>
 
-      <section className="productOverview" data-track-event="whatsapp-wb-lt-02">
+      <section className={`productOverview ${styles.overview}`} data-track-event="whatsapp-wb-lt-02">
         <div className="galleryWrap">
           <div className="mainProductImage">
             <img
@@ -111,22 +138,25 @@ export default function WBLT02Page() {
           </div>
         </div>
         <div className="productSummaryPanel">
-          <p className="detailEyebrow">WEIBOER / {productCode} · 15.6-INCH INTEL BUSINESS PLATFORM</p>
+          <p className="detailEyebrow">{productCode} · OEM / ODM PLATFORM</p>
           <h1>{title}</h1>
           <p className="detailLead">
-            A fully customizable 15.6-inch Intel business laptop for global distributors, corporate buyers and private-label brands. Choose CPU, memory, storage, keyboard language and packaging — Weiboer handles the manufacturing.
+            A configurable laptop platform for distributors, corporate buyers and private-label brands.
           </p>
-          <div className="detailHighlights">
-            <span>Intel Core i5-1235U / i7-13620H</span>
-            <span>DDR4 up to 64 GB</span>
-            <span>Dual M.2 SSD up to 4 TB</span>
-            <span>Wi-Fi 6 + BT 5.3</span>
-          </div>
+          <dl className={styles.keySpecs} aria-label="Key specifications">
+            <div><dt>Processor</dt><dd>Core i5-1235U / i7-13620H</dd></div>
+            <div><dt>Display</dt><dd>15.6-inch Full HD IPS</dd></div>
+            <div><dt>Memory</dt><dd>Up to 64 GB DDR4</dd></div>
+            <div><dt>Storage</dt><dd>Dual M.2 slots, up to 4 TB</dd></div>
+          </dl>
           <div className="detailFacts">
-            <div><b>SAMPLE MOQ</b><strong>1 pc</strong></div>
-            <div><b>LEAD TIME</b><strong>7-15 days</strong></div>
+            <div><b>Sample MOQ</b><strong>1 pc</strong></div>
+            <div><b>Lead time</b><strong>7-15 days</strong></div>
           </div>
-          <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>
+          <div className={styles.actionRow}>
+            <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b aria-hidden="true">↗</b></a>
+            <a className={styles.specLink} href="#technical-specifications">View full specs</a>
+          </div>
           <p className="customizationNote">Product logo · Boot logo · Hardware configuration · Keyboard language · Retail packaging</p>
         </div>
       </section>
@@ -146,7 +176,7 @@ export default function WBLT02Page() {
         ))}
       </section>
 
-      <section className="detailSpecs">
+      <section id="technical-specifications" className={`detailSpecs ${styles.specSection}`}>
         <div className="specHead">
           <p>TECHNICAL SPECIFICATIONS · {productCode}</p>
           <h2>Configurations you can<br /><span>tune to any market.</span></h2>
@@ -179,5 +209,6 @@ export default function WBLT02Page() {
         <a href={inquiry} target="_blank" rel="noreferrer">Ask for {productCode} specifications on WhatsApp <b>↗</b></a>
       </section>
     </main>
+    </>
   );
 }

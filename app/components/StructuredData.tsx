@@ -31,16 +31,20 @@ export function organizationJsonLd() {
   };
 }
 
+function withSlash(path: string) {
+  return path.endsWith("/") ? path : `${path}/`;
+}
+
 export function productJsonLd(product: ProductLike, category: string, slug: string, options: ProductJsonLdOptions = {}) {
-  const urlPath = options.urlPath || `/${category}/${slug}`;
+  const urlPath = withSlash(options.urlPath || `/${category}/${slug}/`);
   const url = `${origin}${urlPath}`;
   const imagePath = options.imagePath || product.imagePath || `/${category}/${slug}/gallery/01-main.webp`;
   const breadcrumbItems = options.breadcrumbItems || [
     { name: "Home", path: "/" },
-    { name: category.replaceAll("-", " "), path: `/${category}` },
+    { name: category.replaceAll("-", " "), path: `/${category}/` },
     { name: product.code, path: urlPath },
   ];
-  const breadcrumb = { "@type": "BreadcrumbList", itemListElement: breadcrumbItems.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.name, item: `${origin}${item.path}` })) };
+  const breadcrumb = { "@type": "BreadcrumbList", itemListElement: breadcrumbItems.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.name, item: `${origin}${withSlash(item.path)}` })) };
   const productEntity = { "@type": "Product", "@id": `${url}#product`, name: product.h1 || product.title, sku: product.code, brand: { "@type": "Brand", name: "Weiboer" }, description: product.description, image: [`${origin}${imagePath}`], url, category, additionalProperty: (product.highlights || []).map((value) => ({ "@type": "PropertyValue", name: "Feature", value })) };
   return { "@context": "https://schema.org", "@graph": options.includeProduct === false ? [breadcrumb] : [productEntity, breadcrumb] };
 }
@@ -87,7 +91,9 @@ export function GlobalStructuredData() {
 }
 
 export function ProductStructuredData({ product, category, slug }: { product: ProductLike; category: string; slug: string }) {
-  const url = `${origin}/${category}/${slug}`;
+  const basePath = `${origin}/${category}/${slug}`;
+  const url = `${basePath}/`;
+  const imageUrl = product.imagePath ? `${origin}${product.imagePath}` : `${basePath}/gallery/01-main.webp`;
   const data = {
     "@context": "https://schema.org",
     "@graph": [
@@ -98,7 +104,7 @@ export function ProductStructuredData({ product, category, slug }: { product: Pr
         sku: product.code,
         brand: { "@type": "Brand", name: "Weiboer" },
         description: product.description,
-        image: [`${url}/gallery/01-main.webp`],
+        image: [imageUrl],
         url,
         category,
         additionalProperty: (product.highlights || []).map((value) => ({
@@ -110,8 +116,8 @@ export function ProductStructuredData({ product, category, slug }: { product: Pr
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: origin },
-          { "@type": "ListItem", position: 2, name: category.replaceAll("-", " "), item: `${origin}/${category}` },
+          { "@type": "ListItem", position: 1, name: "Home", item: `${origin}/` },
+          { "@type": "ListItem", position: 2, name: category.replaceAll("-", " "), item: `${origin}/${category}/` },
           { "@type": "ListItem", position: 3, name: product.code, item: url },
         ],
       },
@@ -129,7 +135,7 @@ export function BreadcrumbStructuredData({ items }: { items: BreadcrumbItem[] })
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: `${origin}${item.path}`,
+      item: `${origin}${withSlash(item.path)}`,
     })),
   };
 

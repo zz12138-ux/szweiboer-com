@@ -41,3 +41,10 @@ User-designated listings: YG10 (1601338668387) and NH60 (1600863276242), as link
 | `public/assets/images/nh60-cover.jpg` | NH60 listing video cover | Gallery 2, closed lid | Decoded |
 | `public/assets/images/nh60-d03.jpg` | NH60 description 3 | Audio ports and ventilation | Decoded |
 | `public/assets/images/nh60-d04.jpg` | NH60 description 4 | LAN and USB ports | Decoded |
+
+## MK800 (wb-mc-05) and Industrial Equipment detail restoration
+
+- **MK800 (`wb-mc-05`, Alibaba ID `1602005302493`)**: Live store listing verified via backend (`MK800 / MU10 / X55140M`). Gallery slots 1–2 (`public/assets/images/mini-pcs/wb-mc-05-01.webp`, `wb-mc-05-02.webp`) use the first two authentic finned-chassis listing images (excluding certificate wall image 3); slots 3–6 use `public/assets/images/mini-pcs/common/common-01.jpg`–`common-04.jpg`. Twelve detail images (`wb-mc-05-detail-01.webp`–`12.webp`) retain product, port-diagram, motherboard, cooling and scenario graphics while excluding the raw table screenshot and one mismatched CPU-generation banner.
+- **Industrial Equipment (`ks-20`, `kp-68`, `kp-58`, `kp-26`, `kp-36`, `kp-18`, `ks-10`)**: Expanded detail galleries (`5`–`10` images per model, `55` total in `public/assets/images/industrial-equipment/*-detail-*.webp`) from the verified store backend listings (`1601999035667`, `1601941276170`, `1601941284746`, `1601940166343`, `1601999971101`, `1601999696965`, `1601999100316`), excluding raw spreadsheet screenshots, factory-process charts, duplicate slides and standalone third-party brand banners.
+- **All-in-One PC `D4`**: Added verified thermal (`04-detail.webp`) and NVMe/DDR4 (`10-detail.webp`) product graphics matching the listed 32GB DDR4 / 2TB SSD specification (`6` detail images total), and synchronized `detailCount` across all 15 published AIO records.
+
