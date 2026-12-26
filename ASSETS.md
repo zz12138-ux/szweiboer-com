@@ -26,3 +26,18 @@ Generated count: 0. No AI-generated images were used.
 | `public/assets/images/a9-main.jpg` | Alibaba.com product listing supplied by user: `https://www.alibaba.com/product-detail/14-Inch-FHD-Windows-11-Laptop_1600854276913.html?spm=a2747.product_manager.0.0.408071d2CkJiDh` | A9 catalog card and product gallery | Downloaded and decoded; source is a product/spec promotional graphic. |
 
 The F158G listing's previous downloaded full-size image batch included an OEM promotional service graphic after product content; it is intentionally not referenced on the runtime page.
+
+## YG10 and NH60 gallery restoration
+
+User-designated listings: YG10 (1601338668387) and NH60 (1600863276242), as linked in the product records. Original images only; generated: 0, additional: 0, placeholders: 0. Both retain the existing first photo and the four shared notebook images in `public/laptops/dual-screen-common/` (slots 3–6).
+
+| Asset | Source | Usage | Status |
+| --- | --- | --- | --- |
+| `public/assets/images/yg10-g04.jpg` | YG10 gallery 4 | Gallery 2, touch mode | Decoded |
+| `public/assets/images/yg10-d08.jpg` | YG10 description 8 | Display output | Decoded |
+| `public/assets/images/yg10-d04.jpg` | YG10 description 4 | Keyboard | Decoded |
+| `public/assets/images/yg10-d12.jpg` | YG10 description 12 | Touchpad | Decoded |
+| `public/assets/images/yg10-d10.jpg` | YG10 description 10 | Ports | Decoded |
+| `public/assets/images/nh60-cover.jpg` | NH60 listing video cover | Gallery 2, closed lid | Decoded |
+| `public/assets/images/nh60-d03.jpg` | NH60 description 3 | Audio ports and ventilation | Decoded |
+| `public/assets/images/nh60-d04.jpg` | NH60 description 4 | LAN and USB ports | Decoded |
