@@ -1560,7 +1560,11 @@ export const transferredLaptops: Record<string, GamingLaptop> = {
     ],
     "galleryImages": [
       "/laptops/gn16/gallery/01-main.webp",
-      "/laptops/gn16/gallery/02.webp"
+      "/laptops/gn16/gallery/02.webp",
+      "/laptops/dual-screen-common/01-low-moq-oem-odm.webp",
+      "/laptops/dual-screen-common/02-build-your-own-brand.webp",
+      "/laptops/dual-screen-common/03-why-choose-weiboer.webp",
+      "/laptops/dual-screen-common/04-process-flow.webp"
     ],
     "detailImages": [
       "/laptops/gn16/detail/01.webp",
