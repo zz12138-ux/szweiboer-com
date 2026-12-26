@@ -10,8 +10,7 @@ import "../laptops/mobile.css";
 import "../category-seo.css";
 import CategorySeoContent from "../CategorySeoContent";
 const whatsapp="https://api.whatsapp.com/send/?phone=8613556351212&text=";
-const models=[
-{code:"GR8",displayName:"8-inch Android 11 Kids Tablet",title:"8-inch Android 11 Tablet with 3GB RAM and 32GB Storage",main:"/tablets/gr8/gallery/01-main.jpg",tags:["Android 11","3GB RAM + 32GB storage","4G + WiFi calling"],detail:"/tablets/gr8",kids:true,moq:"50 pcs"},
+const models:Array<{code:string;displayName:string;title:string;main:string;tags:string[];detail:string;kids?:boolean;moq?:string}>=[
 {code:"GT35",displayName:"10.95-inch Android Learning Tablet",title:"Android 14 Tablet with 4GB RAM and 128GB Storage",main:"/tablets/wb-tb-01/gallery/01-main.webp",tags:["Android 14","10.95-inch display","4GB RAM + 128GB storage","WiFi + Bluetooth"],detail:"/tablets/wb-tb-01"},
 {code:"GT70",displayName:"11.97-inch 4G Camera Tablet",title:"Android 13 4G Tablet with 6GB RAM, 256GB and 13MP Camera",main:"/tablets/wb-tb-02/gallery/01-main.webp",tags:["Android 13","4G + WiFi","6GB RAM + 128/256GB","13MP rear camera"],detail:"/tablets/wb-tb-02"},
 {code:"IP17",displayName:"10.1-inch 4G Android Tablet",title:"Brand-New Android Tablet with 4GB RAM and 4G Network",main:"/tablets/wb-tb-03/gallery/01-main.webp",tags:["Android 12","10.1-inch IPS","4GB + 32/64/128GB","4G + 13MP camera"],detail:"/tablets/wb-tb-03"},

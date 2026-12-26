@@ -2719,20 +2719,19 @@ export const blogPosts: Record<string, BlogPost> = {
   "android-tablet-picks-by-program": {
     slug: "android-tablet-picks-by-program",
     title: "Android Tablet OEM Picks by Program: Kids, Classroom, Retail, Field",
-    description: "Scenario shortlist of Weiboer's six Android tablet platforms, from 7-inch kids models to 11.97-inch 4G units, with the specs that decide kids, classroom, retail and field programs.",
+    description: "Scenario shortlist of Weiboer's five Android tablet platforms, from 7-inch kids models to 11.97-inch 4G units, with the specs that decide kids, classroom, retail and field programs.",
     published: "2026-10-29",
-    updated: "2026-10-29",
-    intro: "A tablet that delights a six-year-old at home is the wrong tablet for a courier scanning parcels in the rain. Weiboer's catalog spans six Android platforms, from a 7-inch kids learning slate to an 11.97-inch 4G model with a 13MP camera, and each one fits a different buying program. This shortlist maps the platforms to the four programs we see most often, kids and early learning, classroom fleets, retail and POS, and field service, using only the specifications listed on each product page.",
+    updated: "2026-12-26",
+    intro: "A tablet that delights a six-year-old at home is the wrong tablet for a courier scanning parcels in the rain. Weiboer's catalog spans five Android platforms, from a 7-inch kids learning slate to an 11.97-inch 4G model with a 13MP camera, and each one fits a different buying program. This shortlist maps the platforms to the four programs we see most often, kids and early learning, classroom fleets, retail and POS, and field service, using only the specifications listed on each product page.",
     sections: [
       {
-        heading: "Kids and early learning: KM03 and GR8",
+        heading: "Kids and early learning: KM03",
         paragraphs: [
-          "For kids programs the priorities are size, weight and a simple software base. The KM03 lists a 7-inch 1280x800 display with Android 9, 1GB RAM and 16GB storage, a compact slate for early learning apps and video. The GR8 steps up to an 8-inch panel with Android 11, 3GB RAM and 32GB storage, and adds 4G plus WiFi calling, which matters for families without fixed broadband.",
-          "The GR8 also lists an MOQ of 50 pcs, one of the clearest entry points in the catalog for a first private-label kids run. Buyers should still confirm the final configuration sheet, because kids programs usually add cases, straps and preloaded content packages."
+          "For kids programs the priorities are size, weight and a simple software base. The KM03 lists a 7-inch 1280x800 display with Android 9, 1GB RAM and 16GB storage, a compact WiFi slate for early learning apps and video.",
+          "Sample orders on KM03 start from 1 unit; buyers should still confirm the final configuration sheet, because kids programs usually add protective cases, preloaded educational games and custom retail packaging."
         ],
         bullets: [
-          "KM03: 7-inch 1280x800, Android 9, 1GB RAM + 16GB storage, WiFi kids learning slate.",
-          "GR8: 8-inch, Android 11, 3GB RAM + 32GB storage, 4G + WiFi calling, listed MOQ 50 pcs."
+          "KM03: 7-inch 1280x800, Android 9, 1GB RAM + 16GB storage, WiFi kids learning slate."
         ]
       },
       {
@@ -2764,29 +2763,29 @@ export const blogPosts: Record<string, BlogPost> = {
         bullets: [
           "OS version per platform: Android 9 to Android 14 as listed, matched to the apps the program must run.",
           "RAM and storage tier: from 1GB + 16GB on KM03 up to 6GB + 256GB on GT70.",
-          "Connectivity: 4G plus WiFi on GR8, GT70, IP17 and R17; WiFi and Bluetooth on GT35.",
+          "Connectivity: 4G plus WiFi on GT70, IP17 and R17; WiFi and Bluetooth on GT35 and KM03.",
           "Display size and, where listed, resolution: 7-inch 1280x800 on KM03 up to 11.97-inch on GT70.",
           "Camera requirements: 13MP rear listed on GT70 and IP17 for scanning and photo reporting.",
-          "MOQ, logo, boot logo, packaging and accessories; the GR8 lists 50 pcs and other models are confirmed per quotation."
+          "MOQ, logo, boot logo, packaging and accessories confirmed per quotation."
         ]
       }
     ],
     faq: [
-      ["Which Weiboer tablet suits kids learning programs?", "The KM03 lists a 7-inch 1280x800 display with Android 9 and 1GB + 16GB for early learning, while the GR8 lists 8-inch Android 11 with 3GB + 32GB and 4G calling for families that need mobile connectivity."],
+      ["Which Weiboer tablet suits kids learning programs?", "The KM03 lists a 7-inch 1280x800 display with Android 9 and 1GB + 16GB for early learning programs."],
       ["Which model fits classroom fleets best?", "The GT35 lists a 10.95-inch display, Android 14, 4GB RAM and 128GB storage with WiFi and Bluetooth, the most future-proof combination in the lineup for education apps."],
-      ["Which tablets include 4G for field use?", "The GR8, GT70, IP17 and R17 all list 4G connectivity; the GT35 lists WiFi and Bluetooth only, so field programs should choose from the 4G platforms."],
-      ["What MOQ should buyers expect?", "The GR8 lists an MOQ of 50 pcs; other platforms are quoted per configuration, so confirm the final MOQ, lead time and configuration sheet with Weiboer before production."]
+      ["Which tablets include 4G for field use?", "The GT70, IP17 and R17 all list 4G connectivity; the GT35 and KM03 list WiFi and Bluetooth, so field programs should choose from the 4G platforms."],
+      ["What MOQ should buyers expect?", "Sample orders start from 1 unit on listed tablet platforms, while bulk MOQ, lead time and configuration sheets are confirmed per quotation before production."]
     ],
     links: [
       ["Android Tablet OEM / ODM Catalog", "/tablets/"],
-      ["GR8 8-inch Kids Tablet", "/tablets/gr8/"],
+      ["KM03 7-inch Kids Educational Tablet", "/tablets/wb-tb-05/"],
       ["GT35 10.95-inch Android 14 Tablet", "/tablets/wb-tb-01/"],
       ["GT70 11.97-inch 4G Tablet", "/tablets/wb-tb-02/"],
       ["Contact Weiboer OEM Team", "/#quote"]
     ],
     sources: [
       ["Weiboer Android Tablet Catalog", "/tablets/"],
-      ["Weiboer GR8 Product Specifications", "/tablets/gr8/"],
+      ["Weiboer KM03 Product Specifications", "/tablets/wb-tb-05/"],
       ["Weiboer GT70 Product Specifications", "/tablets/wb-tb-02/"]
     ]
   },
@@ -2960,8 +2959,8 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         heading: "What the catalog actually lists",
         paragraphs: [
-          "Reading the published specifications side by side shows how much the runtime field varies between platforms that look similar on a comparison sheet. The GT35 lists 3.8V / 6000mAh with 4-5 hours. The GT70 lists 8000mAh at 3.8V with 6-10 hours, on a 11.97-inch 1200 x 2000 panel. The IP17 lists 6000mAh with no hour figure, and notes that the final battery should be confirmed. The R17 lists 5000mAh with no hour figure. The KM03 lists 3000mAh with no hour figure. The GR8 does not state a battery capacity in the available product data at all.",
-          "That spread is the practical lesson: a listing that states capacity but not hours has not told you the runtime, and a listing that states neither cannot be planned against. Both are normal in OEM catalogs, but the gap has to be closed before a fleet order rather than after delivery."
+          "Reading the published specifications side by side shows how much the runtime field varies between platforms that look similar on a comparison sheet. The GT35 lists 3.8V / 6000mAh with 4-5 hours. The GT70 lists 8000mAh at 3.8V with 6-10 hours, on a 11.97-inch 1200 x 2000 panel. The IP17 lists 6000mAh with no hour figure, and notes that the final battery should be confirmed. The R17 lists 5000mAh with no hour figure. The KM03 lists 3000mAh with no hour figure.",
+          "That spread is the practical lesson: a listing that states capacity but not hours has not told you the runtime, and any missing runtime detail cannot be planned against without sample testing. Both are normal in OEM catalogs, so the gap has to be closed before a fleet order rather than after delivery."
         ]
       },
       {
@@ -3623,13 +3622,12 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         heading: "Why the Android version belongs on the quotation",
         paragraphs: [
-          "On an OEM tablet, the Android version is part of the configuration rather than a detail to check after delivery. It decides which apps a program can run and what the software team has to test. Weiboer's tablet catalog currently lists six platforms running versions from Android 9 to Android 14, so the version is a real point of difference when building a shortlist."
+          "On an OEM tablet, the Android version is part of the configuration rather than a detail to check after delivery. It decides which apps a program can run and what the software team has to test. Weiboer's tablet catalog currently lists five platforms running versions from Android 9 to Android 14, so the version is a real point of difference when building a shortlist."
         ],
         bullets: [
           "Android 14: GT35 (WB-TB-01), 10.95-inch, 4GB + 128GB.",
           "Android 13: GT70 (WB-TB-02), 11.97-inch, 6GB + 128GB or 256GB.",
           "Android 12: IP17 (WB-TB-03), 10.1-inch, 4GB + 32GB, 64GB or 128GB.",
-          "Android 11: GR8, 8-inch, 3GB + 32GB.",
           "Android 10: R17 (WB-TB-04), 10.1-inch, 3GB + 32GB.",
           "Android 9: KM03 (WB-TB-05), 7-inch, 1GB + 16GB."
         ]
@@ -3676,14 +3674,14 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         heading: "Matching the version to the program",
         paragraphs: [
-          "For training rooms and education programs that want the newest listed version, begin with the GT35. For field reporting and mobile staff who need 4G and a larger screen, the GT70 lists Android 13, WiFi + 4G and a 13MP rear camera. For a kids program built around 4G calling and an 8-inch screen, the GR8 lists Android 11, but its processor is not specified and its listed MOQ is 50 pieces, so confirm both before ordering.",
+          "For training rooms and education programs that want the newest listed version, begin with the GT35. For field reporting and mobile staff who need 4G and a larger screen, the GT70 lists Android 13, WiFi + 4G and a 13MP rear camera. For compact early-learning programs, the KM03 lists a 7-inch display with Android 9 and WiFi + Bluetooth.",
           "GT35 and GT70 list sample orders from 1 piece, which makes it practical to test your apps on a real unit before committing to a bulk order. Our Android tablet picks by program guide compares the same catalog by use case."
         ]
       }
     ],
     faq: [
       ["Which Weiboer tablet lists the newest Android version?", "The GT35 (WB-TB-01) lists Android 14 with a 10.95-inch display, 4GB RAM and 128GB storage."],
-      ["Which Android versions does the tablet catalog cover?", "The six listed platforms run Android 9, 10, 11, 12, 13 and 14, one version per platform."],
+      ["Which Android versions does the tablet catalog cover?", "The five listed platforms run Android 9, 10, 12, 13 and 14 across the active lineup."],
       ["Is the newest Android version always the right choice?", "No. Start from the minimum version your apps support and the memory and storage they need, then test them on a sample."],
       ["What if a listing shows two different Android versions?", "Confirm the final OS image in writing and check the version on the approved sample. The IP17 page, for example, flags Android 12 and Android 11 in different data."],
       ["Can I test my apps on one unit first?", "GT35 and GT70 list sample orders from 1 piece. Confirm the sample configuration and OS image with Weiboer before ordering."]
@@ -3692,13 +3690,13 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Android Tablets", "/tablets/"],
       ["GT35 10.95-inch Android 14 Tablet", "/tablets/wb-tb-01/"],
       ["GT70 11.97-inch Android 13 4G Tablet", "/tablets/wb-tb-02/"],
-      ["GR8 8-inch Android 11 Kids Tablet", "/tablets/gr8/"],
+      ["KM03 7-inch Kids Educational Tablet", "/tablets/wb-tb-05/"],
       ["Android Tablet Picks by Program", "/blog/android-tablet-picks-by-program/"]
     ],
     sources: [
       ["Weiboer GT35 Product Specifications", "/tablets/wb-tb-01/"],
       ["Weiboer GT70 Product Specifications", "/tablets/wb-tb-02/"],
-      ["Weiboer GR8 Product Specifications", "/tablets/gr8/"]
+      ["Weiboer KM03 Product Specifications", "/tablets/wb-tb-05/"]
     ]
   },
   "business-laptop-picks-by-workload": {
@@ -4135,13 +4133,13 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         heading: "Match RAM to the workload, not to the storage number",
         paragraphs: [
-          "The listings range from 1GB RAM on the KM03 kids tablet to 6GB RAM on the GT70 4G camera tablet. The GR8 lists 3GB RAM, the GT35 lists 4GB, and the R17 lists 3GB.",
+          "The listings range from 1GB RAM on the KM03 kids tablet to 6GB RAM on the GT70 4G camera tablet. The R17 lists 3GB RAM, the IP17 and GT35 list 4GB, and the GT70 lists 6GB.",
           "A kids learning pad that runs a few educational apps can work on the lower end of this range. A business tablet that runs video calls, document apps and several browser tabs at once needs more headroom, so the GT70 with 6GB RAM is the better fit for that use."
         ],
         bullets: [
           "KM03: 1GB RAM, 16GB storage, Android 9.0",
           "R17: 3GB RAM, 32GB storage, Android 10",
-          "GR8: 3GB RAM, 32GB storage, Android 11",
+          "IP17: 4GB RAM, 32GB, 64GB or 128GB storage, Android 12",
           "GT35: 4GB RAM, 128GB storage, Android 14",
           "GT70: 6GB RAM, 128GB or 256GB storage, Android 13"
         ]
@@ -4180,14 +4178,13 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Does a higher storage number mean more usable space?", "Not exactly. Android and preinstalled apps use part of the internal storage, so check free space on the sample."]
     ],
     links: [
-      ["GR8 8-inch Kids Tablet", "/tablets/gr8/"],
+      ["Android Tablet OEM / ODM Catalog", "/tablets/"],
       ["GT35 10.95-inch Android 14 Tablet", "/tablets/wb-tb-01/"],
       ["GT70 11.97-inch 4G Tablet", "/tablets/wb-tb-02/"],
       ["Kids educational tablet", "/tablets/wb-tb-05/"],
       ["Android Tablet OEM Checklist: What to Confirm Before Sampling", "/blog/android-tablet-oem-sampling-checklist/"]
     ],
     sources: [
-      ["Weiboer GR8 8-Inch Android 11 Kids Tablet", "/tablets/gr8/"],
       ["Weiboer GT35 10.95-Inch Android Learning Tablet", "/tablets/wb-tb-01/"],
       ["Weiboer GT70 11.97-Inch 4G Android Tablet", "/tablets/wb-tb-02/"],
       ["Weiboer IP17 10.1-Inch 4G Android Tablet", "/tablets/wb-tb-03/"],
@@ -6542,12 +6539,11 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         heading: "Where the catalog lists a higher minimum",
         paragraphs: [
-          "Not every platform starts at one unit, and the difference is printed on the page. The YG300 pocket projector lists an MOQ of 10 sets. The GR8 8-inch kids tablet lists 50 pieces, with a note to confirm current terms. The K2, K4 and UW30 all-in-one PCs list 5 pcs, while the other all-in-one platforms — including the D1, D3, D4, T3, T1-S, N-S, F1-Y, HWC, F6-ST, UW-2, Z5 and K7 — list 1 pc. Among the portable monitors, the WB-MN-01, WB-MN-03 and WB-MN-04 list 10 pieces, while the WB-MN-02, WB-MN-05 and WB-MN-06 list 1 piece.",
+          "Not every platform starts at one unit, and the difference is printed on the page. The YG300 pocket projector lists an MOQ of 10 sets. The K2, K4 and UW30 all-in-one PCs list 5 pcs, while the other all-in-one platforms — including the D1, D3, D4, T3, T1-S, N-S, F1-Y, HWC, F6-ST, UW-2, Z5 and K7 — list 1 pc. Among the portable monitors, the WB-MN-01, WB-MN-03 and WB-MN-04 list 10 pieces, while the WB-MN-02, WB-MN-05 and WB-MN-06 list 1 piece.",
           "If a program starts with a single evaluation unit, check that line before shortlisting. For a model that lists a higher minimum, ask Weiboer whether an evaluation unit can be arranged and on what terms. That is a written question for the quotation rather than something to assume from the catalog."
         ],
         bullets: [
           "YG300 projector: 10 sets listed",
-          "GR8 8-inch kids tablet: 50 pieces listed",
           "K2, K4, UW30 all-in-one PCs: 5 pcs listed",
           "WB-MN-01, WB-MN-03, WB-MN-04 portable monitors: 10 pieces listed"
         ]
@@ -6570,7 +6566,7 @@ export const blogPosts: Record<string, BlogPost> = {
     faq: [
       ["Which Weiboer platforms list a MOQ of one unit?", "The HY300 Pro projector and the WB-MN-02 portable monitor list 1 piece; the GT70 tablet, the N5 mini PC and the NUC GR180 laptop list 1 pc for sample or 1 pc for samples. Most all-in-one PC platforms also list 1 pc. Confirm the current terms on the quotation."],
       ["Does a one-unit MOQ mean the bulk price applies to one unit?", "No. The MOQ line states the minimum quantity for ordering the platform as listed. The NUC GR180 page lists 1 pc for samples and 100 pcs for bulk pricing, and the N5 page notes that bulk pricing is quoted for the target configuration, quantity and branding scope."],
-      ["Which Weiboer models list a higher minimum order?", "The YG300 pocket projector lists 10 sets, the GR8 8-inch kids tablet lists 50 pieces, the K2, K4 and UW30 all-in-one PCs list 5 pcs, and the WB-MN-01, WB-MN-03 and WB-MN-04 portable monitors list 10 pieces."],
+      ["Which Weiboer models list a higher minimum order?", "The YG300 pocket projector lists 10 sets, the K2, K4 and UW30 all-in-one PCs list 5 pcs, and the WB-MN-01, WB-MN-03 and WB-MN-04 portable monitors list 10 pieces."],
       ["Do the product pages publish prices?", "The WB-MN-02 portable monitor page lists a price reference of US$352 for 1-9 pieces with bulk tiers listed. Most other platforms do not publish prices, so ask for a quotation based on your configuration, quantity and destination."],
       ["Is the sample the same build as a bulk order?", "It should be, if the configuration is approved in writing. Confirm the configuration sheet, any branding and the warranty terms before bulk production starts, and keep the approved unit as the reference."]
     ],
@@ -6588,7 +6584,6 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer WB-MN-02 portable monitor specification", "/portable-monitors/wb-mn-02/"],
       ["Weiboer NUC GR180 laptop specification", "/laptops/wb-lt-02/"],
       ["Weiboer YG300 projector specification", "/projectors/wb-pj-05/"],
-      ["Weiboer GR8 8-inch kids tablet specification", "/tablets/gr8/"],
       ["Weiboer All-in-One PC catalog", "/all-in-one-pcs/"]
     ]
   },
