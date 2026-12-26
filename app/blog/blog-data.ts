@@ -7239,5 +7239,77 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer JZ58 product specification", "/laptops/jz58/"],
       ["Weiboer gaming laptop catalog", "/gaming-laptops/"]
     ]
+  },
+  "laptop-ddr4-ddr5-so-dimm-memory-buyer-guide": {
+    slug: "laptop-ddr4-ddr5-so-dimm-memory-buyer-guide",
+    title: "Laptop Memory Explained: DDR4 vs DDR5 and SO-DIMM Slots Before You Order",
+    description: "How to read DDR4, DDR5, SO-DIMM slots and capacity options on a Weiboer laptop spec sheet, and what to confirm on a sample before a bulk order.",
+    published: "2026-12-26",
+    updated: "2026-12-26",
+    intro: "Laptop memory lines look similar on a spec sheet but describe different platforms. DDR4 and DDR5 are not interchangeable, a listed maximum is not the same as a configuration you can buy, and slot count decides whether a buyer can upgrade later. This guide explains how to read the memory line of a Weiboer laptop listing and what to write into a quotation.",
+    sections: [
+      {
+        heading: "Read the memory generation first",
+        paragraphs: [
+          "DDR4 and DDR5 are different memory generations. A laptop platform is designed around one of them, so the memory generation is a platform decision, not an upgrade you add later. When comparing two listings, check the generation before comparing capacity or speed numbers.",
+          "On the current Weiboer gaming catalog, the AH16 lists DDR5 up to 5600MHz, and the JZ58 lists DDR4 from 8GB to 64GB. The FD16 and DS16 dual-screen platforms list DDR4 options. Read each product page as the source of truth for the exact generation on the model you are quoting."
+        ],
+        bullets: [
+          "AH16: DDR5 up to 5600MHz, 16GB / 32GB / 64GB options",
+          "JZ58: DDR4, 8GB / 16GB / 32GB / 64GB",
+          "FD16 and DS16: DDR4 memory options listed on the product pages"
+        ]
+      },
+      {
+        heading: "Check the slot count, not only the maximum capacity",
+        paragraphs: [
+          "A maximum capacity figure tells you the largest configuration the platform accepts, not how it is built. The AH16 page lists two SO-DIMM slots, which means memory can be ordered as a set of modules and expanded later within the stated limit. Where a platform has soldered memory or a single module, the upgrade path is narrower, and the buyer should decide before sampling whether that matters.",
+          "For a program that will ship a fixed configuration, the slot count matters less than the exact capacity printed on the quotation. For a program that may need field upgrades, it matters a lot."
+        ]
+      },
+      {
+        heading: "Do not treat a listed maximum as a confirmed build",
+        paragraphs: [
+          "Some listings mix several memory lines. On the NH60 product page, the memory line appears with DDR5 8GB to 64GB and a separate DDR4 line with a title reference of up to 64GB. That conflict cannot be settled from the page alone, so the generation must be written into the quotation and confirmed on the sample.",
+          "The same applies to storage. A listing may show a range of M.2 options up to 4TB; the buyer should name the exact storage size and slot layout on the order."
+        ],
+        bullets: [
+          "Write the memory generation, capacity and module layout into the quotation",
+          "Ask the supplier to confirm which memory is installed on the sample unit",
+          "Check the installed capacity in the operating system, not only the label"
+        ]
+      },
+      {
+        heading: "What to confirm on a laptop sample",
+        paragraphs: [
+          "A sample unit should show the installed memory in the BIOS or the operating system, the number of slots in use and the storage layout. Record the result against the quotation line rather than relying on the product title. This check takes a few minutes and avoids a mismatch between the approved sample and the bulk build."
+        ],
+        bullets: [
+          "Memory generation and speed as installed",
+          "Total capacity and number of modules",
+          "Storage slots and the SSD size fitted",
+          "Whether the same configuration will be used for every unit in the bulk order"
+        ]
+      }
+    ],
+    faq: [
+      ["Can I upgrade DDR4 to DDR5 on the same laptop?", "No. The memory generation is set by the platform. Choose the generation at the quotation stage."],
+      ["What does SO-DIMM mean on a spec sheet?", "It describes a removable memory module format used in many laptops. The number of slots shows how many modules the platform accepts. Confirm the layout on the exact model."],
+      ["Is the listed maximum memory the standard configuration?", "No. A maximum is the upper limit the platform supports. The standard configuration is the one written into the quotation and approved on the sample."],
+      ["Which Weiboer pages should I compare first?", "Compare the memory line on the AH16 and JZ58 product pages, then check the dual-screen platforms if a second display is required."]
+    ],
+    links: [
+      ["AH16 RTX 4060 16-inch gaming laptop", "/laptops/ah16/"],
+      ["JZ58 RTX 3060 16.1-inch 2K gaming laptop", "/laptops/jz58/"],
+      ["Dual-screen laptop platform", "/laptops/dual-screen/wb-lt-09/"],
+      ["Gaming laptops catalog", "/gaming-laptops/"],
+      ["Contact Weiboer", "/#quote"]
+    ],
+    sources: [
+      ["Weiboer AH16 product specification", "/laptops/ah16/"],
+      ["Weiboer JZ58 product specification", "/laptops/jz58/"],
+      ["Weiboer NH60 product specification", "/laptops/nh60/"],
+      ["Weiboer dual-screen laptop platform", "/laptops/dual-screen/wb-lt-09/"]
+    ]
   }
 };
