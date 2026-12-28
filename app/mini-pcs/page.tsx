@@ -73,16 +73,16 @@ export default function MiniPcsPage() {
           <div className="productMenu">
             <button className="productMenuTrigger" type="button">Products</button>
             <div className="productMenuList">
-              <a href="/laptops" onClick={() => setMenuOpen(false)}>Laptops</a>
-              <a href="/gaming-laptops" onClick={() => setMenuOpen(false)}>Gaming Laptops</a>
-              <a href="/mini-pcs" onClick={() => setMenuOpen(false)}>Mini PCs</a>
-              <a href="/tablets" onClick={() => setMenuOpen(false)}>Android Tablets</a>
-              <a href="/projectors" onClick={() => setMenuOpen(false)}>Projectors</a>
-              <a href="/portable-monitors" onClick={() => setMenuOpen(false)}>Portable Monitors</a>
-              <a href="/phones" onClick={() => setMenuOpen(false)}>Phones</a>
-              <a href="/all-in-one-pcs" onClick={() => setMenuOpen(false)}>All-in-One PCs</a>
-              <a href="/industrial-equipment" onClick={() => setMenuOpen(false)}>Industrial equipment</a>
-              <a href="/blog" onClick={() => setMenuOpen(false)}>Buyer Guides</a>
+              <a href="/laptops/" onClick={() => setMenuOpen(false)}>Laptops</a>
+              <a href="/gaming-laptops/" onClick={() => setMenuOpen(false)}>Gaming Laptops</a>
+              <a href="/mini-pcs/" onClick={() => setMenuOpen(false)}>Mini PCs</a>
+              <a href="/tablets/" onClick={() => setMenuOpen(false)}>Android Tablets</a>
+              <a href="/industrial-equipment/" onClick={() => setMenuOpen(false)}>Industrial equipment</a>
+              <a href="/portable-monitors/" onClick={() => setMenuOpen(false)}>Portable Monitors</a>
+              <a href="/phones/" onClick={() => setMenuOpen(false)}>Phones</a>
+              <a href="/projectors/" onClick={() => setMenuOpen(false)}>Projectors</a>
+              <a href="/all-in-one-pcs/" onClick={() => setMenuOpen(false)}>All-in-One PCs</a>
+              <a href="/blog/" onClick={() => setMenuOpen(false)}>Buyer Guides</a>
             </div>
           </div>
           <a href="/#about" onClick={() => setMenuOpen(false)}>OEM / ODM</a>
