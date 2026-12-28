@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Mini PC OEM & ODM Supplier | Intel N-Series & AMD Ryzen | Weiboer",
+  title: "Mini PC OEM Supplier | Ryzen, Intel N150 & Industrial | Weiboer",
   description:
-    "Mini PC OEM supplier for office, digital signage and retail deployments. Compare Intel N-series and AMD Ryzen platforms with configurable memory, storage, ports, logo and packaging.",
+    "Compare Weiboer OEM mini PCs: AMD Ryzen DDR5, Intel N95/N100/N150, discrete RTX 5070 and 6x RS232 fanless industrial box PCs. Sample from 1 pc.",
   alternates: { canonical: "/mini-pcs/" },
   openGraph: {
     title: "Mini PC OEM & ODM Supplier | Intel N-Series & AMD Ryzen | Weiboer",

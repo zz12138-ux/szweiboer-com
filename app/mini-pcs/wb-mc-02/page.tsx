@@ -113,21 +113,23 @@ const faqs: Array<[string, string]> = [
 
 export default function WBMC02Page() {
   const [active, setActive] = useState(0);
+  const [menuOpen, setMenuOpen] = useState(false);
   const inquiry = `${whatsapp}${encodeURIComponent(`Hello Weiboer, I would like a quotation for the ${productCode} Intel N95/N100/N150 mini PC.`)}`;
   return (
     <>
       <ProductStructuredData product={{ code: productCode, title, h1: title, description: "Intel N95/N100/N150 mini PC with LPDDR5, WiFi 6, dual LAN and multi-screen output." }} category="mini-pcs" slug="wb-mc-02" faqs={faqs} />
       <main className="detailPage">
-      <header className="detailHeader">
+      <header className={`detailHeader${menuOpen ? " menuOpen" : ""}`}>
         <a className="detailLogo" href="/"><img src="/weiboer-logo.png" alt="Weiboer" /></a>
-        <nav><a href="/">Home</a><a href="/mini-pcs">Products</a><a href="/#about">OEM / ODM</a><a href="/#factory">Factory</a></nav>
+        <button className="detailMenuToggle" type="button" aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="mc02-detail-navigation" onClick={() => setMenuOpen(!menuOpen)}><span /><span /></button>
+        <nav id="mc02-detail-navigation"><a href="/" onClick={() => setMenuOpen(false)}>Home</a><a href="/mini-pcs/" onClick={() => setMenuOpen(false)}>Products</a><a href="/#about" onClick={() => setMenuOpen(false)}>OEM / ODM</a><a href="/#factory" onClick={() => setMenuOpen(false)}>Factory</a></nav>
         <a className="detailQuote" href={inquiry} target="_blank" rel="noreferrer">Get a Quotation</a>
       </header>
 
       <section className="productOverview" data-track-event="whatsapp-wb-mc-02">
         <div className="galleryWrap">
           <div className="mainProductImage"><img src={gallery[active]} alt={`${productCode} Intel mini PC view ${active + 1}`} width="1600" height="1600" loading="eager" decoding="async" /></div>
-          <div className="thumbnailRow">{gallery.map((image, index) => <button className={active === index ? "active" : ""} key={image} onClick={() => setActive(index)} aria-label={`Show product image ${index + 1}`}><img src={image} alt="" width="260" height="260" loading="eager" decoding="async" /></button>)}</div>
+          <div className="thumbnailRow">{gallery.map((image, index) => <button className={active === index ? "active" : ""} key={image} onClick={() => setActive(index)} aria-label={`Show product image ${index + 1}`}><img src={image} alt={`${productCode} Intel mini PC thumbnail ${index + 1}`} width="260" height="260" loading="eager" decoding="async" /></button>)}</div>
         </div>
         <div className="productSummaryPanel">
           <p className="detailEyebrow">WEIBOER / {productCode} · INTEL N-SERIES MINI PC PLATFORM</p>
@@ -135,6 +137,11 @@ export default function WBMC02Page() {
           <p className="detailLead">A compact Intel mini PC for office deployment, remote workstations, digital signage, learning and multi-screen projects. Choose N95, N100 or N150 with custom branding and packaging.</p>
           <div className="detailHighlights"><span>Intel N95 / N100 / N150</span><span>12GB LPDDR5</span><span>Up to 2TB M.2 SSD</span><span>WiFi 6 + dual LAN</span><span>Triple-screen 4K</span></div>
           <div className="detailFacts"><div><b>SAMPLE MOQ</b><strong>1 unit</strong></div><div><b>BULK ORDERS</b><strong>Pricing by quotation</strong></div></div>
+          <div className="detailRelatedLinks">
+            <a href="/mini-pcs/">Compare mini PCs ↗</a>
+            <a href="/blog/intel-n95-n100-n150-mini-pc-laptop-buyer-guide/">N95 vs N100 vs N150 Guide ↗</a>
+            <a href="/blog/mini-pc-picks-by-use-case/">Mini PC Picks by Use Case ↗</a>
+          </div>
           <div className="n5BuyingActions">
             <a className="detailWhatsapp" href={sampleInquiry} target="_blank" rel="noreferrer" data-track-event="whatsapp-wb-mc-02-sample">Chat on WhatsApp for a Sample <b>↗</b></a>
             <a className="detailWhatsapp n5BulkQuote" href={bulkInquiry} target="_blank" rel="noreferrer" data-track-event="whatsapp-wb-mc-02-bulk">Get Bulk Pricing <b>↗</b></a>

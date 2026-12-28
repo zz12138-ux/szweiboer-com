@@ -25,7 +25,7 @@ export default function PhoneDetail({ product, slug }: { product: PhoneProduct; 
     <section className="productOverview" data-track-event={`whatsapp-${slug}`} data-product-code={product.code}>
       <div className="galleryWrap">
         <div className="mainProductImage"><img src={gallery[active]} alt={`${product.code} ${product.title} view ${active + 1}`} width="1600" height="1600" loading="eager" decoding="async" /></div>
-        <div className="thumbnailRow">{gallery.map((image, index) => <button className={active === index ? "active" : ""} key={image} onClick={() => setActive(index)} aria-label={`Show image ${index + 1}`}><img src={image} alt="" width="260" height="260" loading="eager" /></button>)}</div>
+        <div className="thumbnailRow">{gallery.map((image, index) => <button className={active === index ? "active" : ""} key={image} onClick={() => setActive(index)} aria-label={`Show image ${index + 1}`}><img src={image} alt={`${product.code} ${product.h1} thumbnail ${index + 1}`} width="260" height="260" loading="eager" /></button>)}</div>
       </div>
       <div className="productSummaryPanel">
         <p className="detailEyebrow">WEIBOER / {product.code} · {product.eyebrow}</p>
@@ -33,6 +33,7 @@ export default function PhoneDetail({ product, slug }: { product: PhoneProduct; 
         <p className="detailLead">{product.description}</p>
         <div className="detailHighlights">{product.highlights.map((highlight) => <span key={highlight}>{highlight}</span>)}</div>
         <div className="detailFacts"><div><b>MOQ</b><strong>{product.moq}</strong></div><div><b>LEAD TIME</b><strong>Confirm on quote</strong></div></div>
+        <div className="detailRelatedLinks"><a href="/phones/">Compare OEM phones ↗</a><a href="/blog/rugged-android-phone-oem-buying-guide/">Rugged Phone OEM Guide ↗</a><a href="/blog/entry-level-4g-android-phone-oem-buyer-guide/">4G Android Phone Guide ↗</a></div>
         <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>
         <p className="customizationNote">Logo · Graphic customization · Packaging · Network and configuration confirmation</p>
       </div>

@@ -25,7 +25,7 @@ export default function BusinessDetail({ product, slug }: { product: GamingLapto
     <section className="productOverview" data-track-event={`whatsapp-${slug}`} data-product-code={product.code}>
       <div className="galleryWrap">
         <div className="mainProductImage"><img src={gallery[active]} alt={`${product.code} ${product.title} view ${active + 1}`} width="1600" height="1600" loading="eager" decoding="async" /></div>
-        <div className="thumbnailRow">{gallery.map((image, index) => <button className={active === index ? "active" : ""} key={image} onClick={() => setActive(index)} aria-label={`Show image ${index + 1}`}><img src={image} alt="" width="260" height="260" loading="eager" /></button>)}</div>
+        <div className="thumbnailRow">{gallery.map((image, index) => <button className={active === index ? "active" : ""} key={image} onClick={() => setActive(index)} aria-label={`Show image ${index + 1}`}><img src={image} alt={`${product.code} ${product.h1} thumbnail ${index + 1}`} width="260" height="260" loading="eager" /></button>)}</div>
       </div>
       <div className="productSummaryPanel">
         <p className="detailEyebrow">WEIBOER / {product.code} · {product.eyebrow}</p>
@@ -34,6 +34,7 @@ export default function BusinessDetail({ product, slug }: { product: GamingLapto
         <div className="detailHighlights">{product.highlights.map((highlight) => <span key={highlight}>{highlight}</span>)}</div>
         {product.cpuOptions?.length ? <div className="configurationOptions"><p className="detailEyebrow">CPU OPTIONS · CONFIRM ON QUOTATION</p>{product.cpuOptions.map((cpu) => <dl key={cpu}><dt>{cpu}</dt><dd>Listed option; confirm availability and final configuration before sampling.</dd></dl>)}</div> : null}
         <div className="detailFacts"><div><b>MOQ</b><strong>{product.catalogMoq || "1 pc"}</strong></div><div><b>LEAD TIME</b><strong>{product.catalogLeadTime || "7-15 days"}</strong></div></div>
+        <div className="detailRelatedLinks"><a href="/laptops/">Compare OEM laptops ↗</a><a href="/blog/business-laptop-picks-by-workload/">Business Laptop Picks ↗</a><a href="/blog/weiboer-laptop-oem-supplier-quote-checklist/">OEM Quote Checklist ↗</a></div>
         <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>
         <p className="customizationNote">Product logo · Boot logo · Hardware configuration · Keyboard language · Retail packaging</p>
       </div>

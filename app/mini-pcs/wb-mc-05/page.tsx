@@ -126,7 +126,7 @@ export default function WBMC05Page() {
                   onClick={() => setActive(i)}
                   aria-label={`Show image ${i + 1}`}
                 >
-                  <img src={x} alt="" width="260" height="260" loading="eager" />
+                  <img src={x} alt={`${code} industrial mini PC thumbnail ${i + 1}`} width="260" height="260" loading="eager" />
                 </button>
               ))}
             </div>
@@ -152,6 +152,11 @@ export default function WBMC05Page() {
                 <b>WARRANTY</b>
                 <strong>1 year</strong>
               </div>
+            </div>
+            <div className="detailRelatedLinks">
+              <a href="/mini-pcs/">Compare mini PCs ↗</a>
+              <a href="/blog/wb-mc-05-fanless-industrial-mini-pc-serial-ports-buyer-guide/">6x RS232 Industrial Mini PC Guide ↗</a>
+              <a href="/blog/mini-pc-os-choice-windows-linux-buyer-guide/">Windows vs Linux Mini PC Guide ↗</a>
             </div>
             <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">
               Chat on WhatsApp <b>↗</b>

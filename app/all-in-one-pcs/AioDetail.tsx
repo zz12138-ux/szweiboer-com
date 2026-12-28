@@ -34,6 +34,7 @@ export default function AioDetail({ product, slug }: { product: AioProduct; slug
         <p className="detailLead">{product.description}</p>
         <div className="detailHighlights">{product.highlights.map((highlight) => <span key={highlight}>{highlight}</span>)}</div>
         <div className="detailFacts"><div><b>MOQ</b><strong>{product.moq}</strong></div><div><b>LEAD TIME</b><strong>Confirm on quote</strong></div></div>
+        <div className="detailRelatedLinks"><a href="/all-in-one-pcs/">Compare all-in-one PCs ↗</a><a href="/blog/all-in-one-pc-oem-buyer-guide/">All-in-One PC OEM Guide ↗</a><a href="/blog/24-27-inch-all-in-one-picks-d4-d3-d1/">24" & 27" AIO Picks ↗</a></div>
         <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>
         <p className="customizationNote">Product logo · Boot logo · CPU / memory / storage · Retail packaging</p>
       </div>

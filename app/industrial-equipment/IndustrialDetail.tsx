@@ -24,7 +24,7 @@ export default function IndustrialDetail({ product }: { product: IndustrialProdu
     <section className="productOverview" data-track-event={`whatsapp-${product.slug}`} data-product-code={product.code}>
       <div className="galleryWrap">
         <div className="mainProductImage"><img src={gallery[active]} alt={`${product.code} ${product.name} view ${active + 1}`} width="1200" height="1200" loading="eager" /></div>
-        <div className="thumbnailRow">{gallery.map((image, index) => <button key={image} type="button" className={active === index ? "active" : ""} onClick={() => setActive(index)} aria-label={`Show image ${index + 1}`}><img src={image} alt="" width="220" height="220" /></button>)}</div>
+        <div className="thumbnailRow">{gallery.map((image, index) => <button key={image} type="button" className={active === index ? "active" : ""} onClick={() => setActive(index)} aria-label={`Show image ${index + 1}`}><img src={image} alt={`${product.code} ${product.name} thumbnail ${index + 1}`} width="220" height="220" /></button>)}</div>
       </div>
       <div className="productSummaryPanel">
         <p className="detailEyebrow">INDUSTRIAL EQUIPMENT / {product.code} · {product.segment}</p>
@@ -32,6 +32,7 @@ export default function IndustrialDetail({ product }: { product: IndustrialProdu
         <p className="detailLead">{product.summary}</p>
         <div className="detailHighlights">{product.highlights.map((item) => <span key={item}>{item}</span>)}</div>
         <div className="detailFacts"><div><b>MOQ</b><strong>Confirm on quote</strong></div><div><b>LEAD TIME</b><strong>Confirm on quote</strong></div></div>
+        <div className="detailRelatedLinks"><a href="/industrial-equipment/">Compare industrial handhelds ↗</a><a href="/blog/rugged-handheld-terminal-oem-buyer-guide/">Rugged Handheld OEM Guide ↗</a><a href="/blog/rugged-handheld-picks-by-field-task/">Field Handheld Picks ↗</a></div>
         <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>
         <p className="customizationNote">Logo · Graphic customization · Packaging · Final configuration confirmation</p>
       </div>

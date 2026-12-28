@@ -28,7 +28,7 @@ export default function TabletDetail({ product, slug }: { product: TabletProduct
       <section className="productOverview" data-track-event={`whatsapp-${slug}`}>
         <div className="galleryWrap">
           <div className="mainProductImage"><img src={gallery[active]} alt={`${product.code} ${product.title} view ${active + 1}`} width="1600" height="1600" loading="eager" decoding="async" /></div>
-          <div className="thumbnailRow">{gallery.map((image, index) => <button className={active === index ? "active" : ""} key={image} onClick={() => setActive(index)} aria-label={`Show product image ${index + 1}`}><img src={image} alt="" width="260" height="260" loading="eager" decoding="async" /></button>)}</div>
+          <div className="thumbnailRow">{gallery.map((image, index) => <button className={active === index ? "active" : ""} key={image} onClick={() => setActive(index)} aria-label={`Show product image ${index + 1}`}><img src={image} alt={`${product.code} ${product.h1} thumbnail ${index + 1}`} width="260" height="260" loading="eager" decoding="async" /></button>)}</div>
         </div>
         <div className="productSummaryPanel">
           <p className="detailEyebrow">WEIBOER / {product.code} · {product.eyebrow}</p>
@@ -36,6 +36,7 @@ export default function TabletDetail({ product, slug }: { product: TabletProduct
           <p className="detailLead">{product.description}</p>
           <div className="detailHighlights">{product.highlights.map((item) => <span key={item}>{item}</span>)}</div>
           <div className="detailFacts"><div><b>MOQ</b><strong>{product.moq || "1 pc"}</strong></div><div><b>LEAD TIME</b><strong>Confirm</strong></div></div>
+          <div className="detailRelatedLinks"><a href="/tablets/">Compare Android tablets ↗</a><a href="/blog/choose-android-tablet-supplier/">Android Tablet OEM Guide ↗</a><a href="/blog/android-tablet-picks-by-program/">Tablet Picks by Program ↗</a></div>
           <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>
           <p className="customizationNote">Product logo · Boot logo · Hardware configuration · Language · Retail packaging</p>
         </div>

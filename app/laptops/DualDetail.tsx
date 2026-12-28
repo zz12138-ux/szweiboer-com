@@ -41,7 +41,7 @@ export default function DualDetail({ product, slug }: { product: DualScreenLapto
         <div className="galleryWrap">
           <div className="mainProductImage"><img src={gallery[active]} alt={`${product.code} ${product.h1} view ${active + 1}`} width="1600" height="1600" loading="eager" decoding="async" /></div>
           <div className="thumbnailRow">
-            {gallery.map((image, index) => <button className={active === index ? "active" : ""} key={image} onClick={() => setActive(index)} aria-label={`Show product image ${index + 1}`}><img src={image} alt="" width="260" height="260" loading="eager" decoding="async" /></button>)}
+            {gallery.map((image, index) => <button className={active === index ? "active" : ""} key={image} onClick={() => setActive(index)} aria-label={`Show product image ${index + 1}`}><img src={image} alt={`${product.code} ${product.h1} thumbnail ${index + 1}`} width="260" height="260" loading="eager" decoding="async" /></button>)}
           </div>
         </div>
         <div className="productSummaryPanel">

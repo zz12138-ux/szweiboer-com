@@ -72,6 +72,7 @@ const faqs: Array<[string, string]> = [
 
 export default function WBLT03Page() {
   const [active, setActive] = useState(0);
+  const [menuOpen, setMenuOpen] = useState(false);
   const inquiryText = `Hello Weiboer, I would like a quotation for the ${productCode} Intel Core i9 business laptop.`;
   const inquiry = `${whatsapp}${encodeURIComponent(inquiryText)}`;
   return (
@@ -93,13 +94,14 @@ export default function WBLT03Page() {
         )}
       />
       <main className="detailPage">
-      <header className="detailHeader">
+      <header className={`detailHeader${menuOpen ? " menuOpen" : ""}`}>
         <a className="detailLogo" href="/"><img src="/weiboer-logo.png" alt="Weiboer" /></a>
-        <nav>
-          <a href="/">Home</a>
-          <a href="/laptops">Products</a>
-          <a href="/#about">OEM / ODM</a>
-          <a href="/#factory">Factory</a>
+        <button className="detailMenuToggle" type="button" aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="lt03-detail-navigation" onClick={() => setMenuOpen(!menuOpen)}><span /><span /></button>
+        <nav id="lt03-detail-navigation">
+          <a href="/" onClick={() => setMenuOpen(false)}>Home</a>
+          <a href="/laptops/" onClick={() => setMenuOpen(false)}>Products</a>
+          <a href="/#about" onClick={() => setMenuOpen(false)}>OEM / ODM</a>
+          <a href="/#factory" onClick={() => setMenuOpen(false)}>Factory</a>
         </nav>
         <a className="detailQuote" href={inquiry} target="_blank" rel="noreferrer">Get a Quotation</a>
       </header>
@@ -124,7 +126,7 @@ export default function WBLT03Page() {
                 onClick={() => setActive(index)}
                 aria-label={`Show product image ${index + 1}`}
               >
-                <img src={item.thumb} alt="" width="260" height="260" loading="eager" decoding="async" />
+                <img src={item.thumb} alt={`${productCode} Core i9 laptop thumbnail ${index + 1}`} width="260" height="260" loading="eager" decoding="async" />
               </button>
             ))}
           </div>
@@ -144,6 +146,11 @@ export default function WBLT03Page() {
           <div className="detailFacts">
             <div><b>MOQ</b><strong>1 pc</strong></div>
             <div><b>LEAD TIME</b><strong>7-15 days</strong></div>
+          </div>
+          <div className="detailRelatedLinks">
+            <a href="/laptops/">Compare OEM laptops ↗</a>
+            <a href="/blog/wholesale-laptop-picks-gr180-gx50-ds15/">GX50 vs GR180 vs DS15 Guide ↗</a>
+            <a href="/blog/laptop-cpu-suffixes-u-h-hk-hx-hs-n-buyer-guide/">H vs HK CPU Suffix Chart ↗</a>
           </div>
           <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>
           <p className="customizationNote">Product logo · Boot logo · CPU / memory / storage · Keyboard language · Retail packaging</p>

@@ -133,7 +133,7 @@ export default function WBLT02Page() {
                 onClick={() => setActive(index)}
                 aria-label={`Show product image ${index + 1}`}
               >
-                <img src={item.thumb} alt="" width="260" height="260" loading="eager" decoding="async" />
+                <img src={item.thumb} alt={`${productCode} business laptop thumbnail ${index + 1}`} width="260" height="260" loading="eager" decoding="async" />
               </button>
             ))}
           </div>
@@ -153,6 +153,11 @@ export default function WBLT02Page() {
           <div className="detailFacts">
             <div><b>Sample MOQ</b><strong>1 pc</strong></div>
             <div><b>Lead time</b><strong>7-15 days</strong></div>
+          </div>
+          <div className="detailRelatedLinks">
+            <a href="/laptops/">Compare OEM laptops ↗</a>
+            <a href="/blog/wholesale-laptop-picks-gr180-gx50-ds15/">GR180 vs GX50 vs DS15 Guide ↗</a>
+            <a href="/blog/laptop-cpu-suffixes-u-h-hk-hx-hs-n-buyer-guide/">U vs H CPU Suffix Chart ↗</a>
           </div>
           <div className={styles.actionRow}>
             <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b aria-hidden="true">↗</b></a>

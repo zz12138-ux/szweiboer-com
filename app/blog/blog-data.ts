@@ -515,11 +515,26 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "dual-screen-laptop-hinge-durability-oem-guide": {
     slug: "dual-screen-laptop-hinge-durability-oem-guide",
-    title: "Dual-Screen Laptop Hinge Durability: OEM Buyer Checklist",
-    description: "What OEM buyers should check in dual-screen laptop hinges: cycle tests, torque retention, FPC flex life and sample sign-off.",
+    title: "2-in-1 & Dual-Screen Laptop Hinge Quality: OEM Guide",
+    description: "How hinge mechanism quality determines long-term usability on 2-in-1 Yoga and dual-screen laptops: cycle life, torque retention and FPC cable checks.",
     published: "2026-10-14",
-    updated: "2026-10-14",
-    intro: "In dual-screen laptops, the mechanical hinge assembly does far more than hold a lid open: it must route high-speed display and touch signals, maintain precise viewing angles under finger taps, prevent glass-on-glass abrasion when folded, and survive tens of thousands of opening cycles. B2B buyers must audit hinge torque retention, flexible printed circuit (FPC) routing, chassis rigidity, and multi-posture stability before approving an OEM production batch.",
+    updated: "2026-12-28",
+    intro: "When comparing 2-in-1 Yoga and dual-screen laptops, hinge mechanism quality directly determines long-term usability: a weak hinge causes screen wobble under touch taps, cable fatigue across eDP/touch ribbons, and glass-on-glass contact in transit. Compare hinge architectures and sample checkpoints below.",
+    comparison: {
+      category: "Dual-Screen & 2-in-1 Laptops",
+      caption: "Hinge architectures across Weiboer 2-in-1 and dual-screen OEM platforms",
+      columns: ["Platform", "Hinge Type & Form Factor", "Key Pre-Sampling Check"],
+      rows: [
+        ["YG11 / YG10 / P10", "360° Convertible Yoga (10\"–11.6\")", "Verify 0°–360° torque hold in tent & tablet postures", "/laptops/yg11/"],
+        ["FD14 / FD15", "360° Dual-Panel Yoga (Dual 14\" / 14.1\")", "Check dual-glass weight balance & closed bumper gap", "/laptops/dual-screen/fd14/"],
+        ["DS15 / DS16", "Clamshell + Secondary Touch Deck", "Test main lid wobble while tapping lower touch screen", "/laptops/wb-lt-04/"],
+        ["FD16", "Book-Fold Dual 16-inch Touch", "Verify 180° flat lay, kickstand support & FPC flex life", "/laptops/dual-screen/wb-lt-09/"]
+      ],
+      href: "/laptops/dual-screen/",
+      link: "Compare dual-screen & 2-in-1 laptops",
+      prompt: "Request cycle-test parameters, closed-lid clearance and multi-posture sample verification for your target 2-in-1 or dual-screen chassis.",
+      action: "Request hinge & sample details"
+    },
     sections: [
       { heading: "The engineering demands of dual-screen hinge mechanisms", paragraphs: ["A standard laptop hinge supports a single display lid and passes a single eDP display cable. In dual-screen notebooks, the hinge assembly must handle significantly higher physical demands: it bears the weight of an additional glass panel and must route dual display signals, touch digitizer interfaces, backlight power, and webcam connections through tight hinge pivots.", "For 360° convertible platforms like Weiboer's FD14, the hinge must support continuous rotation through four distinct operating modes—traditional laptop mode, flat desk sharing mode, upright tent presentation mode, and folded dual-tablet mode. Each posture exerts different torsional stress on the internal gearing and hinge mounts."], bullets: ["Support combined weight of dual glass display assemblies", "Route dual high-speed eDP/MIPI display and I2C/USB touch cables through hinge barrels", "Maintain smooth, consistent torque across 0° to 360° articulation", "Provide stable finger-tap resistance on both touchscreen surfaces"] },
       { heading: "Hinge cycle testing and torque degradation standards", paragraphs: ["Hinge torque degradation is one of the primary failure modes in private-label notebook deployments. If hinge resistance weakens over time, the upper display wobbles during typing or collapses completely under touchscreen interaction. Conversely, excessive initial torque stresses the chassis mounting bosses and leads to structural cracking.", "B2B buyers should require a standardized 20,000-to-30,000-cycle automated hinge endurance test report for clamshell dual-screen platforms (such as the FD16 and DS16), and up to 35,000 cycles for 360° Yoga mechanisms (like the FD14). Torque should be measured before and after testing, with acceptable torque drop limited to within 15%–20% of the nominal specification."], bullets: ["Require 20,000–30,000 cycle automated opening/closing endurance reports", "Verify torque retention within 15%–20% of initial factory calibration", "Measure screen wobble deflection under standard 250g touch stylus taps", "Inspect hinge bracket screws and zinc/aluminum alloy chassis mounting pillars"] },
@@ -2624,10 +2639,10 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "projector-native-resolution-screen-size-guide": {
     slug: "projector-native-resolution-screen-size-guide",
-    title: "Native 720p vs 1080p Projector: Screen Size & Pixel Chart",
-    description: "Compare 1280×720 vs 1920×1080 native projector pixels from 60 to 120 inches, see how 1080p/4K input scaling differs from true panel clarity, and check OEM samples.",
+    title: "What Is Native Resolution in a Projector? 720p vs 1080p",
+    description: "Native 720p (1280×720) vs 1080p (1920×1080) projector resolution explained: pixel chart from 60 to 120 inches, 4K input scaling vs true panel clarity.",
     published: "2026-10-29",
-    updated: "2026-12-26",
+    updated: "2026-12-28",
     intro: "Native resolution is the physical pixel grid a projector uses to form an image. A native 720p projector can accept a 1080p or 4K input signal, but it scales every frame to 1280 × 720 pixels (0.92 MP). A native 1080p panel delivers 1920 × 1080 pixels (2.07 MP) — 2.25× more pixels at the same throw distance.",
     comparison: {
       "category": "Projectors",
@@ -2953,11 +2968,27 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "tablet-battery-runtime-oem-guide": {
     slug: "tablet-battery-runtime-oem-guide",
-    title: "Tablet Battery Runtime: Reading mAh and Listed Hours in OEM Data",
-    description: "How to read tablet battery capacity and rated hours in OEM listings, why 6000mAh can mean 4-5 hours, and what to test before committing to a fleet order.",
+    title: "Tablet mAh to Hours Chart: 2500mAh to 8000mAh Runtime",
+    description: "Why a 6000mAh or 8000mAh tablet battery gives 4 to 10 hours in real use: voltage, screen brightness and 4G draw compared across OEM Android tablets.",
     published: "2026-10-31",
-    updated: "2026-10-31",
-    intro: "A buyer comparing tablet listings sees two numbers that look comparable and usually are not: the battery capacity in mAh and the runtime in hours. In Weiboer's own catalog, a 6000mAh platform is listed at 4-5 hours while an 8000mAh platform is listed at 6-10 hours, and one 5000mAh model carries no hour figure at all. This guide explains what those fields actually describe and how to turn them into a testable requirement for a fleet order.",
+    updated: "2026-12-28",
+    intro: "Milliamp-hours (mAh) measure electric charge, while actual tablet runtime in hours depends on cell voltage (Wh), screen resolution, brightness and active 4G LTE radios. Compare listed battery ratings across Weiboer's 7-inch to 11.97-inch OEM Android tablets below.",
+    comparison: {
+      category: "Android Tablets",
+      caption: "Listed battery capacity vs rated runtime across Weiboer OEM tablets",
+      columns: ["Model", "Screen Size & Resolution", "Listed Battery & Runtime"],
+      rows: [
+        ["IP17 (WB-TB-01)", "10.1\" · 1280 × 800 IPS (4G)", "8000mAh · Confirm workload runtime on sample", "/tablets/wb-tb-01/"],
+        ["KM03 (WB-TB-02)", "11.97\" · 2000 × 1200 IPS (4G)", "8000mAh · Larger 2K screen increases draw; confirm on sample", "/tablets/wb-tb-02/"],
+        ["R17 (WB-TB-03)", "10.1\" · 1280 × 800 IPS (4G)", "5000mAh · Confirm continuous runtime for your app", "/tablets/wb-tb-03/"],
+        ["GT70 (WB-TB-04)", "10.36\" · 2000 × 1200 (4G)", "8000mAh / 3.8V · 6–10 hours listed", "/tablets/wb-tb-04/"],
+        ["GT35 (WB-TB-05)", "7\" Kids Wi-Fi · 1024 × 600", "2500mAh (3.8V / 6000mAh variant note — confirm on quote)", "/tablets/wb-tb-05/"]
+      ],
+      href: "/tablets/",
+      link: "Compare all OEM Android tablets",
+      prompt: "Tell Weiboer your screen brightness target, Wi-Fi or 4G duty cycle and minimum shift hours so we can verify battery Wh on the pre-production sample.",
+      action: "Verify tablet battery specs"
+    },
     sections: [
       {
         heading: "Why mAh alone does not set runtime",
@@ -3279,10 +3310,10 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "gaming-laptop-gpu-tgp-guide": {
     slug: "gaming-laptop-gpu-tgp-guide",
-    title: "Laptop GPU TGP Guide: 115W vs 140W vs 175W (RTX 50 Series)",
-    description: "115W vs 140W vs 175W laptop GPU TGP compared across RTX 5060, RTX 5070, RTX 5070 Ti and RTX 5090 OEM builds — check real wattage limits and cooling before sampling.",
+    title: "What Is TGP in a Laptop? 115W vs 140W vs 175W GPU Chart",
+    description: "What is TGP in a gaming laptop? Compare 115W, 140W and 175W GPU wattage limits across RTX 5060, 5070, 5070 Ti and 5090 builds — plus how to check your TGP.",
     published: "2026-11-03",
-    updated: "2026-12-26",
+    updated: "2026-12-28",
     intro: "TGP (Total Graphics Power) sets the actual wattage budget delivered to a laptop GPU. Two laptops with the same RTX badge can perform a tier apart if one is capped lower than the other — compare the exact GPU model, VRAM, listed TGP and thermal design side by side below.",
     comparison: {
       "category": "Gaming laptops",
@@ -3477,11 +3508,26 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "laptop-screen-resolution-panel-guide": {
     slug: "laptop-screen-resolution-panel-guide",
-    title: "Laptop Screen Specs Explained: 1366x768 to 2560x1600, 16:10 and IPS vs TN",
-    description: "How to read laptop panel lines in OEM quotes: resolution, aspect ratio, IPS vs TN and refresh rate, using listed panels on Weiboer's A7, YG11, A9, YG10 and JZ58.",
+    title: "Laptop Screen Size in Pixels: 768p, 1080p, 1200p & 2.5K",
+    description: "Compare laptop screen resolutions in pixels: 1366×768 HD, 1920×1080 FHD, 1920×1200 16:10 and 2560×1600 2.5K IPS vs TN panels across OEM laptop builds.",
     published: "2026-11-04",
-    updated: "2026-11-04",
-    intro: "A laptop quotation usually lists the panel in one short line, for example 14-inch FHD IPS or 11.6-inch 1366 x 768 TN. That line decides how much fits on screen, how text looks and how the display behaves on a shared desk. This guide explains each part of the panel line using the panels listed on Weiboer's laptop product pages.",
+    updated: "2026-12-28",
+    intro: "Laptop screen resolution in pixels determines text sharpness, workspace height (16:9 vs 16:10) and off-angle viewing clarity (IPS vs TN). Compare 1366×768, 1920×1080, 1920×1200 and 2560×1600 panels side by side across Weiboer's OEM laptop lineup below.",
+    comparison: {
+      category: "Laptops",
+      caption: "Laptop screen resolutions in pixels across Weiboer OEM platforms",
+      columns: ["Model", "Screen Size & Pixel Grid", "Aspect Ratio & Panel Type"],
+      rows: [
+        ["YG11 / A7", "11.6\"–14\" · 1366 × 768 (1.05 MP)", "16:9 HD · Entry classroom & budget tender builds", "/laptops/yg11/"],
+        ["NUC GR180 / GX50", "15.6\" · 1920 × 1080 (2.07 MP)", "16:9 FHD IPS · Standard corporate & office fleets", "/laptops/wb-lt-02/"],
+        ["YG10 / HL16 / FD15", "11\"–16\" · 1920 × 1200 (2.30 MP)", "16:10 WUXGA IPS · Taller vertical workspace & touch", "/laptops/yg10/"],
+        ["CY006 / Colorful G16 Pro", "16\" · 2560 × 1600 (4.10 MP)", "16:10 2.5K IPS (up to 300Hz on G16 Pro) · Creator & gaming", "/laptops/cy006/"]
+      ],
+      href: "/laptops/",
+      link: "Compare all OEM laptop displays",
+      prompt: "Specify your required screen diagonal, exact pixel resolution and IPS/touch requirement so Weiboer can lock the panel part number on your sample.",
+      action: "Confirm laptop panel specs"
+    },
     sections: [
       {
         heading: "Why panel lines deserve their own row in the quote",
@@ -6058,11 +6104,27 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "laptop-cpu-suffixes-u-h-hk-hx-hs-n-buyer-guide": {
     slug: "laptop-cpu-suffixes-u-h-hk-hx-hs-n-buyer-guide",
-    title: "Laptop CPU Suffixes Explained: U, H, HK, HX, HS and N on an OEM Quote",
-    description: "How to read the letters after Intel and AMD laptop processor names — U, H, HK, HX, HS and N — using Weiboer listings such as WB-LT-02, WB-LT-03, DS15, the EXR1 mini PC and the gaming range.",
+    title: "Laptop CPU Suffixes: U vs H vs HK vs HX vs HS vs N Chart",
+    description: "Intel and AMD laptop CPU letters explained: U, P, H, HK, HX, HS and N power tiers compared across business, dual-screen, gaming and mini PC OEM builds.",
     published: "2026-12-19",
-    updated: "2026-12-19",
-    intro: "An OEM quotation rarely stops at Core i7. It names a full processor such as Core i5-1235U or Core i7-13620H, and those last letters decide whether the laptop is built for battery life or for sustained work. This guide explains what each suffix on Weiboer's laptop and mini PC listings means, and what to confirm in writing before a sample is approved.",
+    updated: "2026-12-28",
+    intro: "The letter after an Intel or AMD mobile processor model — N, U, P, H, HK, HS or HX — defines its sustained power envelope, cooling requirement and target workload. Before approving a laptop or mini PC quotation, match the CPU suffix to your battery and performance target using the comparison chart below.",
+    comparison: {
+      category: "Laptops & Mini PCs",
+      caption: "Intel & AMD mobile CPU suffixes mapped to Weiboer OEM platforms",
+      columns: ["Representative Weiboer Platform", "CPU Suffix & Example", "Target Workload & Power Class"],
+      rows: [
+        ["DS15 / YG10 / N5 Mini PC", "Intel N-series (N95 / N100 / N150)", "Entry office, dual-screen light productivity & low-power terminals", "/laptops/wb-lt-04/"],
+        ["NUC GR180 / P10", "U-series (Core i5-1235U / i3-1215U)", "Thin-and-light corporate fleets prioritizing battery life", "/laptops/wb-lt-02/"],
+        ["GX50 / FD16", "H / HK-series (i5-12450H / i9-12900HK)", "Sustained multi-core business, creator & dual-screen workloads", "/laptops/wb-lt-03/"],
+        ["CY006 / EXR1 Mini PC", "AMD HS-series (Ryzen 7 8845HS / 8745HS)", "High-efficiency 8-core performance in slim 16-inch & mini PC builds", "/laptops/cy006/"],
+        ["Colorful G16 Pro / X18 MAX", "HX-series (i9-14900HX / Ultra 9 275HX)", "Desktop-replacement gaming & workstation chassis with heavy cooling", "/laptops/wb-lt-06/"]
+      ],
+      href: "/laptops/",
+      link: "Browse all OEM laptop platforms",
+      prompt: "Share your target CPU class, RAM/SSD capacity and order quantity to confirm available motherboard options before sampling.",
+      action: "Request CPU platform shortlist"
+    },
     sections: [
       {
         heading: "What the suffix after the CPU model number means",
@@ -7398,6 +7460,88 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer JZ58 product specification", "/laptops/jz58/"],
       ["Weiboer NH60 product specification", "/laptops/nh60/"],
       ["Weiboer dual-screen laptop platform", "/laptops/dual-screen/wb-lt-09/"]
+    ]
+  },
+  "oem-laptop-mini-pc-tablet-spec-comparison-2026": {
+    slug: "oem-laptop-mini-pc-tablet-spec-comparison-2026",
+    title: "Weiboer OEM Platform Matrix: Laptop, Mini PC & PDA Specs",
+    description: "Compare Weiboer's top-inquired OEM platforms side by side: RTX 50-series gaming laptops, Core i9 & dual-screen laptops, Ryzen/industrial mini PCs and PDAs.",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    intro: "Distributors, private-label brands and tender buyers sourcing across multiple hardware categories need verifiable baseline specifications before requesting samples. The matrix below compares Shenzhen Weiboer Digital Co., Ltd.'s highest-demand OEM/ODM platforms across gaming laptops, business and dual-screen notebooks, mini PCs, Android tablets, rugged handheld PDAs and projectors — along with what must be confirmed in writing before shipment.",
+    comparison: {
+      category: "OEM Hardware Platforms",
+      caption: "Weiboer flagship OEM/ODM platforms: listed specs, sample MOQ and verification notes",
+      columns: ["Model & Category", "Listed Core Hardware", "MOQ & Pre-Sampling Check"],
+      rows: [
+        ["Colorful G16 Pro (Gaming Laptop)", "16\" 2.5K 300Hz IPS · i9-13900HX/14900HX · RTX 5070 Ti 12GB (140W) / RTX 5090 24GB (175W)", "1 pc · Lock exact CPU/GPU/TGP SKU on quote", "/laptops/wb-lt-06/"],
+        ["BYD16 (Gaming Laptop)", "16.1\" 2.5K 165Hz IPS · Core i7-13620H · RTX 5060 8GB GDDR7 (115W TGP)", "2 pcs · Confirm DDR5/SSD configuration & plug standard", "/laptops/wb-lt-08/"],
+        ["GX50 (Business Laptop)", "15.6\" FHD IPS · Core i9-11900H / i9-12900HK · DDR4 up to 64GB · RJ45 LAN", "1 pc · Standard orders ~7 days; custom batches per quote", "/laptops/wb-lt-03/"],
+        ["DS15 (Dual-Screen Laptop)", "15.6\" FHD + 7\" Touch · Intel N100 / N150 · DDR4 up to 32GB · RGB keyboard", "1 pc · Verify Windows dual-display mode & touch driver", "/laptops/wb-lt-04/"],
+        ["FD16 (Dual 16\" Touch Laptop)", "Dual 16\" IPS Touch · Core i5-12450H · DDR4 up to 64GB · Dual M.2 SSD", "1 pc · Check hinge posture stability & kickstand", "/laptops/dual-screen/wb-lt-09/"],
+        ["YG11 (2-in-1 Education Laptop)", "11.6\" 1366×768 360° Touch · Celeron N4020 · Compact classroom chassis", "1 pc · Confirm RAM/eMMC or SSD & keyboard language", "/laptops/yg11/"],
+        ["EXR1 (AMD Ryzen Mini PC)", "Ryzen 5 7640HS / Ryzen 7 8745HS · DDR5 up to 64GB · Wi-Fi 6 + 2.5G LAN", "1 pc · Confirm dual M.2 NVMe layout & VESA bracket", "/mini-pcs/wb-mc-01/"],
+        ["MK800 (Fanless Industrial Mini PC)", "Core i3 / i5 / i7-8550U · Sealed aluminum · Dual 2.5G LAN + 6× RS232 COM", "1 pc · Confirm COM pinout, PXE/WOL & OS image", "/mini-pcs/wb-mc-05/"],
+        ["KP-68 (Rugged Android PDA)", "6.5\" Rugged Handheld · 1D/2D Barcode Scanner + NFC · Selectable RAM/ROM", "Confirm on quote · Verify scan engine & LTE bands on sample", "/industrial-equipment/kp-68/"],
+        ["IP17 (10.1\" 4G Android Tablet)", "10.1\" 1280×800 IPS · 4G LTE · 8000mAh battery · Custom boot logo", "1 pc · Confirm exact Android version (11 vs 12) before shipment", "/tablets/wb-tb-01/"],
+        ["M6 (Pocket LED Projector)", "Native 1280×720 · 380 ANSI lumens listed · Portable home/gift projector", "1 pc · Test throw distance & ambient light in target room", "/projectors/wb-pj-04/"],
+        ["D4 (24\" / 27\" All-in-One PC)", "24\" or 27\" FHD · Intel Core i3/i5/i7 options · Configurable DDR4 + SSD", "Confirm on quote · Lock panel size, CPU generation & stand", "/all-in-one-pcs/d4/"]
+      ],
+      href: "/#products",
+      link: "Explore all 9 OEM hardware categories",
+      prompt: "Share your target model codes, memory/storage baseline, destination plug/keyboard standard and estimated order volume for an itemized OEM quotation.",
+      action: "Request multi-model OEM quote"
+    },
+    sections: [
+      {
+        heading: "How to match Weiboer OEM platforms to buyer workloads",
+        paragraphs: [
+          "Across Weiboer's nine hardware lines, buyer inquiries concentrate on four distinct deployment scenarios: high-TGP RTX 50-series gaming notebooks for regional gaming brands, multi-screen and Core i9 laptops for productivity and corporate fleets, compact Ryzen or fanless RS232 mini PCs for office and industrial kiosks, and 4G Android tablets or barcode PDAs for education and warehouse rollouts.",
+          "Selecting the right base chassis first prevents costly mid-project motherboard changes. For example, gaming programs targeting 2.5K high-refresh esports performance start on the Colorful G16 Pro (RTX 5070 Ti 140W / RTX 5090 175W) or BYD16 (RTX 5060 115W), whereas silent kiosk and PLC cabinet deployments require the sealed fanless MK800 box PC with six physical RS232 ports."
+        ],
+        bullets: [
+          "Gaming & creator brands: Colorful G16 Pro, BYD16, Colorful X16 and X18 MAX",
+          "Corporate, dual-screen & education fleets: GX50, NUC GR180, DS15, FD16 and YG11",
+          "Commercial & industrial computing: EXR1 Ryzen DDR5 mini PC, MK800 fanless 6× RS232 mini PC and D4 AIO",
+          "Mobile field & classroom rollouts: KP-68 / KP-26 rugged PDAs, IP17 / KM03 4G tablets and M6 pocket projector"
+        ]
+      },
+      {
+        heading: "What OEM buyers should confirm in writing before approving samples",
+        paragraphs: [
+          "Catalog pages show the platform family and selectable hardware envelope, not a single locked SKU. When a listing offers multiple processors, memory tiers or regional cellular bands, write every required parameter into the sample purchase order and inspect the physical sample against that sheet before bulk production.",
+          "Standard orders typically ship in about 7 days, while custom OEM branding (housing logo, BIOS boot screen, keyboard language laser engraving, OS image pre-installation and retail box artwork) and bulk production batches follow the quoted schedule."
+        ],
+        bullets: [
+          "Exact CPU model, GPU TGP wattage, installed RAM module count and SSD interface (NVMe vs SATA)",
+          "Panel physical native resolution, refresh rate and touch digitizer bonding",
+          "Regional power adapter plug (US/EU/UK/AU), keyboard layout and LTE frequency bands for 4G tablets/phones/PDAs",
+          "Any specification conflict or multi-variant field (such as Android version on IP17 or 4G/5G variants on KS-series) — to be confirmed in writing before shipment"
+        ]
+      }
+    ],
+    faq: [
+      ["What is the sample MOQ across Weiboer OEM laptops, mini PCs and tablets?", "Most laptop, mini PC, projector and tablet platforms support 1-piece sample evaluation (selected models such as BYD16 start at 2 pieces, and entry phone/monitor SKUs list 1 to 10 pieces). Industrial handheld and all-in-one PC MOQs are confirmed per configuration on quotation."],
+      ["Which OEM customizations can be applied after sample sign-off?", "Depending on model and order quantity, Weiboer supports chassis logo printing or engraving, custom BIOS/Android boot logos, localized keyboard layouts, preloaded Windows or Linux images, and custom retail packaging."],
+      ["How fast do sample and bulk OEM orders ship?", "Standard stock configurations typically ship in about 7 days. Custom branded OEM/ODM orders and bulk quantities follow the lead time confirmed on your written quotation."],
+      ["How do I compare two Weiboer platforms with the same screen size?", "Request a side-by-side quotation locking the exact CPU model, GPU TGP (if applicable), RAM generation/capacity, SSD type, panel native resolution and battery Wh so unit pricing reflects identical baseline specs."]
+    ],
+    links: [
+      ["OEM Laptops Catalog", "/laptops/"],
+      ["RTX Gaming Laptops Catalog", "/gaming-laptops/"],
+      ["Mini PCs Catalog", "/mini-pcs/"],
+      ["Android Tablets Catalog", "/tablets/"],
+      ["Industrial Handhelds & Rugged Laptops", "/industrial-equipment/"],
+      ["LED Projectors Catalog", "/projectors/"],
+      ["All-in-One PCs Catalog", "/all-in-one-pcs/"],
+      ["What Is TGP in a Laptop? 115W vs 140W vs 175W", "/blog/gaming-laptop-gpu-tgp-guide/"]
+    ],
+    sources: [
+      ["Weiboer Colorful G16 Pro specification", "/laptops/wb-lt-06/"],
+      ["Weiboer GX50 Core i9 laptop specification", "/laptops/wb-lt-03/"],
+      ["Weiboer DS15 dual-screen laptop specification", "/laptops/wb-lt-04/"],
+      ["Weiboer MK800 fanless industrial mini PC specification", "/mini-pcs/wb-mc-05/"],
+      ["Weiboer KP-68 rugged handheld specification", "/industrial-equipment/kp-68/"]
     ]
   }
 };

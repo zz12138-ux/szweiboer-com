@@ -34,7 +34,7 @@ export default function FD16Page() {
     <section className="productOverview">
       <div className="galleryWrap">
         <div className="mainProductImage"><img src={gallery[active].image} alt={`FD16 product view ${active + 1}`} width="1600" height="1600" loading="eager" decoding="async" /></div>
-        <div className="thumbnailRow">{gallery.map((item, index) => <button className={active === index ? "active" : ""} key={item.image} onClick={() => setActive(index)} aria-label={`Show product image ${index + 1}`}><img src={item.thumb} alt="" width="260" height="260" loading="eager" decoding="async" /></button>)}</div>
+        <div className="thumbnailRow">{gallery.map((item, index) => <button className={active === index ? "active" : ""} key={item.image} onClick={() => setActive(index)} aria-label={`Show product image ${index + 1}`}><img src={item.thumb} alt={`FD16 dual-screen laptop thumbnail ${index + 1}`} width="260" height="260" loading="eager" decoding="async" /></button>)}</div>
       </div>
       <div className="productSummaryPanel">
         <p className="detailEyebrow">WEIBOER / FD16 DUAL-SCREEN PLATFORM</p>

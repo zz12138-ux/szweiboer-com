@@ -75,19 +75,21 @@ const faqs: Array<[string, string]> = [
 
 export default function WBMC01Page() {
   const [active, setActive] = useState(0);
+  const [menuOpen, setMenuOpen] = useState(false);
   const inquiryText = `Hello Weiboer, I would like a quotation for the ${productCode} AMD Ryzen mini PC.`;
   const inquiry = `${whatsapp}${encodeURIComponent(inquiryText)}`;
   return (
     <>
       <ProductStructuredData product={{ code: productCode, title, h1: title, description: "AMD Ryzen mini PC for OEM/ODM brands with Ryzen 5/Ryzen 7, DDR5, WiFi 6 and 2.5G LAN." }} category="mini-pcs" slug="wb-mc-01" faqs={faqs} />
       <main className="detailPage">
-      <header className="detailHeader">
+      <header className={`detailHeader${menuOpen ? " menuOpen" : ""}`}>
         <a className="detailLogo" href="/"><img src="/weiboer-logo.png" alt="Weiboer" /></a>
-        <nav>
-          <a href="/">Home</a>
-          <a href="/mini-pcs">Products</a>
-          <a href="/#about">OEM / ODM</a>
-          <a href="/#factory">Factory</a>
+        <button className="detailMenuToggle" type="button" aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="mc01-detail-navigation" onClick={() => setMenuOpen(!menuOpen)}><span /><span /></button>
+        <nav id="mc01-detail-navigation">
+          <a href="/" onClick={() => setMenuOpen(false)}>Home</a>
+          <a href="/mini-pcs/" onClick={() => setMenuOpen(false)}>Products</a>
+          <a href="/#about" onClick={() => setMenuOpen(false)}>OEM / ODM</a>
+          <a href="/#factory" onClick={() => setMenuOpen(false)}>Factory</a>
         </nav>
         <a className="detailQuote" href={inquiry} target="_blank" rel="noreferrer">Get a Quotation</a>
       </header>
@@ -112,7 +114,7 @@ export default function WBMC01Page() {
                 onClick={() => setActive(index)}
                 aria-label={`Show product image ${index + 1}`}
               >
-                <img src={item.thumb} alt="" width="260" height="260" loading="eager" decoding="async" />
+                <img src={item.thumb} alt={`${productCode} Ryzen mini PC thumbnail ${index + 1}`} width="260" height="260" loading="eager" decoding="async" />
               </button>
             ))}
           </div>
@@ -132,6 +134,11 @@ export default function WBMC01Page() {
           <div className="detailFacts">
             <div><b>MOQ</b><strong>1 pc</strong></div>
             <div><b>LEAD TIME</b><strong>7-15 days</strong></div>
+          </div>
+          <div className="detailRelatedLinks">
+            <a href="/mini-pcs/">Compare mini PCs ↗</a>
+            <a href="/blog/n100-vs-ryzen-mini-pc-office/">N100 vs Ryzen Mini PC Guide ↗</a>
+            <a href="/blog/mini-pc-picks-by-use-case/">Mini PC Picks by Use Case ↗</a>
           </div>
           <a className="detailWhatsapp" href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a>
           <p className="customizationNote">Product logo · Boot logo · Hardware configuration · OS language · Retail packaging</p>
