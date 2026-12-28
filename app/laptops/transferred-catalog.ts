@@ -614,7 +614,12 @@ export const transferredLaptops: Record<string, GamingLaptop> = {
       ]
     ],
     "galleryImages": [
-      "/laptops/yz14/gallery/01-main.webp"
+      "/assets/images/laptops/yz14-g01.webp",
+      "/assets/images/laptops/yz14-g02.webp",
+      "/assets/images/laptops/yz14-g03.webp",
+      "/assets/images/laptops/yz14-g04.webp",
+      "/assets/images/laptops/yz14-g05.webp",
+      "/assets/images/laptops/yz14-g06.webp"
     ],
     "detailImages": [
       "/laptops/yz14/detail/01.webp",
@@ -815,7 +820,12 @@ export const transferredLaptops: Record<string, GamingLaptop> = {
       ]
     ],
     "galleryImages": [
-      "/laptops/n17/gallery/01-main.webp"
+      "/assets/images/laptops/n17-g01.webp",
+      "/assets/images/laptops/n17-g02.webp",
+      "/laptops/dual-screen-common/01-low-moq-oem-odm.webp",
+      "/laptops/dual-screen-common/02-build-your-own-brand.webp",
+      "/laptops/dual-screen-common/03-why-choose-weiboer.webp",
+      "/laptops/dual-screen-common/04-process-flow.webp"
     ],
     "detailImages": [
       "/laptops/n17/detail/01.webp",
@@ -951,7 +961,12 @@ export const transferredLaptops: Record<string, GamingLaptop> = {
       ]
     ],
     "galleryImages": [
-      "/laptops/a110/gallery/01-main.webp"
+      "/assets/images/laptops/a110-g01.webp",
+      "/assets/images/laptops/a110-g02.webp",
+      "/laptops/dual-screen-common/01-low-moq-oem-odm.webp",
+      "/laptops/dual-screen-common/02-build-your-own-brand.webp",
+      "/laptops/dual-screen-common/03-why-choose-weiboer.webp",
+      "/laptops/dual-screen-common/04-process-flow.webp"
     ],
     "detailImages": [
       "/laptops/a110/detail/01.webp",
@@ -998,7 +1013,11 @@ export const transferredLaptops: Record<string, GamingLaptop> = {
       ]
     ],
     "galleryImages": [
-      "/laptops/a108/gallery/01-main.webp"
+      "/laptops/a108/gallery/01-main.webp",
+      "/assets/images/laptops/a108-g02.webp",
+      "/assets/images/laptops/a108-g03.webp",
+      "/assets/images/laptops/a108-g04.webp",
+      "/assets/images/laptops/a108-g05.webp"
     ],
     "detailImages": [
       "/laptops/a108/detail/01.webp",
@@ -1133,7 +1152,12 @@ export const transferredLaptops: Record<string, GamingLaptop> = {
       ]
     ],
     "galleryImages": [
-      "/laptops/tx11/gallery/01-main.webp"
+      "/assets/images/laptops/tx11-g01.webp",
+      "/assets/images/laptops/tx11-g02.webp",
+      "/laptops/dual-screen-common/01-low-moq-oem-odm.webp",
+      "/laptops/dual-screen-common/02-build-your-own-brand.webp",
+      "/laptops/dual-screen-common/03-why-choose-weiboer.webp",
+      "/laptops/dual-screen-common/04-process-flow.webp"
     ],
     "detailImages": [
       "/laptops/tx11/detail/01.webp",
