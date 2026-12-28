@@ -89,4 +89,4 @@ export const phoneProducts: Record<string, PhoneProduct> = {
   },
 };
 
-export const publishedPhoneSlugs = ["phone-1601928829240", "phone-1601928846599", "x27", "x16"] as const;
+export const publishedPhoneSlugs = ["phone-1601928846599", "phone-1601928829240", "x27", "x16"] as const;

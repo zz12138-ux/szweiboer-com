@@ -77,6 +77,7 @@ export default function WBMC05Page() {
         }}
         category="mini-pcs"
         slug="wb-mc-05"
+        faqs={faqs}
       />
       <main className="detailPage">
         <header className={`detailHeader${menuOpen ? " menuOpen" : ""}`}>

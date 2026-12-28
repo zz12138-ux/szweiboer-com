@@ -3,6 +3,7 @@
 import { useState } from "react";
 import "../fd16/product-detail.css";
 import "../product-spec.css";
+import { JsonLd, productFaqJsonLd } from "../../components/StructuredData";
 
 const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
 const title = "15.6-inch Dual-Screen Touch Laptop — OEM / ODM Ready";
@@ -77,7 +78,24 @@ export default function WBLT04Page() {
   const inquiryText = `Hello Weiboer, I would like a quotation for the ${productCode} 15.6-inch dual-screen laptop (Intel N100 / N150).`;
   const inquiry = `${whatsapp}${encodeURIComponent(inquiryText)}`;
   return (
-    <main className="detailPage">
+    <>
+      <JsonLd
+        data={productFaqJsonLd(
+          {
+            code: productCode,
+            title: "DS15 15.6-inch + 7-inch Dual-Screen Touch Laptop",
+            h1: title,
+            description:
+              "15.6-inch + 7-inch dual-screen touch laptop with Intel N100 / N150, RGB keyboard, fingerprint unlock and OEM branding.",
+            imagePath: "/laptops/wb-lt-04/gallery/01-main.webp",
+          },
+          "laptops",
+          "wb-lt-04",
+          faqs,
+          { includeProduct: false },
+        )}
+      />
+      <main className="detailPage">
       <header className="detailHeader">
         <a className="detailLogo" href="/"><img src="/weiboer-logo.png" alt="Weiboer" /></a>
         <nav>
@@ -184,5 +202,6 @@ export default function WBLT04Page() {
         <a href={inquiry} target="_blank" rel="noreferrer">Ask for {productCode} specifications on WhatsApp <b>↗</b></a>
       </section>
     </main>
+    </>
   );
 }

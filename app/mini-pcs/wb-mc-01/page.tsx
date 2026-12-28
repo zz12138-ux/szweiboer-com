@@ -79,7 +79,7 @@ export default function WBMC01Page() {
   const inquiry = `${whatsapp}${encodeURIComponent(inquiryText)}`;
   return (
     <>
-      <ProductStructuredData product={{ code: productCode, title, h1: title, description: "AMD Ryzen mini PC for OEM/ODM brands with Ryzen 5/Ryzen 7, DDR5, WiFi 6 and 2.5G LAN." }} category="mini-pcs" slug="wb-mc-01" />
+      <ProductStructuredData product={{ code: productCode, title, h1: title, description: "AMD Ryzen mini PC for OEM/ODM brands with Ryzen 5/Ryzen 7, DDR5, WiFi 6 and 2.5G LAN." }} category="mini-pcs" slug="wb-mc-01" faqs={faqs} />
       <main className="detailPage">
       <header className="detailHeader">
         <a className="detailLogo" href="/"><img src="/weiboer-logo.png" alt="Weiboer" /></a>

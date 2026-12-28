@@ -88,6 +88,7 @@ export default function WBLT02Page() {
         }}
         category="laptops"
         slug="wb-lt-02"
+        faqs={faqs}
       />
       <main className="detailPage">
       <header className={`detailHeader${menuOpen ? " menuOpen" : ""}`}>

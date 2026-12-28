@@ -116,7 +116,7 @@ export default function WBMC02Page() {
   const inquiry = `${whatsapp}${encodeURIComponent(`Hello Weiboer, I would like a quotation for the ${productCode} Intel N95/N100/N150 mini PC.`)}`;
   return (
     <>
-      <ProductStructuredData product={{ code: productCode, title, h1: title, description: "Intel N95/N100/N150 mini PC with LPDDR5, WiFi 6, dual LAN and multi-screen output." }} category="mini-pcs" slug="wb-mc-02" />
+      <ProductStructuredData product={{ code: productCode, title, h1: title, description: "Intel N95/N100/N150 mini PC with LPDDR5, WiFi 6, dual LAN and multi-screen output." }} category="mini-pcs" slug="wb-mc-02" faqs={faqs} />
       <main className="detailPage">
       <header className="detailHeader">
         <a className="detailLogo" href="/"><img src="/weiboer-logo.png" alt="Weiboer" /></a>

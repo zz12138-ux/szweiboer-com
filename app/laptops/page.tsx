@@ -15,7 +15,15 @@ import { transferredGamingSlugs, transferredLaptops, transferredRuggedSlugs } fr
 
 const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
 
-const models: Array<{code:string;displayName:string;title:string;main:string;specs?:string;tone:string;tags:string[];detail:string;sourceUrl?:string;moq?:string;leadTime?:string}> = [
+const laptopRankOrder = [
+  "GX50", "DS15", "YG11", "FD16", "NUC GR180", "DS16", "P15", "P10",
+  "FD15", "TX11", "N16", "GA10", "BT201", "CY006", "A7", "YG10",
+  "HL16", "MAX16", "A9", "A108", "AMD-156", "XI33", "F158G", "P225",
+  "N17", "AI-156", "N18", "S15", "TU46", "A110", "NC14", "P8",
+  "GN16", "FD14", "TU78", "TU14", "A107", "YG14", "FD10", "R215",
+];
+
+const rawModels: Array<{code:string;displayName:string;title:string;main:string;specs?:string;tone:string;tags:string[];detail:string;sourceUrl?:string;moq?:string;leadTime?:string}> = [
   ...Object.entries(transferredLaptops).filter(([slug]) => !transferredGamingSlugs.includes(slug) && !transferredRuggedSlugs.includes(slug)).map(([slug, product]) => ({
     code: product.code, displayName: product.h1, title: product.title, main: product.galleryImages![0],
     tone: "directTone", tags: product.highlights, detail: `/laptops/${slug}`,
@@ -109,6 +117,14 @@ const models: Array<{code:string;displayName:string;title:string;main:string;spe
   },
 ];
 
+const models = [...rawModels]
+  .map((item) => ({ ...item, detail: item.detail.endsWith("/") ? item.detail : `${item.detail}/` }))
+  .sort((a, b) => {
+    const ai = laptopRankOrder.indexOf(a.code);
+    const bi = laptopRankOrder.indexOf(b.code);
+    return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
+  });
+
 export default function LaptopsPage() {
   const [menuOpen, setMenuOpen] = useState(false);
   return <main className="laptopsPage">
@@ -119,7 +135,7 @@ export default function LaptopsPage() {
       <div className="modelImage"><img src={model.main} alt={model.title} loading="lazy" decoding="async"/><span>{String(index + 1).padStart(2, "0")}</span></div>
       <div className="modelInfo" data-track-scope="laptops-model"><p className="modelCode">{model.code} · OEM / ODM READY</p><h2>{model.displayName}</h2><p className="productSummary">{model.tags.slice(0, 3).join(" · ")}. Built for custom branding and global B2B supply.</p>{detailUrl && <a className="viewDetails" href={detailUrl} onClick={(event) => event.stopPropagation()}>View product details ↗</a>}<div className="productFacts"><span><b>MOQ</b>{model.moq || "Confirm"}</span><span><b>LEAD TIME</b>{model.leadTime || "Confirm"}</span></div><a className="modelWhatsApp" href={inquiry} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Quote This Product on WhatsApp <b>↗</b></a></div>
     </article>; })}</div></section>
-    <CategorySeoContent category="laptops" />
+    <CategorySeoContent category="laptops" items={models.map((model) => ({ code: model.code, name: model.displayName, path: model.detail }))} />
     <section className="catalogCta" data-track-scope="laptops-catalog"><p>CAN&apos;T FIND THE EXACT CONFIGURATION?</p><h2>Tell us your target.<br/><span>We will match the platform.</span></h2><a href={`${whatsapp}${encodeURIComponent("Hello Weiboer, I need help choosing a laptop platform.")}`} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a></section>
   </main>;
 }

@@ -4,6 +4,12 @@ export const metadata: Metadata = {
   title: "Privacy Notice | Weiboer",
   alternates: { canonical: "/privacy/" },
   description: "How Weiboer uses anonymous website traffic and WhatsApp click analytics.",
+  openGraph: {
+    title: "Privacy Notice | Weiboer",
+    description: "How Weiboer uses anonymous website traffic and WhatsApp click analytics.",
+    url: "/privacy/",
+    type: "website",
+  },
 };
 
 export default function PrivacyPage() {

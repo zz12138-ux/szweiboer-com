@@ -14,8 +14,8 @@ export default function Wholesale(){
       <img src="/laptops/wb-lt-02/gallery/01-hero.webp" alt="NUC GR180 business laptop" />
     </header>
     <section id="compare"><strong>01 / CHOOSE A MODEL</strong><h2>Which model fits your customers?</h2>
-      <div className="wbPair"><article><h3>NUC GR180</h3><p>For office fleets, compare Core i5 and i7 configurations with the same memory and SSD. Ask about Wi-Fi 6 and fingerprint sign-in for your sample.</p><a href="/laptops/wb-lt-02/">View GR180 specifications ↗</a></article>
-      <article><h3>GX50</h3><p>For buyers specifying a Core i9 processor and wired networking, check the RJ45 port, memory and power adapter against your deployment requirements.</p><a href="/laptops/wb-lt-03/">View GX50 specifications ↗</a></article></div>
+      <div className="wbPair"><article><h3>GX50</h3><p>For buyers specifying a Core i9 processor and wired networking, check the RJ45 port, memory and power adapter against your deployment requirements.</p><a href="/laptops/wb-lt-03/">View GX50 specifications ↗</a></article>
+      <article><h3>NUC GR180</h3><p>For office fleets, compare Core i5 and i7 configurations with the same memory and SSD. Ask about Wi-Fi 6 and fingerprint sign-in for your sample.</p><a href="/laptops/wb-lt-02/">View GR180 specifications ↗</a></article></div>
     </section>
     <section><strong>02 / REQUEST COMPARABLE PRICES</strong><h2>Separate the sample from the bulk order</h2>
       <p>Ask for sample cost and timing first. For volume pricing, list the quantity per model, RAM, SSD, operating system, keyboard language and destination. Specify whether you need freight included.</p>

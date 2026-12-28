@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { dualProducts } from "../../dual-data";
-import { JsonLd, productJsonLd } from "../../../components/StructuredData";
+import { JsonLd, productFaqJsonLd } from "../../../components/StructuredData";
 
 export function generateStaticParams() {
   return Object.keys(dualProducts).map((slug) => ({ slug }));
@@ -20,10 +20,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function DualScreenLayout({ children, params }: { children: React.ReactNode; params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const product = dualProducts[slug];
-  return <>{children}<JsonLd data={productJsonLd(product, "dual-screen laptops", slug, {
-    urlPath: `/laptops/dual-screen/${slug}`,
+  return <>{children}<JsonLd data={productFaqJsonLd(product, "dual-screen laptops", slug, product.faqs, {
+    urlPath: `/laptops/dual-screen/${slug}/`,
     imagePath: product.galleryImages?.[0] || `/laptops/${slug}/gallery/01-main.webp`,
-    breadcrumbItems: [{ name: "Home", path: "/" }, { name: "Laptops", path: "/laptops" }, { name: "Dual-Screen Laptops", path: "/dual-screen-laptop-oem" }, { name: product.code, path: `/laptops/dual-screen/${slug}` }],
+    breadcrumbItems: [{ name: "Home", path: "/" }, { name: "Laptops", path: "/laptops/" }, { name: "Dual-Screen Laptops", path: "/laptops/dual-screen/" }, { name: product.code, path: `/laptops/dual-screen/${slug}/` }],
     includeProduct: false,
   })} /></>;
 }

@@ -14,29 +14,13 @@ import CategorySeoContent from "../CategorySeoContent";
 const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
 
 const models = [
-    {
+  {
     code: "EXR1",
     displayName: "AMD Ryzen Mini PC",
     title: "AMD Ryzen Mini PC OEM & ODM Supplier | Weiboer",
     main: "/mini-pcs/wb-mc-01/gallery/01-main.webp",
     tags: ["AMD Ryzen 5 7640HS / Ryzen 7 8745HS", "DDR5 up to 64GB", "WiFi 6 + 2.5G LAN", "Dual M.2 NVMe storage"],
-    detail: "/mini-pcs/wb-mc-01",
-  },
-  {
-    code: "N5",
-    displayName: "Intel N-Series Mini PC",
-    title: "Intel N95 / N100 / N150 Mini PC OEM & ODM | Weiboer",
-    main: "/mini-pcs/wb-mc-02/gallery/01-main.webp",
-    tags: ["Intel N95 / N100 / N150", "12GB LPDDR5", "WiFi 6 + dual RJ45", "Triple-screen 4K output"],
-    detail: "/mini-pcs/wb-mc-02",
-  },
-  {
-    code: "N1",
-    displayName: "Intel N150 Mini PC",
-    title: "Compact Intel Mini PC OEM & ODM Supplier | Weiboer",
-    main: "/mini-pcs/wb-mc-03/gallery/01-main.webp",
-    tags: ["Intel N150 4C/4T", "DDR4 up to 64GB", "WiFi 6 + dual HDMI", "M.2 up to 2TB"],
-    detail: "/mini-pcs/wb-mc-03",
+    detail: "/mini-pcs/wb-mc-01/",
   },
   {
     code: "Mini Desktop",
@@ -45,6 +29,22 @@ const models = [
     main: "/mini-pcs/wb-mc-04/gallery/01-main.webp",
     tags: ["Core i5 / i7 / i9", "RTX 4060 Ti / RTX 5070", "DDR5 up to 64GB", "Dual LAN"],
     detail: "/mini-pcs/wb-mc-04/",
+  },
+  {
+    code: "N1",
+    displayName: "Intel N150 Mini PC",
+    title: "Compact Intel Mini PC OEM & ODM Supplier | Weiboer",
+    main: "/mini-pcs/wb-mc-03/gallery/01-main.webp",
+    tags: ["Intel N150 4C/4T", "DDR4 up to 64GB", "WiFi 6 + dual HDMI", "M.2 up to 2TB"],
+    detail: "/mini-pcs/wb-mc-03/",
+  },
+  {
+    code: "N5",
+    displayName: "Intel N-Series Mini PC",
+    title: "Intel N95 / N100 / N150 Mini PC OEM & ODM | Weiboer",
+    main: "/mini-pcs/wb-mc-02/gallery/01-main.webp",
+    tags: ["Intel N95 / N100 / N150", "12GB LPDDR5", "WiFi 6 + dual RJ45", "Triple-screen 4K output"],
+    detail: "/mini-pcs/wb-mc-02/",
   },
   {
     code: "MK800",
@@ -142,7 +142,7 @@ export default function MiniPcsPage() {
         </div>
       </section>
 
-      <CategorySeoContent category="mini-pcs" />
+      <CategorySeoContent category="mini-pcs" items={models.map((model) => ({ code: model.code, name: model.displayName, path: model.detail }))} />
       <section className="catalogCta" data-track-scope="minipc-catalog">
         <p>CAN&apos;T FIND THE EXACT CONFIGURATION?</p>
         <h2>Tell us your target.<br /><span>We will match the platform.</span></h2>

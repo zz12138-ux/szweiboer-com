@@ -188,4 +188,4 @@ export const aioProducts: Record<string, AioProduct> = {
   },
 };
 
-export const publishedAioSlugs = ["uw30", "k2", "k4", "z5", "k7", "f1-y", "uw-2", "f6-st", "t3", "t1-s", "n-s", "d3", "d4", "d1", "hwc"] as const;
+export const publishedAioSlugs = ["d4", "n-s", "k7", "d1", "uw-2", "z5", "uw30", "t3", "k2", "hwc", "f1-y", "k4", "d3", "t1-s", "f6-st"] as const;

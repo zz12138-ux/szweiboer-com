@@ -1576,5 +1576,5 @@ export const transferredLaptops: Record<string, GamingLaptop> = {
   }
 };
 
-export const transferredGamingSlugs = ["x16-pro","nh62","nh63"];
-export const transferredRuggedSlugs = ["lz-156","yz14"];
+export const transferredGamingSlugs = ["nh62","nh63","x16-pro"];
+export const transferredRuggedSlugs = ["yz14","lz-156"];

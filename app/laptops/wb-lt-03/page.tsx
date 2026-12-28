@@ -3,6 +3,7 @@
 import { useState } from "react";
 import "../fd16/product-detail.css";
 import "../product-spec.css";
+import { JsonLd, productFaqJsonLd } from "../../components/StructuredData";
 
 const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
 const title = "15.6-inch Intel Core i9 Business Laptop — OEM / ODM Ready";
@@ -74,7 +75,24 @@ export default function WBLT03Page() {
   const inquiryText = `Hello Weiboer, I would like a quotation for the ${productCode} Intel Core i9 business laptop.`;
   const inquiry = `${whatsapp}${encodeURIComponent(inquiryText)}`;
   return (
-    <main className="detailPage">
+    <>
+      <JsonLd
+        data={productFaqJsonLd(
+          {
+            code: productCode,
+            title: "GX50 15.6-inch Intel Core i9 Business Laptop",
+            h1: title,
+            description:
+              "15.6-inch Intel Core i9-11900H / i9-12900HK business laptop with gigabit RJ45, up to 64GB DDR4, fingerprint unlock and OEM branding.",
+            imagePath: "/laptops/wb-lt-03/gallery/01-hero.webp",
+          },
+          "laptops",
+          "wb-lt-03",
+          faqs,
+          { includeProduct: false },
+        )}
+      />
+      <main className="detailPage">
       <header className="detailHeader">
         <a className="detailLogo" href="/"><img src="/weiboer-logo.png" alt="Weiboer" /></a>
         <nav>
@@ -180,5 +198,6 @@ export default function WBLT03Page() {
         <a href={inquiry} target="_blank" rel="noreferrer">Ask for {productCode} specifications on WhatsApp <b>↗</b></a>
       </section>
     </main>
+    </>
   );
 }

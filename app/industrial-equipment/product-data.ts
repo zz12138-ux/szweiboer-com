@@ -67,3 +67,25 @@ export const industrialProductBySlug: Record<string, IndustrialProduct> = Object
 );
 export const industrialProductSlugs = industrialProducts.map((product) => product.slug);
 export const industrialCommonImages = [1, 2, 3, 4].map((number) => `/assets/images/industrial-equipment/common-${String(number).padStart(2, "0")}.webp`);
+
+export function getIndustrialProductFaqs(product: IndustrialProduct): [string, string][] {
+  const specSummary = product.specs.map(([label, value]) => `${label}: ${value}`).join("; ");
+  return [
+    [
+      `What are the listed hardware specifications for ${product.code}?`,
+      `${product.name} (${product.segment.toLowerCase()}) lists ${specSummary}.`,
+    ],
+    [
+      `What configuration details should buyers confirm before sampling ${product.code}?`,
+      product.note,
+    ],
+    [
+      `Does Weiboer support OEM branding and custom configuration on ${product.code}?`,
+      `Yes. Logo printing, boot-screen branding, packaging customization and target hardware configuration are confirmed on the quotation and pre-production sample for ${product.code}.`,
+    ],
+    [
+      `How are minimum order quantity and lead time confirmed for ${product.code}?`,
+      `MOQ and delivery lead time depend on the selected cellular band, barcode scanner module, memory tier and customization scope, and are confirmed in writing on your quotation.`,
+    ],
+  ];
+}

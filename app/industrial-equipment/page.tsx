@@ -15,6 +15,13 @@ import { industrialProducts } from "./product-data";
 
 import { transferredLaptops, transferredRuggedSlugs } from "../laptops/transferred-catalog";
 
+const handheldOrder = ["kp-68", "kp-26", "kp-58", "ks-10", "ks-20", "kp-36", "kp-18"];
+const orderedIndustrialProducts = [...industrialProducts].sort((a, b) => {
+  const ai = handheldOrder.indexOf(a.slug);
+  const bi = handheldOrder.indexOf(b.slug);
+  return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
+});
+
 const inquiry = "https://api.whatsapp.com/send/?phone=8613556351212&text=" + encodeURIComponent("Hello Weiboer, I would like to discuss an industrial device project. Please confirm available models, specifications, minimum order quantity and lead time.");
 
 export default function IndustrialEquipmentPage() {
@@ -40,7 +47,7 @@ export default function IndustrialEquipmentPage() {
     <section className="customBar"><b>RUGGED HANDHELDS</b><b>CONFIGURATION CHECK</b><b>BRANDING OPTIONS</b><b>PROJECT INQUIRIES</b></section>
     <section className="laptopCatalog industrialProducts" id="industrial-products" aria-labelledby="industrial-products-title">
       <div className="catalogHeading"><p>RUGGED HANDHELD COLLECTION</p><h2 id="industrial-products-title">Explore the models.<br/><span>Seven distinct models.</span></h2><span className="catalogIntro">Seven rugged handheld and industrial smartphone platforms for barcode scanning, field service and custom B2B deployment.</span></div>
-      <div className="laptopProductGrid">{industrialProducts.map((product, index) => {
+      <div className="laptopProductGrid">{orderedIndustrialProducts.map((product, index) => {
         const cardInquiry = `https://api.whatsapp.com/send/?phone=8613556351212&text=${encodeURIComponent(`Hello Weiboer, I would like a quotation for ${product.code}.`)}`;
         return <article className="modelCard modelCardClickable" key={product.slug}>
           <a className="modelImage" href={`/industrial-equipment/${product.slug}/`} aria-label={`View ${product.code} details`}>
@@ -76,7 +83,13 @@ export default function IndustrialEquipmentPage() {
         })}
       </div>
     </section>
-    <CategorySeoContent category="industrial" />
+    <CategorySeoContent
+      category="industrial"
+      items={[
+        ...orderedIndustrialProducts.map((product) => ({ code: product.code, name: product.name, path: `/industrial-equipment/${product.slug}/` })),
+        ...transferredRuggedSlugs.map((slug) => ({ code: transferredLaptops[slug].code, name: transferredLaptops[slug].h1, path: `/laptops/${slug}/` })),
+      ]}
+    />
     <section className="catalogCta" data-track-scope="industrial-catalog"><p>CAN&apos;T FIND THE EXACT CONFIGURATION?</p><h2>Tell us your target.<br/><span>We will match the platform.</span></h2><a href={inquiry} target="_blank" rel="noreferrer">Chat on WhatsApp <b>↗</b></a></section>
   </main>;
 }

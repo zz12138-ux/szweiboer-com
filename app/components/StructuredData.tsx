@@ -19,14 +19,48 @@ type ProductJsonLdOptions = {
   includeProduct?: boolean;
 };
 
+type CatalogListItem = {
+  code: string;
+  name: string;
+  path: string;
+};
+
 const origin = "https://www.szweiboer.com";
+
+function buildOrganizationEntity() {
+  return {
+    "@type": "Organization",
+    "@id": `${origin}/#organization`,
+    name: "Weiboer",
+    legalName: "Shenzhen Weiboer Digital Co., Ltd.",
+    url: `${origin}/`,
+    logo: `${origin}/weiboer-logo.png`,
+    description:
+      "Shenzhen-based B2B OEM and ODM supplier of business laptops, gaming laptops, dual-screen laptops, mini PCs, Android tablets, projectors, portable monitors, smartphones, all-in-one PCs and rugged industrial handheld devices.",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Shenzhen",
+      addressRegion: "Guangdong",
+      addressCountry: "CN",
+    },
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "B2B OEM/ODM Sales",
+        telephone: "+86-135-5635-1212",
+        url: "https://api.whatsapp.com/send/?phone=8613556351212",
+        availableLanguage: ["English", "Chinese"],
+      },
+    ],
+  };
+}
 
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", "@id": `${origin}/#organization`, name: "Weiboer", url: origin, logo: `${origin}/weiboer-logo.png` },
-      { "@type": "WebSite", "@id": `${origin}/#website`, name: "Weiboer", url: origin, publisher: { "@id": `${origin}/#organization` } },
+      buildOrganizationEntity(),
+      { "@type": "WebSite", "@id": `${origin}/#website`, name: "Weiboer", url: `${origin}/`, publisher: { "@id": `${origin}/#organization` } },
     ],
   };
 }
@@ -67,64 +101,124 @@ export function JsonLd({ data }: { data: unknown }) {
 }
 
 export function GlobalStructuredData() {
+  const data = organizationJsonLd();
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
+}
+
+export function ProductStructuredData({
+  product,
+  category,
+  slug,
+  faqs,
+}: {
+  product: ProductLike;
+  category: string;
+  slug: string;
+  faqs?: [string, string][];
+}) {
+  const basePath = `${origin}/${category}/${slug}`;
+  const url = `${basePath}/`;
+  const imageUrl = product.imagePath ? `${origin}${product.imagePath}` : `${basePath}/gallery/01-main.webp`;
+  const graph: Record<string, unknown>[] = [
+    {
+      "@type": "Product",
+      "@id": `${url}#product`,
+      name: product.h1 || product.title,
+      sku: product.code,
+      brand: { "@type": "Brand", name: "Weiboer" },
+      description: product.description,
+      image: [imageUrl],
+      url,
+      category,
+      additionalProperty: (product.highlights || []).map((value) => ({
+        "@type": "PropertyValue",
+        name: "Feature",
+        value,
+      })),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${origin}/` },
+        { "@type": "ListItem", position: 2, name: category.replaceAll("-", " "), item: `${origin}/${category}/` },
+        { "@type": "ListItem", position: 3, name: product.code, item: url },
+      ],
+    },
+  ];
+  if (faqs && faqs.length > 0) {
+    graph.push({
+      "@type": "FAQPage",
+      mainEntity: faqs.map(([question, answer]) => ({
+        "@type": "Question",
+        name: question,
+        acceptedAnswer: { "@type": "Answer", text: answer },
+      })),
+    });
+  }
   const data = {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": `${origin}/#organization`,
-        name: "Weiboer",
-        url: origin,
-        logo: `${origin}/weiboer-logo.png`,
-      },
-      {
-        "@type": "WebSite",
-        "@id": `${origin}/#website`,
-        name: "Weiboer",
-        url: origin,
-        publisher: { "@id": `${origin}/#organization` },
-      },
-    ],
+    "@graph": graph,
   };
 
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
-export function ProductStructuredData({ product, category, slug }: { product: ProductLike; category: string; slug: string }) {
-  const basePath = `${origin}/${category}/${slug}`;
-  const url = `${basePath}/`;
-  const imageUrl = product.imagePath ? `${origin}${product.imagePath}` : `${basePath}/gallery/01-main.webp`;
-  const data = {
+export function categoryItemListJsonLd({
+  name,
+  description,
+  urlPath,
+  items,
+  breadcrumbItems,
+}: {
+  name: string;
+  description: string;
+  urlPath: string;
+  items: CatalogListItem[];
+  breadcrumbItems?: BreadcrumbItem[];
+}) {
+  const normalizedUrlPath = withSlash(urlPath);
+  const url = `${origin}${normalizedUrlPath}`;
+  const crumbs = breadcrumbItems || [
+    { name: "Home", path: "/" },
+    { name, path: normalizedUrlPath },
+  ];
+  return {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Product",
-        "@id": `${url}#product`,
-        name: product.h1 || product.title,
-        sku: product.code,
-        brand: { "@type": "Brand", name: "Weiboer" },
-        description: product.description,
-        image: [imageUrl],
+        "@type": "CollectionPage",
+        "@id": `${url}#collection`,
+        name,
+        description,
         url,
-        category,
-        additionalProperty: (product.highlights || []).map((value) => ({
-          "@type": "PropertyValue",
-          name: "Feature",
-          value,
+        isPartOf: { "@id": `${origin}/#website` },
+        about: { "@id": `${origin}/#organization` },
+        mainEntity: { "@id": `${url}#itemlist` },
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${url}#itemlist`,
+        name: `${name} Catalog`,
+        numberOfItems: items.length,
+        itemListOrder: "https://schema.org/ItemListOrderDescending",
+        itemListElement: items.map((item, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: `${item.code} — ${item.name}`,
+          url: `${origin}${withSlash(item.path)}`,
         })),
       },
       {
         "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: `${origin}/` },
-          { "@type": "ListItem", position: 2, name: category.replaceAll("-", " "), item: `${origin}/${category}/` },
-          { "@type": "ListItem", position: 3, name: product.code, item: url },
-        ],
+        itemListElement: crumbs.map((crumb, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: crumb.name,
+          item: `${origin}${withSlash(crumb.path)}`,
+        })),
       },
     ],
   };
-
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
 export function BreadcrumbStructuredData({ items }: { items: BreadcrumbItem[] }) {

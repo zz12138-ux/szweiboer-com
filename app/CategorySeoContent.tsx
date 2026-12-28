@@ -1,13 +1,415 @@
-type CategoryKey = "laptops" | "gaming" | "mini-pcs" | "tablets" | "projectors" | "portable-monitors" | "phones" | "all-in-one-pcs" | "industrial";
-const content: Record<CategoryKey, { label: string; heading: string; body: string; checklist: string[]; links: Array<[string, string]> }> = {
-  laptops: { label: "OEM BUSINESS LAPTOPS", heading: "Private-label laptops for your market.", body: "For a private-label laptop, start with a sample and check the logo placement, keyboard layout and startup screen. Ask for separate pricing for the device and branded packaging. Choose the processor, memory, storage, keyboard language, logo and packaging around your market. Samples and final production configurations are confirmed with the B2B team before manufacturing.", checklist: ["CPU, memory and SSD configuration", "Keyboard language and boot logo", "MOQ and production lead time", "Private-label packaging and manuals"], links: [["Dual-Screen Laptop OEM", "/dual-screen-laptop-oem/"], ["Gaming Laptops", "/gaming-laptops/"], ["Mini PCs", "/mini-pcs/"], ["Wholesale laptops for resellers", "/wholesale-laptops/"]] },
-  gaming: { label: "GAMING LAPTOP OEM", heading: "Choose an RTX platform before you lock your sample.", body: "Compare the GPU power target, screen specification, cooling layout, memory and storage before sampling an OEM gaming laptop. Weiboer supports brands, distributors and system integrators that need to align the final configuration, logo, keyboard language and packaging before bulk production.", checklist: ["GPU model, TGP and final graphics option", "Panel resolution, refresh rate, brightness and color", "Cooling, keyboard, battery and port requirements", "Sample configuration, branding, packaging and target quantity"], links: [["Colorful X18 MAX", "/laptops/wb-lt-05/"], ["Colorful G16 Pro", "/laptops/wb-lt-06/"], ["Colorful P16 Pro", "/laptops/p16-pro/"], ["BYD16", "/laptops/wb-lt-08/"], ["AH16 RTX 4060", "/laptops/ah16/"], ["Request an OEM gaming quote", "/#quote"]] },
-  "mini-pcs": { label: "MINI PC MANUFACTURER", heading: "Mini PC wholesale and OEM configurations.", body: "Weiboer mini PCs are configurable for office workstations, digital signage, POS, education, remote work and entertainment projects. The range includes AMD Ryzen platforms, Intel N-series systems and discrete-GPU mini PCs. Compare the N5 for dual LAN deployments with the EXR1 for AMD Ryzen projects. Request sample terms and volume pricing against the same memory and storage requirements.", checklist: ["CPU and integrated or discrete graphics", "Memory, M.2 and expansion options", "Display outputs and network ports", "Logo, boot logo and packaging"], links: [["N5 · Intel N95, N100 or N150", "/mini-pcs/wb-mc-02/"], ["EXR1 · AMD Ryzen", "/mini-pcs/wb-mc-01/"], ["Windows or Linux for N5 mini PCs?", "/blog/mini-pc-os-choice-windows-linux-buyer-guide/"], ["Android Tablets", "/tablets/"], ["Request a platform shortlist", "/#quote"]] },
-  tablets: { label: "ANDROID TABLET OEM", heading: "Android tablets for business, education and retail.", body: "Weiboer provides Android tablet platforms from compact kids learning tablets to larger 4G camera tablets. Buyers can compare screen size, Android version, storage, camera, cellular connectivity and battery before selecting a private-label configuration for their market.", checklist: ["Android version and chipset", "Display size, storage and camera", "WiFi, 4G SIM and Bluetooth", "Education, kids and business use cases"], links: [["Browse Android Tablets", "/tablets/"], ["Mini PCs", "/mini-pcs/"], ["Request tablet specifications", "/#quote"]] },
-  projectors: { label: "SMART LED PROJECTOR OEM", heading: "Portable projector platforms for home theater and retail.", body: "Our projector range covers smart mini projectors, portable LED models and home theater platforms. When comparing a projector, confirm native resolution, ANSI brightness, supported input, throw distance, operating system, keystone and connectivity rather than relying on headline claims alone.", checklist: ["Native resolution versus supported input", "ANSI brightness and projection size", "Android, HDMI, USB and wireless options", "Logo, packaging and target-market compliance"], links: [["Browse Projectors", "/projectors/"], ["Portable Monitors", "/portable-monitors/"], ["Request projector options", "/#quote"]] },
-  "portable-monitors": { label: "PORTABLE MONITOR OEM", heading: "USB-C portable displays for mobile workstations.", body: "Weiboer portable monitor platforms support laptop extension, dual-screen and multi-screen workstation programs. Available configurations cover 13.3-inch to 16-inch IPS displays, USB-C connectivity and custom logo or private-label packaging. Confirm the exact panel, ports, touch and power behavior before production.", checklist: ["Screen size, resolution and refresh rate", "USB-C power and video compatibility", "Touch, speakers and battery options", "Private mold, logo and packaging"], links: [["Browse Portable Monitors", "/portable-monitors/"], ["Laptops", "/laptops/"], ["Request a display shortlist", "/#quote"]] },
-  phones: { label: "ANDROID PHONE OEM", heading: "Android phone platforms for private-label programs.", body: "Weiboer phone platforms cover everyday Android phones, curved-display designs and rugged outdoor models. Compare display, Android version, chipset, memory, storage, cameras, battery, network bands and protection features before approving a sample for your market.", checklist: ["Android version, chipset and memory", "Display size, resolution and camera", "4G bands, dual-SIM and storage", "Battery, IP protection, logo and packaging"], links: [["All-in-One PCs", "/all-in-one-pcs/"], ["Laptops", "/laptops/"], ["Request phone specifications", "/#quote"]] },
-  industrial: { label: "INDUSTRIAL EQUIPMENT OEM", heading: "Rugged handhelds and project-based industrial devices.", body: "Weiboer supplies rugged handheld terminals for warehouse, logistics and field-service projects, and can take industrial tablet and laptop inquiries. Confirm the model, configuration, branding and packaging with the B2B team before sampling or quotation.", checklist: ["Rugged handheld model and configuration", "Scanner, connectivity and software requirements", "Logo, packaging and target quantity", "Certifications and durability rating confirmed per model"], links: [["KP-18 mobile computer", "/industrial-equipment/kp-18/"], ["KS-10 IP68 and drop tests", "/blog/ks10-rugged-phone-ip68-drop-resistance-explainer/"], ["Industrial tablets and laptops", "/#quote"], ["Request an industrial quote", "/#about"]] },
-  "all-in-one-pcs": { label: "ALL-IN-ONE PC OEM", heading: "Integrated desktop platforms for office and retail programs.", body: "Weiboer all-in-one PC platforms combine display, computer housing and stand in one desktop device. Compare ultrawide 34-inch, 21.5-inch, 23.8-inch and 24/27-inch options, then confirm CPU, memory, storage, operating system, ports and packaging before production.", checklist: ["Display size, aspect ratio and resolution", "Intel CPU and integrated graphics option", "Memory, SSD and operating system", "Ports, chassis, logo and packaging"], links: [["Phones", "/phones/"], ["Mini PCs", "/mini-pcs/"], ["Request AIO specifications", "/#quote"]] },
+import { categoryItemListJsonLd, JsonLd } from "./components/StructuredData";
+
+type CategoryKey =
+  | "laptops"
+  | "gaming"
+  | "mini-pcs"
+  | "tablets"
+  | "projectors"
+  | "portable-monitors"
+  | "phones"
+  | "all-in-one-pcs"
+  | "industrial";
+
+type CategoryItemInput = {
+  code: string;
+  name: string;
+  path: string;
 };
-export default function CategorySeoContent({ category }: { category: CategoryKey }) { const item = content[category]; return <section className="categorySeoBlock" aria-labelledby={`${category}-seo-heading`}><p className="categorySeoLabel">{item.label} · BUYER GUIDE</p><div className="categorySeoGrid"><div><h2 id={`${category}-seo-heading`}>{item.heading}</h2><p>{item.body}</p></div><aside className="categorySeoAside"><h3>What buyers should confirm</h3><ul>{item.checklist.map((point) => <li key={point}>{point}</li>)}</ul></aside></div><div className="categorySeoLinks">{item.links.map(([label, href]) => <a key={href} href={href}>{label} ↗</a>)}</div></section>; }
+
+type CategoryEntry = {
+  name: string;
+  urlPath: string;
+  label: string;
+  heading: string;
+  body: string;
+  checklist: string[];
+  faqs: Array<[string, string]>;
+  links: Array<[string, string]>;
+};
+
+const content: Record<CategoryKey, CategoryEntry> = {
+  laptops: {
+    name: "OEM & ODM Laptops",
+    urlPath: "/laptops/",
+    label: "OEM BUSINESS & DUAL-SCREEN LAPTOPS",
+    heading: "Private-label laptops matched to real B2B workloads.",
+    body: "Weiboer supplies low-MOQ OEM and ODM laptops spanning Intel Core i9 corporate notebooks (GX50), Intel Core i5/i7 office fleets (NUC GR180), integrated dual-screen notebooks (DS15, FD16, DS16) and compact 10-to-11.6-inch Yoga 2-in-1 platforms (YG11, P10, TX11). Sample orders start from 1 unit on most models, with body logo, BIOS boot screen, multi-language keyboard printing and retail packaging confirmed before bulk manufacturing.",
+    checklist: [
+      "CPU tier, DDR4/DDR5 slots and M.2 SSD layout",
+      "Regional keyboard printing, BIOS boot logo and OS image",
+      "Sample MOQ, bulk price tiers and production lead time",
+      "Adapter plug standard, retail box artwork and manual language",
+    ],
+    faqs: [
+      [
+        "Which Weiboer laptop platforms fit corporate office vs education or mobile productivity?",
+        "GX50 (Core i9 with RJ45) and NUC GR180 (Core i5-1235U / i7-13620H) fit corporate and reseller office fleets; DS15, FD16 and DS16 serve dual-screen productivity; YG11, YG10, P10 and S15 target compact education and student programs.",
+      ],
+      [
+        "What is the typical sample MOQ and lead time for OEM laptops?",
+        "Most laptop platforms support 1-piece sample evaluation (selected entry models list 2–5 pieces). Standard unbranded builds typically ship in about 7–15 days, while custom keyboard layouts, logos and bulk schedules are confirmed on quotation.",
+      ],
+      [
+        "What OEM customizations can be verified on a pre-production laptop sample?",
+        "Buyers can verify laser or silk-screen chassis logos, custom BIOS startup logos, regional keyboard language printing, RAM/SSD/OS configuration and custom retail packaging.",
+      ],
+    ],
+    links: [
+      ["GX50 Core i9 Business Laptop", "/laptops/wb-lt-03/"],
+      ["DS15 15.6\" + 7\" Dual-Screen", "/laptops/wb-lt-04/"],
+      ["NUC GR180 Core i5/i7 Laptop", "/laptops/wb-lt-02/"],
+      ["Dual-Screen Laptop OEM", "/dual-screen-laptop-oem/"],
+      ["Gaming Laptops", "/gaming-laptops/"],
+      ["Laptop OEM Quote Checklist", "/blog/weiboer-laptop-oem-supplier-quote-checklist/"],
+    ],
+  },
+  gaming: {
+    name: "OEM Gaming Laptops",
+    urlPath: "/gaming-laptops/",
+    label: "GAMING LAPTOP OEM",
+    heading: "Choose an RTX platform and verify TGP before locking your sample.",
+    body: "Weiboer OEM gaming laptops cover RTX 3060, RTX 4050/4060 and RTX 5060/5070/5070 Ti/5090 platforms across 16-inch, 17.3-inch and 18-inch high-refresh displays—led by Colorful G16 Pro, BYD16, Colorful X16, AH16 and Colorful X18 MAX. Always compare GPU TGP wattage, panel resolution/refresh rate, cooling layout and adapter rating on an approved sample before bulk production.",
+    checklist: [
+      "Exact GPU model, VRAM and sustained TGP power budget",
+      "Panel resolution (FHD / 2K / 2.5K / 4K) and refresh rate (144Hz–300Hz)",
+      "Cooling architecture, MUX / direct-GPU mode and power adapter wattage",
+      "Per-key or zone RGB keyboard language, boot logo and retail box",
+    ],
+    faqs: [
+      [
+        "Which RTX gaming laptop tiers are available in Weiboer's catalog?",
+        "Entry and mid-tier reseller builds include JZ58 (RTX 3060), NH60 (RTX 4050), AH16 (RTX 4060) and BYD16 (RTX 5060), while high-end platforms include Colorful X16 (RTX 5070), Colorful G16 Pro (RTX 5070 Ti / 5090) and 18-inch Colorful X18 MAX (RTX 5090).",
+      ],
+      [
+        "Why should B2B buyers confirm GPU TGP in addition to the GPU name?",
+        "Two laptops with the same RTX GPU chip can perform very differently depending on thermal design and TGP power limits (such as 115W vs 140W vs 175W). Confirm the exact TGP and power brick rating on your quotation.",
+      ],
+      [
+        "Can gaming laptops be ordered as 1-unit evaluation samples?",
+        "Yes. Gaming laptop platforms list 1-piece sample availability so brands and system integrators can benchmark thermals, display panels and BIOS settings before volume orders.",
+      ],
+    ],
+    links: [
+      ["Colorful G16 Pro (RTX 5070 Ti / 5090)", "/laptops/wb-lt-06/"],
+      ["BYD16 (RTX 5060)", "/laptops/wb-lt-08/"],
+      ["Colorful X16 (RTX 5070)", "/laptops/wb-lt-07/"],
+      ["AH16 (RTX 4060)", "/laptops/ah16/"],
+      ["Colorful X18 MAX (18\" RTX 5090)", "/laptops/wb-lt-05/"],
+      ["GPU TGP Buyer Guide", "/blog/gaming-laptop-gpu-tgp-guide/"],
+    ],
+  },
+  "mini-pcs": {
+    name: "OEM & Industrial Mini PCs",
+    urlPath: "/mini-pcs/",
+    label: "MINI PC MANUFACTURER",
+    heading: "Compact office, discrete-GPU and fanless industrial mini PCs.",
+    body: "Weiboer mini PCs cover five distinct B2B deployment profiles: AMD Ryzen DDR5 office workstations (EXR1), discrete RTX 4060 Ti / 5070 compact gaming systems (Mini Desktop), Intel N95/N100/N150 commercial desktops (N1, N5) and fanless aluminum industrial controllers with dual 2.5G LAN and 6× RS232 COM ports (MK800). Compare RAM slot layout, M.2 2242 vs 2280 bays and BIOS auto-power-on options before sampling.",
+    checklist: [
+      "CPU family and active cooling vs fanless finned chassis",
+      "SO-DIMM slots vs soldered LPDDR5 and M.2 2242 / 2280 / SATA bays",
+      "HDMI / DisplayPort multi-screen output, 2.5G LAN and RS232 COM ports",
+      "PXE boot, Wake-on-LAN, auto power-on, OS preload and chassis branding",
+    ],
+    faqs: [
+      [
+        "Which Weiboer mini PC fits industrial serial-port or kiosk control?",
+        "MK800 (/mini-pcs/wb-mc-05/) is a fanless aluminum industrial mini PC featuring dual Intel 2.5G LAN, 6× DB9 RS232 serial ports, PXE boot, Wake-on-LAN and automatic power-on.",
+      ],
+      [
+        "How do N5, N1 and EXR1 differ for commercial office deployments?",
+        "N5 provides Intel N95/N100/N150 with soldered 12GB LPDDR5, dual LAN and triple-display output; N1 pairs Intel N150 with upgradeable DDR4 up to 64GB; EXR1 steps up to 6-core/8-core AMD Ryzen HS processors with dual-channel DDR5.",
+      ],
+      [
+        "Do Weiboer mini PCs support Windows Pro, Linux and custom BIOS defaults?",
+        "Yes. Platforms list Windows 10 Pro, Windows 11 Pro and Linux/Ubuntu support; confirm OS licensing, preload images and BIOS boot settings in writing before sampling.",
+      ],
+    ],
+    links: [
+      ["EXR1 · AMD Ryzen Mini PC", "/mini-pcs/wb-mc-01/"],
+      ["MK800 · Fanless 6× RS232 Industrial PC", "/mini-pcs/wb-mc-05/"],
+      ["N5 · Dual-LAN Intel N95/N100/N150", "/mini-pcs/wb-mc-02/"],
+      ["Mini Desktop · RTX 5070 Mini PC", "/mini-pcs/wb-mc-04/"],
+      ["Mini PC Picks by Use Case", "/blog/mini-pc-picks-by-use-case/"],
+    ],
+  },
+  tablets: {
+    name: "OEM Android Tablets",
+    urlPath: "/tablets/",
+    label: "ANDROID TABLET OEM",
+    heading: "4G business, classroom and kids learning Android tablets.",
+    body: "Weiboer supplies five active Android tablet platforms for education, field operations and retail programs: IP17 (10.1-inch 4G tablet), KM03 (7-inch kids learning tablet), R17 (10.1-inch 4G business tablet), GT70 (11.97-inch 6GB/256GB 4G tablet) and GT35 (10.95-inch Android 14 Wi-Fi learning tablet). Always confirm exact Android build, regional LTE bands, RAM/ROM tier and protective accessories on your pre-production sample.",
+    checklist: [
+      "Confirmed Android OS build and app/MDM compatibility",
+      "Screen size, IPS resolution, RAM/ROM tier and TF expansion",
+      "Wi-Fi-only vs 4G LTE regional SIM band support",
+      "Boot animation, rear housing logo, kids bumper case and retail box",
+    ],
+    faqs: [
+      [
+        "Which Weiboer tablets support 4G cellular SIM connectivity?",
+        "IP17 (10.1-inch), R17 (10.1-inch) and GT70 (11.97-inch) list 4G cellular + Wi-Fi support, while GT35 (10.95-inch Android 14) and KM03 (7-inch kids tablet) target Wi-Fi deployments.",
+      ],
+      [
+        "What should buyers verify before approving an Android tablet sample?",
+        "Verify the exact Android OS version shipped on the board, regional 4G carrier bands if cellular is used, physical storage capacity, battery runtime under your app workload, and certification needs for your destination market.",
+      ],
+      [
+        "Can Weiboer preload custom apps or boot animations for school and enterprise rollouts?",
+        "Yes. Custom boot logos, system language defaults, pre-installed APK workflows and private-label packaging can be scoped during quotation and verified on the sample unit.",
+      ],
+    ],
+    links: [
+      ["IP17 · 10.1\" 4G Android Tablet", "/tablets/wb-tb-03/"],
+      ["GT70 · 11.97\" 6GB/256GB 4G Tablet", "/tablets/wb-tb-02/"],
+      ["GT35 · 10.95\" Android 14 Tablet", "/tablets/wb-tb-01/"],
+      ["KM03 · 7\" Kids Educational Tablet", "/tablets/wb-tb-05/"],
+      ["Tablet RAM & Storage Buyer Guide", "/blog/tablet-ram-storage-buyer-guide/"],
+    ],
+  },
+  projectors: {
+    name: "OEM Smart LED Projectors",
+    urlPath: "/projectors/",
+    label: "SMART LED PROJECTOR OEM",
+    heading: "Portable smart and pocket projectors verified by native specs.",
+    body: "Weiboer offers four active LED projector platforms ordered by B2B buyer demand: M6 (380 ANSI 720P pocket projector), HY300 PRO (Android 13 portable projector), HY320 mini (200 ANSI 720P 180-degree rotating Android 11 projector) and YG300 (entry gift/retail mini projector). Always distinguish physical native resolution and measured ANSI lumens from decoded input claims before placing bulk orders.",
+    checklist: [
+      "Physical native resolution vs maximum supported 1080P/4K input",
+      "Measured ANSI lumens, throw ratio and target room lighting",
+      "Built-in Android version, Wi-Fi/Bluetooth and HDMI/USB port list",
+      "Regional power cord, remote control, body logo and color box",
+    ],
+    faqs: [
+      [
+        "What is the difference between native resolution and supported resolution on projector quotes?",
+        "Native resolution is the actual physical pixel count projected by the LCD/DLP panel (such as 1280×720 on M6 and HY320 mini), whereas supported resolution only indicates the video signal the mainboard can decode and downscale.",
+      ],
+      [
+        "Which projector models fit portable retail vs entry promotional bundles?",
+        "M6 (380 ANSI pocket format), HY300 PRO and HY320 mini (180° rotating stand) fit smart home and portable retail lines, while YG300 (MOQ 10 sets) serves entry-level gift and promotional price points.",
+      ],
+      [
+        "What sample checks reduce returns on private-label projectors?",
+        "Test focus uniformity at corners, automatic keystone sharpness loss, fan noise, Wi-Fi streaming stability and HDMI compatibility with target laptops or streaming sticks.",
+      ],
+    ],
+    links: [
+      ["M6 · 380 ANSI Pocket 720P Projector", "/projectors/wb-pj-04/"],
+      ["HY300 PRO · Android 13 Mini Projector", "/projectors/wb-pj-01/"],
+      ["HY320 mini · 180° Rotating Projector", "/projectors/wb-pj-03/"],
+      ["Native 720p vs 1080p Buyer Guide", "/blog/projector-native-resolution-screen-size-guide/"],
+    ],
+  },
+  "portable-monitors": {
+    name: "USB-C Portable Monitors",
+    urlPath: "/portable-monitors/",
+    label: "PORTABLE MONITOR OEM",
+    heading: "Single-panel and triple-screen USB-C displays for mobile work.",
+    body: "Weiboer portable monitor platforms span 13.3-inch to 16-inch IPS displays (1920×1080 and 1920×1200 16:10 options), dual-USB-C single-cable travel screens and multi-screen laptop extenders (WB-MN-01 through WB-MN-06). Confirm USB-C DisplayPort Alt Mode signaling, pass-through PD power behavior, included cables and folding cover or kickstand design on your sample.",
+    checklist: [
+      "Panel size (13.3\"–16\"), aspect ratio (16:9 vs 16:10) and brightness",
+      "Full-function USB-C DP Alt Mode + PD pass-through vs HDMI input",
+      "Single portable screen vs clip-on dual/triple laptop extender mechanics",
+      "Included USB-C/HDMI cables, protective sleeve, logo and retail box",
+    ],
+    faqs: [
+      [
+        "What host laptop port is required for single-cable USB-C portable monitors?",
+        "Single-cable video + power requires a host USB-C port supporting DisplayPort Alt Mode (or Thunderbolt). For laptops with data-only USB-C, confirm HDMI + USB power cable combinations in the retail box.",
+      ],
+      [
+        "Which sizes and aspect ratios are available in the portable monitor catalog?",
+        "Current platforms cover compact 13.3-inch 1920×1200 16:10 displays (WB-MN-05, WB-MN-06) and multi-size 14/15.6/16-inch portable and laptop-extender families (WB-MN-01 through WB-MN-04).",
+      ],
+      [
+        "Can cables, folio covers and OSD startup logos be customized?",
+        "Yes. Housing logos, OSD startup splash screens, magnetic folio stands, bundled cables and custom drop-tested retail packaging can be specified on OEM quotations.",
+      ],
+    ],
+    links: [
+      ["WB-MN-02 · Multi-Size USB-C Monitor", "/portable-monitors/wb-mn-02/"],
+      ["WB-MN-03 · Triple-Laptop Extender", "/portable-monitors/wb-mn-03/"],
+      ["WB-MN-01 · 1920×1200 Dual USB-C", "/portable-monitors/wb-mn-01/"],
+      ["Portable Monitor Picks by Setup", "/blog/portable-monitor-picks-by-setup/"],
+    ],
+  },
+  phones: {
+    name: "Private-Label & Rugged Android Phones",
+    urlPath: "/phones/",
+    label: "ANDROID PHONE OEM",
+    heading: "Entry 4G smartphones and IP68 rugged outdoor phones.",
+    body: "Weiboer Android smartphone platforms cover cost-effective 4G private-label handsets (A56, CAMON50 PRO curved-screen) and high-capacity IP68 rugged outdoor smartphones (X16, X27). Before approving bulk production, always match exact LTE/5G frequency bands to target destination carriers and verify chipset, RAM/ROM and charger standards on a working sample.",
+    checklist: [
+      "Destination country 4G LTE / 5G band compatibility per carrier",
+      "Verified SoC, physical RAM/ROM capacity and Android build",
+      "Standard slim handset vs IP68 rugged housing and battery mAh",
+      "IMEI/regulatory requirements, boot logo, charger plug and box",
+    ],
+    faqs: [
+      [
+        "How are Weiboer's four phone platforms positioned for B2B buyers?",
+        "A56 and CAMON50 PRO serve entry and curved-display retail smartphone programs, while X16 and X27 provide ruggedized outdoor builds (alongside KS-10 and KS-20 in the industrial catalog).",
+      ],
+      [
+        "Why is regional cellular band verification mandatory before ordering phones?",
+        "Carrier LTE bands differ across Latin America, Europe, Africa, the Middle East and Asia. Always send your target country and carriers so the exact radio SKU can be confirmed before sampling.",
+      ],
+      [
+        "What is the sample MOQ for Android smartphone platforms?",
+        "Phone listings support low-MOQ sample evaluation (1 to 2 pieces depending on model) so buyers can run live SIM carrier, camera and battery tests first.",
+      ],
+    ],
+    links: [
+      ["Entry 4G Phones: A56 vs Camon50 Pro", "/blog/entry-level-4g-android-phone-oem-buyer-guide/"],
+      ["Rugged Phone Picks: X27, X16, KS-20, KS-10", "/blog/rugged-phone-picks-x27-x16-ks20-ks10/"],
+      ["Industrial Handhelds & Rugged Phones", "/industrial-equipment/"],
+    ],
+  },
+  industrial: {
+    name: "Industrial Equipment, Rugged Handhelds & Laptops",
+    urlPath: "/industrial-equipment/",
+    label: "INDUSTRIAL EQUIPMENT OEM",
+    heading: "Rugged barcode PDAs, industrial smartphones and rugged laptops.",
+    body: "Weiboer supplies seven rugged Android handheld and smartphone platforms—led by KP-68, KP-26, KP-58, KS-10, KS-20, KP-36 (physical keypad) and KP-18—plus rugged industrial laptops YZ14 and LZ-156 for warehouse picking, logistics, field service and fleet programs. Confirm the 1D/2D scan engine module (e.g., CM60), NFC read behavior, 4G/5G sub-version and cradle accessories on a sample unit.",
+    checklist: [
+      "Exact 1D/2D barcode scan engine part number and trigger layout",
+      "Touchscreen PDA vs physical keypad (KP-36) vs rugged laptop (YZ14 / LZ-156)",
+      "4G vs 5G sub-version chipset, battery capacity and charging dock",
+      "Ingress protection documentation, MDM/SDK needs and housing logo",
+    ],
+    faqs: [
+      [
+        "Which rugged handheld should warehouse vs field-service buyers test first?",
+        "Choose KP-36 when operators wear gloves and type quantities on a physical keypad; test KP-68, KP-26 or KP-58 for 5.5-to-6.5-inch touchscreen 2D barcode workflows; pick KS-10 or KS-20 for large-battery 6.8-inch rugged smartphone use; or evaluate YZ14 and LZ-156 for rugged Windows laptops.",
+      ],
+      [
+        "Why do KS-10 and KS-20 list both 4G and 5G specifications?",
+        "Both families ship in separate 4G and 5G hardware sub-versions that use different MediaTek chipsets and battery capacities (for example, 9600mAh on KS-10 4G vs 6200mAh on 5G). Lock the exact sub-version on your quotation.",
+      ],
+      [
+        "How should buyers test barcode scanners before bulk deployment?",
+        "Run your actual WMS or field app against clean, faded and shrink-wrapped labels, verify keyboard-wedge or broadcast intent output, and confirm desktop cradle accessories on the approved sample.",
+      ],
+    ],
+    links: [
+      ["KP-68 Rugged Mobile Computer", "/industrial-equipment/kp-68/"],
+      ["KP-26 Industrial Handheld PDA", "/industrial-equipment/kp-26/"],
+      ["KP-36 Keypad Industrial PDA", "/industrial-equipment/kp-36/"],
+      ["YZ14 Rugged Laptop", "/laptops/yz14/"],
+      ["LZ-156 15.6\" Rugged Laptop", "/laptops/lz-156/"],
+      ["Rugged Handheld OEM Buyer Guide", "/blog/rugged-handheld-terminal-oem-buyer-guide/"],
+    ],
+  },
+  "all-in-one-pcs": {
+    name: "OEM All-in-One Desktop PCs",
+    urlPath: "/all-in-one-pcs/",
+    label: "ALL-IN-ONE PC OEM",
+    heading: "21.5-inch to 34-inch integrated desktops for office and retail.",
+    body: "Weiboer supplies fifteen all-in-one desktop PC platforms spanning 21.5-inch, 23.8-inch, 24-inch, 27-inch and 30/34-inch curved ultrawide displays (including D1, D3, D4, UW-2, UW30, HWC, K2, K4, K7, F1-Y, F6-ST, N-S, T1-S, T3 and Z5). Confirm exact CPU generation, DDR3 vs DDR4 memory board, SSD/HDD bays, touch option, webcam/stand type and carton protection before bulk orders.",
+    checklist: [
+      "Screen diagonal (21.5\"–34\"), flat vs curved panel and touch option",
+      "Motherboard CPU socket/generation, DDR3 vs DDR4 RAM and SSD/HDD",
+      "Rear I/O ports, Wi-Fi/Bluetooth, built-in camera and adjustable stand",
+      "Bezel/boot logo customization and reinforced transit carton testing",
+    ],
+    faqs: [
+      [
+        "Which screen sizes are covered across Weiboer's 15 All-in-One PC models?",
+        "The lineup covers 21.5-to-27-inch commercial office and reception desktops (such as D1, D3, D4, HWC, K2, K4, K7) as well as 30-inch and 34-inch curved ultrawide workstations (UW-2, UW30).",
+      ],
+      [
+        "What motherboard details should buyers verify on an AIO PC quotation?",
+        "Because AIO housings can accommodate multiple desktop or mobile boards, confirm the exact Intel Core generation, whether memory is DDR3 or DDR4, SSD + HDD configuration, and power supply wattage.",
+      ],
+      [
+        "What is the minimum order quantity for All-in-One PC samples?",
+        "Most AIO platforms support 1-to-2 piece sample orders so buyers can inspect display quality, thermal acoustics and packaging protection prior to container or pallet shipments.",
+      ],
+    ],
+    links: [
+      ["24\" & 27\" AIO Picks: D4, D3 & D1", "/blog/24-27-inch-all-in-one-picks-d4-d3-d1/"],
+      ["UW-2 Ultrawide AIO Buyer Guide", "/blog/uw-2-ultrawide-all-in-one-pc-buyer-guide/"],
+      ["AIO DDR3 vs DDR4 & SSD Guide", "/blog/all-in-one-pc-ddr3-vs-ddr4-ssd-hdd-buyer-guide/"],
+      ["Mini PC vs All-in-One PC Guide", "/blog/mini-pc-vs-all-in-one-pc-front-desk-guide/"],
+    ],
+  },
+};
+
+export default function CategorySeoContent({
+  category,
+  items,
+}: {
+  category: CategoryKey;
+  items?: CategoryItemInput[];
+}) {
+  const item = content[category];
+  const baseGraph = items?.length
+    ? categoryItemListJsonLd({
+        name: item.name,
+        description: item.body,
+        urlPath: item.urlPath,
+        items,
+      })["@graph"]
+    : [
+        {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.szweiboer.com/" },
+            { "@type": "ListItem", position: 2, name: item.name, item: `https://www.szweiboer.com${item.urlPath}` },
+          ],
+        },
+      ];
+
+  const schemaData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      ...baseGraph,
+      {
+        "@type": "FAQPage",
+        mainEntity: item.faqs.map(([question, answer]) => ({
+          "@type": "Question",
+          name: question,
+          acceptedAnswer: { "@type": "Answer", text: answer },
+        })),
+      },
+    ],
+  };
+
+  return (
+    <>
+      <JsonLd data={schemaData} />
+      <section className="categorySeoBlock" aria-labelledby={`${category}-seo-heading`}>
+        <p className="categorySeoLabel">{item.label} · BUYER GUIDE &amp; FAQ</p>
+        <div className="categorySeoGrid">
+          <div>
+            <h2 id={`${category}-seo-heading`}>{item.heading}</h2>
+            <p>{item.body}</p>
+          </div>
+          <aside className="categorySeoAside">
+            <h3>What buyers should confirm</h3>
+            <ul>
+              {item.checklist.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+          </aside>
+        </div>
+        <div className="categorySeoFaq">
+          {item.faqs.map(([question, answer]) => (
+            <details key={question}>
+              <summary>{question}</summary>
+              <p>{answer}</p>
+            </details>
+          ))}
+        </div>
+        <div className="categorySeoLinks">
+          {item.links.map(([label, href]) => (
+            <a key={href} href={href}>
+              {label} ↗
+            </a>
+          ))}
+        </div>
+      </section>
+    </>
+  );
+}
