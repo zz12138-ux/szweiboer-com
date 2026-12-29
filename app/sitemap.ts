@@ -195,6 +195,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { url: `${base}/blog/gaming-laptop-picks-ah16-nh60-jz58`, changeFrequency: "monthly", priority: 0.75 },
 { url: `${base}/blog/laptop-ddr4-ddr5-so-dimm-memory-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
     { url: `${base}/blog/oem-laptop-mini-pc-tablet-spec-comparison-2026`, changeFrequency: "monthly", priority: 0.85 },
+    { url: `${base}/blog/17-3-18-5-inch-laptop-oem-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
   ];
   return urls.map((entry) => ({ ...entry, url: entry.url.endsWith("/") ? entry.url : `${entry.url}/` }));
 }

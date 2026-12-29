@@ -7544,4 +7544,87 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer KP-68 rugged handheld specification", "/industrial-equipment/kp-68/"]
     ]
   }
+,
+  "17-3-18-5-inch-laptop-oem-buyer-guide": {
+    slug: "17-3-18-5-inch-laptop-oem-buyer-guide",
+    title: "17.3 and 18.5-Inch Laptop OEM Guide: N17, N18 and TU78",
+    description: "Three Weiboer large-screen laptop platforms compared on panel, processor, memory, storage and camera, plus the lines to confirm on a sample.",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    intro: "Most OEM laptop programs start at 14 or 15.6 inches, so buyers who need a 17.3-inch or 18.5-inch chassis often find only one or two platforms to quote. Weiboer lists three: the N17, the N18 and the TU78. They share a large-screen format but differ in panel resolution, processor family and how much of the specification a page leaves open. This guide compares what each page states and marks the lines that belong on a sample confirmation sheet rather than in a catalogue claim.",
+    comparison: {
+      category: "Large-screen laptops",
+      caption: "Weiboer 17.3 and 18.5-inch laptop platforms, as listed on each product page",
+      columns: ["Model", "What the page lists", "MOQ listed"],
+      rows: [
+        ["N17 17.3-inch laptop", "17.3-inch IPS 16:9 1600 × 900 · Intel Celeron N5095 (2.0-2.9GHz, 4 cores) · DDR4 8/16/32GB · M.2 SSD 128GB-2TB · Win 8/10/11 · backlit keyboard", "1 pc listed", "/laptops/n17/"],
+        ["N18 18.5-inch laptop", "18.5-inch LED 16:9 1920 × 1080 · Intel N95 (2.0-3.2GHz, 4 cores) · DDR4-3200 8/16/32GB · M.2 SSD 128GB-2TB · 0.3MP camera · Bluetooth 5.0", "1 pc listed", "/laptops/n18/"],
+        ["TU78 17.3 / 18.5-inch laptop", "17.3-inch model shown, 18.5-inch option listed · 1920 × 1080 display · Windows 10/11 Pro · M.2 SSD 128GB-2TB · dual-band 2.4G/5G Wi-Fi · 2MP camera", "1 pc listed", "/laptops/tu78/"]
+      ],
+      link: "Compare all Weiboer laptop platforms", href: "/laptops/",
+      action: "Request a large-screen laptop OEM quote",
+      prompt: "Name the model or models, the screen size, the CPU and memory you need, sample quantity, destination country and expected order volume."
+    },
+    sections: [
+      {
+        heading: "Three platforms, two screen sizes, three panels",
+        paragraphs: [
+          "The N17 is the 17.3-inch entry. Its page lists a 17.3-inch IPS panel at 16:9 with a 1600 × 900 resolution. The N18 moves up to an 18.5-inch LED panel at 16:9 with a 1920 × 1080 resolution. The TU78 is a platform rather than a single model: its page states that the 17.3-inch unit is the one pictured, that an 18.5-inch option is listed, and that the display resolution is 1920 × 1080.",
+          "That difference decides the quotation more than any other line. A 1600 × 900 panel on the N17 and a 1920 × 1080 panel on the N18 are not the same product to a retail buyer, and the TU78 page adds its own instruction: the 18.5-inch configuration and refresh rate must be confirmed separately. If a distributor sells on screen quality, ask for the panel part number and the refresh rate of the exact size you intend to order."
+        ],
+        bullets: [
+          "N17: 17.3-inch IPS, 1600 × 900 listed.",
+          "N18: 18.5-inch LED, 1920 × 1080 listed.",
+          "TU78: 17.3-inch pictured, 18.5-inch option listed, 1920 × 1080; 18.5-inch configuration and refresh rate to be confirmed separately."
+        ]
+      },
+      {
+        heading: "Processor, memory and storage on each page",
+        paragraphs: [
+          "The N17 and N18 both use a four-core, four-thread Intel processor, but they are not the same part. The N17 page lists the Intel Celeron N5095 at 2.0-2.9GHz. The N18 page lists the Intel N95 at 2.0-3.2GHz under the Alder Lake-N heading. Both carry Intel UHD Graphics, and both list the same storage ladder: an M.2 SSD in 128GB, 256GB, 512GB, 1TB or 2TB.",
+          "Memory is where the pages differ in detail. The N17 page simply lists DDR4 in 8GB, 16GB and 32GB. The N18 page specifies DDR4 at 3200MHz in the same three capacities. Buying the slower memory generation by accident is one of the most common specification mismatches on a 17.3-inch quote, so write the memory standard and speed into the purchase order.",
+          "The TU78 page is the most open of the three: it lists Intel UHD Graphics, Windows 10/11 Pro, an M.2 SSD from 128GB to 2TB, dual-band 2.4G/5G Wi-Fi and a 2MP camera, but it does not print the processor or the memory line. Treat those two fields as blank on the page and request them in writing with the quotation rather than assuming them from the other two platforms."
+        ]
+      },
+      {
+        heading: "Cameras, keyboards and the lines a page does not print",
+        paragraphs: [
+          "A missing line is not a missing feature, but it is a question for the supplier. The N17 page lists a backlit keyboard and a Wi-Fi line covering 802.11b/g and 802.11b/g/n with ac plus Bluetooth, and it does not print a camera entry at all. The N18 page prints a 0.3MP built-in camera, Bluetooth 5.0 and a chocolate keyboard with backlight, and it does not print a Wi-Fi line. The TU78 page prints a 2MP built-in camera, a colourful backlit keyboard and dual-band Wi-Fi, and it does not print a CPU or memory line.",
+          "For an OEM program this matters because a tender or a retail listing will test you on the camera resolution. If you plan to sell a large-screen laptop for school or video-call use, confirm the camera module on the sample of the exact model you are quoting instead of borrowing the specification from a sibling platform.",
+          "Operating system lines differ too. The N17 page lists Windows 8, 10 and 11; the TU78 page lists Windows 10/11 Pro; the N18 page does not print an operating system line. Confirm whether the price includes a Windows licence on the N18 or ships with a free-DOS image if you plan to preload your own build."
+        ],
+        bullets: [
+          "N17: backlit keyboard, Wi-Fi 802.11b/g/n/ac + Bluetooth listed; no camera line printed.",
+          "N18: 0.3MP camera, Bluetooth 5.0, backlit chocolate keyboard; no Wi-Fi or OS line printed.",
+          "TU78: 2MP camera, colourful backlit keyboard, dual-band 2.4G/5G Wi-Fi, Windows 10/11 Pro; no CPU or memory line printed."
+        ]
+      },
+      {
+        heading: "What to lock on the quotation before you order a sample",
+        paragraphs: [
+          "Each of the three pages shows a 1 pc MOQ block and a short lead-time label, which describes the platform's sampling position rather than a confirmed schedule for your configuration. Standard stock configurations typically ship in about 7 days; custom branding, keyboard language and packaging follow the lead time written on your quotation. Ask for that in writing together with the price.",
+          "Sampling one unit is the cheapest way to settle the open fields. When it arrives, check the panel size and native resolution against the order, the refresh rate on the 18.5-inch TU78 if you are buying that size, the installed processor and memory speed, the camera module, the keyboard layout and whether the backlight is fitted. Record those values in a configuration sheet and attach it to the bulk purchase order.",
+          "Weiboer supports private label work across its laptop platforms: housing logo, boot logo, keyboard language, hardware configuration and retail packaging can be specified per model. Confirm the exact scope and cost on the quotation, because a large 18.5-inch chassis carries more packaging volume than a 15.6-inch one and that shows up in shipping cost rather than on the product page."
+        ]
+      }
+    ],
+    faq: [
+      ["Is 17.3-inch or 18.5-inch better for an OEM laptop program?", "The N18 and the TU78 list a 1920 × 1080 panel at 18.5 inches, while the N17 lists a 17.3-inch IPS panel at 1600 × 900. Where a stronger screen specification is the selling point, the N18 is the more direct platform; where a lower entry cost matters, compare a N17 quotation against the N18 on the same memory and storage."],
+      ["Does the TU78 use the same specification as the N17 or N18?", "The TU78 page lists its own platform: Intel UHD Graphics, Windows 10/11 Pro, dual-band Wi-Fi, a 2MP camera and an M.2 SSD from 128GB to 2TB. It does not print a processor or memory line, so those two fields must be confirmed in writing rather than taken from another model."],
+      ["What camera does each large-screen model carry?", "The N18 page lists a 0.3MP built-in camera and the TU78 page lists a 2MP built-in camera. The N17 page does not print a camera entry, so confirm that field on a sample if the camera matters to your customer."],
+      ["What is the MOQ for these large-screen laptops?", "Each product page shows a 1 pc MOQ block. Sample orders and bulk orders are confirmed on quotation together with the configuration, branding scope and destination."]
+    ],
+    links: [
+      ["Weiboer Laptops Catalog", "/laptops/"],
+      ["N17 17.3-inch Intel N5095 Laptop", "/laptops/n17/"],
+      ["N18 18.5-inch Intel N95 Laptop", "/laptops/n18/"],
+      ["TU78 17.3 / 18.5-inch Laptop Platform", "/laptops/tu78/"],
+      ["Wholesale Laptops for Resellers", "/wholesale-laptops/"]
+    ],
+    sources: [
+      ["Weiboer N17 specification", "/laptops/n17/"],
+      ["Weiboer N18 specification", "/laptops/n18/"],
+      ["Weiboer TU78 specification", "/laptops/tu78/"]
+    ]
+  }
 };
