@@ -30,11 +30,11 @@ type CategoryEntry = {
 
 const content: Record<CategoryKey, CategoryEntry> = {
   laptops: {
-    name: "OEM & ODM Laptops",
+    name: "OEM & Private Label Laptops",
     urlPath: "/laptops/",
-    label: "OEM BUSINESS & DUAL-SCREEN LAPTOPS",
-    heading: "Private-label laptops matched to real B2B workloads.",
-    body: "Weiboer supplies low-MOQ OEM and ODM laptops spanning Intel Core i9 corporate notebooks (GX50), Intel Core i5/i7 office fleets (NUC GR180), integrated dual-screen notebooks (DS15, FD16, DS16) and compact 10-to-11.6-inch Yoga 2-in-1 platforms (YG11, P10, TX11). Sample orders start from 1 unit on most models, with body logo, BIOS boot screen, multi-language keyboard printing and retail packaging confirmed before bulk manufacturing.",
+    label: "OEM LAPTOP MANUFACTURER · PRIVATE LABEL LAPTOPS",
+    heading: "Private label laptops and business laptop computers matched to B2B workloads.",
+    body: "As a Shenzhen OEM laptop manufacturer, Weiboer supplies private label laptops, business laptop computers and enterprise laptops spanning Intel Core i9 corporate notebooks (GX50), Core i5/i7 laptop computers for business fleets (NUC GR180), dual screen laptop / dual display notebook builds (DS15, FD16, DS16) and compact 10-to-11.6-inch Yoga 2-in-1 business notebook laptop models (YG11, P10, TX11). Sample orders start from 1 unit on most models, with body logo, BIOS boot screen, regional keyboard printing and retail packaging confirmed before bulk manufacturing.",
     checklist: [
       "CPU tier, DDR4/DDR5 slots and M.2 SSD layout",
       "Regional keyboard printing, BIOS boot logo and OS image",
@@ -100,11 +100,11 @@ const content: Record<CategoryKey, CategoryEntry> = {
     ],
   },
   "mini-pcs": {
-    name: "OEM & Industrial Mini PCs",
+    name: "Mini PC OEM & Mini PC Wholesale",
     urlPath: "/mini-pcs/",
-    label: "MINI PC MANUFACTURER",
-    heading: "Compact office, discrete-GPU and fanless industrial mini PCs.",
-    body: "Weiboer mini PCs cover five distinct B2B deployment profiles: AMD Ryzen DDR5 office workstations (EXR1), discrete RTX 4060 Ti / 5070 compact gaming systems (Mini Desktop), Intel N95/N100/N150 commercial desktops (N1, N5) and fanless aluminum industrial controllers with dual 2.5G LAN and 6× RS232 COM ports (MK800). Compare RAM slot layout, M.2 2242 vs 2280 bays and BIOS auto-power-on options before sampling.",
+    label: "MINI PC SUPPLIER · MINI PC OEM & WHOLESALE",
+    heading: "Mini PC wholesale, Ryzen office workstations and fanless computer platforms.",
+    body: "As a B2B mini PC supplier for mini PC OEM and mini PC wholesale programs, Weiboer covers five deployment profiles: AMD Ryzen DDR5 office workstations (EXR1), discrete RTX 4060 Ti / 5070 compact gaming systems (Mini Desktop), Intel N95/N100/N150 commercial desktops (N1, N5) and fanless computer / mini PC fanless / fanless desktop computer controllers with dual 2.5G LAN and 6× RS232 COM ports (MK800 small embedded computer & fanless micro PC). Compare RAM slot layout, M.2 2242 vs 2280 bays and BIOS auto-power-on options before sampling.",
     checklist: [
       "CPU family and active cooling vs fanless finned chassis",
       "SO-DIMM slots vs soldered LPDDR5 and M.2 2242 / 2280 / SATA bays",
@@ -134,11 +134,11 @@ const content: Record<CategoryKey, CategoryEntry> = {
     ],
   },
   tablets: {
-    name: "OEM Android Tablets",
+    name: "OEM Android Tablet & Wholesale Android Tablets",
     urlPath: "/tablets/",
-    label: "ANDROID TABLET OEM",
-    heading: "4G business, classroom and kids learning Android tablets.",
-    body: "Weiboer supplies five active Android tablet platforms for education, field operations and retail programs: IP17 (10.1-inch 4G tablet), KM03 (7-inch kids learning tablet), R17 (10.1-inch 4G business tablet), GT70 (11.97-inch 6GB/256GB 4G tablet) and GT35 (10.95-inch Android 14 Wi-Fi learning tablet). Always confirm exact Android build, regional LTE bands, RAM/ROM tier and protective accessories on your pre-production sample.",
+    label: "OEM ANDROID TABLET · WHOLESALE ANDROID TABLETS",
+    heading: "Wholesale Android tablets, 10 inch tablets Android and 4G LTE fleet builds.",
+    body: "Weiboer supplies OEM Android tablet and wholesale Android tablets programs across education, field operations and retail: IP17 and R17 (10.1-inch / 10 inch tablets Android with 4G LTE tablet cellular and WiFi support), GT70 (11.97-inch 6GB/256GB tablet with cellular and WiFi), GT35 (10.95-inch Android 14 Wi-Fi learning tablet) and KM03 (7-inch kids learning tablet). Confirm exact Android build, regional tablet LTE bands, RAM/ROM tier and protective accessories on your pre-production sample.",
     checklist: [
       "Confirmed Android OS build and app/MDM compatibility",
       "Screen size, IPS resolution, RAM/ROM tier and TF expansion",
@@ -201,11 +201,11 @@ const content: Record<CategoryKey, CategoryEntry> = {
     ],
   },
   "portable-monitors": {
-    name: "USB-C Portable Monitors",
+    name: "Portable Laptop Monitor & Laptop Monitor Extender OEM",
     urlPath: "/portable-monitors/",
-    label: "PORTABLE MONITOR OEM",
-    heading: "Single-panel and triple-screen USB-C displays for mobile work.",
-    body: "Weiboer portable monitor platforms span 13.3-inch to 16-inch IPS displays (1920×1080 and 1920×1200 16:10 options), dual-USB-C single-cable travel screens and multi-screen laptop extenders (WB-MN-01 through WB-MN-06). Confirm USB-C DisplayPort Alt Mode signaling, pass-through PD power behavior, included cables and folding cover or kickstand design on your sample.",
+    label: "PORTABLE LAPTOP MONITOR · SCREEN EXTENDER FOR LAPTOP",
+    heading: "USB-C portable laptop monitor and triple laptop monitor extender builds.",
+    body: "Weiboer portable laptop monitor and laptop monitor extender platforms span 13.3-inch to 16-inch IPS displays (1920×1080 and 1920×1200 16:10 options), single-cable USB-C travel screens and portable laptop screen extender / screen extender for laptop assemblies that attach to a notebook lid (WB-MN-01 through WB-MN-06). Confirm USB-C DisplayPort Alt Mode signaling, PD pass-through power, bundled cables and kickstand or clip-on frame mechanics on your sample.",
     checklist: [
       "Panel size (13.3\"–16\"), aspect ratio (16:9 vs 16:10) and brightness",
       "Full-function USB-C DP Alt Mode + PD pass-through vs HDMI input",
@@ -234,11 +234,11 @@ const content: Record<CategoryKey, CategoryEntry> = {
     ],
   },
   phones: {
-    name: "Private-Label & Rugged Android Phones",
+    name: "Private-Label 4G Phones & Rugged Mobile Phones",
     urlPath: "/phones/",
-    label: "ANDROID PHONE OEM",
-    heading: "Entry 4G smartphones and IP68 rugged outdoor phones.",
-    body: "Weiboer Android smartphone platforms cover cost-effective 4G private-label handsets (A56, CAMON50 PRO curved-screen) and high-capacity IP68 rugged outdoor smartphones (X16, X27). Before approving bulk production, always match exact LTE/5G frequency bands to target destination carriers and verify chipset, RAM/ROM and charger standards on a working sample.",
+    label: "ANDROID PHONE OEM · RUGGED MOBILE PHONES",
+    heading: "Entry 4G LTE phone models and IP68 ruggedized mobile phones.",
+    body: "Weiboer smartphone platforms cover cost-effective 4G LTE phone private-label handsets (A56, CAMON50 PRO curved-screen) and high-capacity IP68 rugged mobile phones / ruggedized mobile phones / rugged cell phones (X16, X27, plus 4G and 5G rugged smartphone options KS-10 and KS-20 in the industrial catalog). Match exact LTE/5G frequency bands to destination carriers and verify SoC, RAM/ROM and charger plugs on a working sample.",
     checklist: [
       "Destination country 4G LTE / 5G band compatibility per carrier",
       "Verified SoC, physical RAM/ROM capacity and Android build",
@@ -266,11 +266,11 @@ const content: Record<CategoryKey, CategoryEntry> = {
     ],
   },
   industrial: {
-    name: "Industrial Equipment, Rugged Handhelds & Laptops",
+    name: "Rugged Barcode Scanner, Handheld PDA & Rugged Laptops",
     urlPath: "/industrial-equipment/",
-    label: "INDUSTRIAL EQUIPMENT OEM",
-    heading: "Rugged barcode PDAs, industrial smartphones and rugged laptops.",
-    body: "Weiboer supplies seven rugged Android handheld and smartphone platforms—led by KP-68, KP-26, KP-58, KS-10, KS-20, KP-36 (physical keypad) and KP-18—plus rugged industrial laptops YZ14 and LZ-156 for warehouse picking, logistics, field service and fleet programs. Confirm the 1D/2D scan engine module (e.g., CM60), NFC read behavior, 4G/5G sub-version and cradle accessories on a sample unit.",
+    label: "RUGGED BARCODE SCANNER · INDUSTRIAL HANDHELD OEM",
+    heading: "Portable barcode scanner PDAs, 5G rugged smartphones and rugged laptops.",
+    body: "Weiboer supplies rugged barcode scanner, portable barcode scanner, ruggedized barcode scanners and rugged barcode reader Android PDAs—led by KP-68, KP-26, KP-58, KP-36 (physical keypad) and KP-18—alongside 4G/5G rugged smartphone platforms (KS-10, KS-20) and rugged industrial laptops (YZ14, LZ-156) for warehouse picking, logistics and field service. Confirm the 1D/2D scan engine module (e.g., CM60), NFC behavior, 4G/5G sub-version and cradle accessories on a sample unit.",
     checklist: [
       "Exact 1D/2D barcode scan engine part number and trigger layout",
       "Touchscreen PDA vs physical keypad (KP-36) vs rugged laptop (YZ14 / LZ-156)",

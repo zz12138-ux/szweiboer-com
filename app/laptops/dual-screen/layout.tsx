@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Dual-Screen Laptop OEM Platforms | Weiboer",
-  description: "Compare FD14, FD16 and DS16 dual-screen laptop OEM platforms for private-label, distributor and mobile workstation programs.",
+  title: "Dual Screen Laptop & Dual Display Notebook OEM | Weiboer",
+  description: "Compare FD16, DS16, FD14 and FD10 dual screen laptop (dual display notebook / two screen laptop) OEM platforms for private-label and distributor orders.",
   alternates: { canonical: "/laptops/dual-screen/" },
   openGraph: {
-    title: "Dual-Screen Laptop OEM Platforms | Weiboer",
-    description: "Compare integrated dual-screen laptop platforms, display layouts and OEM configuration options.",
+    title: "Dual Screen Laptop & Dual Display Notebook OEM | Weiboer",
+    description: "Compare integrated dual screen laptop and dual monitor laptops for OEM sourcing.",
     url: "/laptops/dual-screen/",
     type: "website",
   },

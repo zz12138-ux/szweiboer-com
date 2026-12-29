@@ -5,7 +5,7 @@ import "./wholesale.css";
 
 const title = "Wholesale Laptops for Resellers & Distributors | Weiboer";
 const description =
-  "Compare business laptops for resale. Ask Weiboer for sample terms, volume pricing, keyboard layouts and private-label packaging for your market.";
+  "Wholesale laptops for resellers and distributors: compare business laptop computers, request 1-pc samples, volume pricing, keyboard layouts and OEM packaging.";
 
 export const metadata = {
   title,
