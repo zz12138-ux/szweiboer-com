@@ -1,14 +1,277 @@
-.wbBulk{max-width:1180px;margin:auto;padding:120px 5% 44px;color:#102a46;font:17px/1.6 Arial,sans-serif}
-.wbBulk header,.wbPair{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px}
-.wbBulk img{display:block;width:100%;max-height:400px;object-fit:contain;border-radius:22px;background:#fff}
-.wbBulk :is(h1,h2,h3){letter-spacing:-.035em;line-height:1.09;margin:16px 0}
-.wbBulk h1{font-size:clamp(40px,5vw,70px)}
-.wbBulk h2{font-size:clamp(28px,3vw,42px)}
-.wbBulk h3{font-size:23px}
-.wbBulk p{color:#42586f;max-width:78ch;margin:14px 0 20px}
-.wbBulk strong{font-size:12px;letter-spacing:.1em;color:#085eb7}
-.wbBulk a{color:#075aaa;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-.wbBulk section{border-top:1px solid #c9d7e6;margin-top:40px;padding-top:34px;scroll-margin-top:80px}
-.wbPair{align-items:stretch}
-.wbPair article{background:white;border-radius:18px;padding:22px}
-@media(max-width:760px){.wbBulk header,.wbPair{grid-template-columns:1fr}.wbBulk{padding-top:96px}.wbBulk img{max-height:250px}}
+.wbBulk {
+  max-width: 1180px;
+  margin: auto;
+  padding: 120px 5% 64px;
+  color: #102a46;
+  font: 17px/1.6 Arial, sans-serif;
+}
+
+.wbBulk .wbHero {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  align-items: center;
+  gap: 28px;
+}
+
+.wbBulk img {
+  display: block;
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 22px;
+  background: #fff;
+}
+
+.wbBulk :is(h1, h2, h3) {
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+  margin: 16px 0;
+}
+
+.wbBulk h1 {
+  font-size: clamp(38px, 5vw, 66px);
+}
+
+.wbBulk h2 {
+  font-size: clamp(26px, 3vw, 40px);
+}
+
+.wbBulk h3 {
+  font-size: 21px;
+  margin: 0 0 8px;
+}
+
+.wbBulk p {
+  color: #42586f;
+  max-width: 78ch;
+  margin: 14px 0 20px;
+}
+
+.wbBulk strong {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: #085eb7;
+}
+
+.wbBulk a {
+  color: #075aaa;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.wbHeroActions,
+.wbInlineCtas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.wbBulk a.wbBtnPrimary,
+.wbBulk a.wbBtnSecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.wbBulk a.wbBtnPrimary {
+  background: #138a43;
+  color: #fff;
+}
+
+.wbBulk a.wbBtnPrimary:hover {
+  background: #0f7237;
+}
+
+.wbBulk a.wbBtnSecondary {
+  background: #0b2540;
+  color: #fff;
+}
+
+.wbBulk a.wbBtnSecondary:hover {
+  background: #163a61;
+}
+
+.wbBulk a.wbAnchorLink {
+  padding: 8px 6px;
+  font-size: 15px;
+}
+
+.wbBulk section {
+  border-top: 1px solid #c9d7e6;
+  margin-top: 42px;
+  padding-top: 34px;
+  scroll-margin-top: 88px;
+}
+
+.wbTableWrap {
+  margin: 20px 0 14px;
+  background: #fff;
+  border: 1px solid #d5e1ee;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.wbCompareTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+
+.wbCompareTable th,
+.wbCompareTable td {
+  padding: 15px 18px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #e4ecf5;
+}
+
+.wbCompareTable thead th {
+  background: #f3f7fc;
+  color: #102a46;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.wbCompareTable tbody th {
+  width: 21%;
+  color: #102a46;
+  font-weight: 700;
+  background: #fafcfe;
+}
+
+.wbCompareTable tbody tr:last-child th,
+.wbCompareTable tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.wbTermNote {
+  font-size: 14.5px;
+  color: #52677d;
+}
+
+.wbQuoteChecklist {
+  margin: 16px 0 22px;
+  padding: 20px 22px 20px 38px;
+  background: #fff;
+  border: 1px solid #d5e1ee;
+  border-radius: 18px;
+  color: #344b63;
+  max-width: 78ch;
+}
+
+.wbQuoteChecklist li {
+  margin: 8px 0;
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+
+.wbQuoteChecklist li b {
+  color: #102a46;
+}
+
+.wbGuideLinks {
+  margin-top: 18px;
+  font-size: 15.5px;
+}
+
+.wbFaqList {
+  display: grid;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.wbFaqItem {
+  background: #fff;
+  border: 1px solid #d5e1ee;
+  border-radius: 16px;
+  padding: 20px 22px;
+}
+
+.wbFaqItem p {
+  margin: 8px 0 0;
+}
+
+@media (max-width: 760px) {
+  .wbBulk {
+    padding-top: 96px;
+  }
+
+  .wbBulk .wbHero {
+    grid-template-columns: 1fr;
+  }
+
+  .wbBulk img {
+    max-height: 250px;
+  }
+
+  .wbHeroActions a.wbBtnPrimary,
+  .wbHeroActions a.wbBtnSecondary,
+  .wbInlineCtas a.wbBtnPrimary,
+  .wbInlineCtas a.wbBtnSecondary {
+    width: 100%;
+  }
+
+  .wbCompareTable,
+  .wbCompareTable tbody,
+  .wbCompareTable tr,
+  .wbCompareTable th,
+  .wbCompareTable td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .wbCompareTable thead {
+    display: none;
+  }
+
+  .wbCompareTable tbody tr {
+    border-bottom: 1px solid #d5e1ee;
+    padding: 12px 16px;
+  }
+
+  .wbCompareTable tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .wbCompareTable tbody th {
+    width: 100%;
+    padding: 4px 0 8px;
+    background: transparent;
+    border-bottom: 0;
+    color: #085eb7;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .wbCompareTable tbody td {
+    padding: 8px 0;
+    border-bottom: 1px dashed #e4ecf5;
+  }
+
+  .wbCompareTable tbody td:last-child {
+    border-bottom: 0;
+  }
+
+  .wbCompareTable tbody td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #102a46;
+    margin-bottom: 3px;
+  }
+}
