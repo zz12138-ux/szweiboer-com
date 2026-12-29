@@ -272,11 +272,27 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "n100-vs-ryzen-mini-pc-office": {
     slug: "n100-vs-ryzen-mini-pc-office",
-    title: "N100 vs Ryzen Mini PC for Office Use: What Buyers Should Compare",
-    description: "Compare Intel N-series and AMD Ryzen mini PC platforms for office deployment, multitasking, power, graphics, memory and total cost.",
+    title: "Intel N100 vs AMD Ryzen Mini PC: Office Spec & Power Chart",
+    description: "Intel N100/N150 vs AMD Ryzen 5/7 mini PC compared for office fleets: cores, LPDDR5 vs DDR5 slots, power draw and display outputs on Weiboer models.",
     published: "2026-08-21",
-    updated: "2026-08-21",
-    intro: "For office deployment, the decision between an Intel N-series mini PC and an AMD Ryzen mini PC depends on workload, memory configuration, graphics needs, thermals, support and total cost—not on the processor name alone.",
+    updated: "2026-12-29",
+    intro: "Intel Processor N100/N150 mini PCs suit low-power office terminals, POS and digital signage, while AMD Ryzen 5/7 mini PCs deliver higher multi-core and Radeon graphics headroom for heavy multitasking. Compare Weiboer's listed N-series and Ryzen mini PC platforms side by side below.",
+    comparison: {
+      category: "Mini PCs",
+      caption: "Weiboer Intel N-series vs AMD Ryzen mini PC platforms compared",
+      columns: ["Comparison point", "Intel N-Series (N5 / N1)", "AMD Ryzen (EXR1 / WB-MC-01)"],
+      rows: [
+        ["Listed processors", "Intel N95, N100 or N150 (4C / 4T)", "AMD Ryzen 5 7640HS or Ryzen 7 8745HS"],
+        ["Memory architecture", "Soldered LPDDR5 (N5) or socketed DDR4 (N1)", "Socketed DDR5 SO-DIMM (dual-channel options)"],
+        ["Graphics tier", "Integrated Intel UHD Graphics", "Integrated AMD Radeon Graphics"],
+        ["Best office fit", "Browser/ERP desks, POS, signage & thin-client fleets", "Heavy spreadsheets, multi-monitor multitasking & dev tools"],
+        ["Weiboer pages", "wb-mc-02 (N5), wb-mc-03 (N1)", "wb-mc-01 (EXR1)"]
+      ],
+      link: "Compare mini PC models",
+      href: "/mini-pcs/",
+      action: "Request a mini PC sample quote",
+      prompt: "Include N5, N1 or EXR1, RAM/SSD capacity, OS, destination country and sample or batch quantity."
+    },
     sections: [
       { heading: "Match the platform to the workload", paragraphs: ["Email, browser tabs, office documents, video meetings and digital signage can run well on low-power mini PC platforms when memory and storage are configured appropriately. Heavy multitasking, virtualization, compilation and content creation need more CPU headroom."], bullets: ["Basic office and browser work", "Video meetings and remote work", "Digital signage and POS", "Light content creation", "Virtual machines or developer tools"] },
       { heading: "Intel N100: efficiency-first deployment", paragraphs: ["Intel Processor N100 is a 4-core/4-thread low-power platform with Intel UHD Graphics. Its low power envelope can suit compact, quiet and efficiency-focused deployments. Actual performance still depends on cooling, memory channel configuration, BIOS limits and the complete mini PC design."] },
@@ -310,7 +326,7 @@ export const blogPosts: Record<string, BlogPost> = {
     slug: "choose-android-tablet-supplier", title: "How to Choose an Android Tablet Supplier", description: "A B2B checklist for comparing Android tablet suppliers, chipsets, displays, storage, 4G, cameras, education use and private-label support.", published: "2026-08-21", updated: "2026-08-21", intro: "An Android tablet supplier should be evaluated as a product and program partner, not only by screen size or Android version. Buyers need to confirm the chipset, memory, storage, network bands, camera, battery, software image and packaging before sampling.", sections: [{ heading: "Start with the use case", paragraphs: ["Business tablets, education tablets, retail tablets and kids learning tablets can have very different requirements. Define the application first: field communication may need 4G, classroom deployment may need a durable shell, and retail may need branded boot screens and packaging."], bullets: ["Business and field work", "Education and classroom programs", "Kids learning and family use", "Retail and private-label distribution"] }, { heading: "Confirm the Android and chipset combination", paragraphs: ["The Android version should be checked together with the chipset, available RAM, storage and update policy. A newer Android label alone does not guarantee the same performance or long-term support across platforms. Ask for the final software image and language list before production."] }, { heading: "Check connectivity and regional compatibility", paragraphs: ["For a 4G tablet, ask which LTE bands are supported in the target countries and whether the device supports the required voice, data and SIM functions. For WiFi-only products, confirm the wireless standard, Bluetooth module and destination-market requirements."] }, { heading: "Make the physical specification measurable", paragraphs: ["Confirm panel resolution, brightness, touch response, battery capacity, camera modules, ports and enclosure material. If the product is for children, also review the case, grip, charging protection and age-appropriate software experience."] }, { heading: "Review OEM and delivery terms", paragraphs: ["Ask for sample timing, MOQ, logo method, boot logo, packaging, manuals, spare parts and warranty workflow. Weiboer tablet platforms range from compact kids learning tablets to larger 4G camera tablets, with final configurations confirmed before production."] }], faq: [["What should I confirm first when choosing a tablet supplier?", "Start with use case, target countries, Android version, chipset, memory, storage, network bands and required branding."], ["Does every Android tablet support 4G SIM?", "No. 4G, SIM type and LTE bands must be confirmed for the exact model and destination market."], ["Can a tablet supplier customize the boot logo and packaging?", "Many OEM programs support logo, boot logo, packaging and language changes; confirm MOQ and sample process."], ["What is important for kids educational tablets?", "Review the protective case, battery and charging design, display, software experience, parental requirements and target age group."], ["Should I request a sample?", "Yes. A sample helps confirm screen, camera, network, battery, software image and physical finish before a bulk order."]], links: [["Android Tablets", "/tablets/"], ["4G camera tablet", "/tablets/wb-tb-02/"], ["Kids educational tablet", "/tablets/wb-tb-05/"], ["Contact Weiboer", "/#quote"]], sources: [["Android Developers", "https://developer.android.com/"], ["Android Enterprise", "https://www.android.com/enterprise/"]]
   },
   "projector-brightness-guide": {
-    slug: "projector-brightness-guide", title: "How Bright Should a Portable Projector Be?", description: "Understand ANSI brightness, room light, screen size and native resolution before buying or sourcing a portable LED projector.", published: "2026-08-21", updated: "2026-08-21", intro: "Projector brightness should be evaluated with room light, screen size, throw distance and native resolution. A headline lumen number is not enough to compare two portable projectors, especially when one uses LED lumens and another reports ANSI lumens.", sections: [{ heading: "Separate native resolution from supported input", paragraphs: ["A projector may accept a 1080P or 4K signal while using a lower native panel resolution. For a product listing, clearly distinguish native resolution from supported input so buyers know what the projected image can actually display."] }, { heading: "Use ANSI lumens when comparing brightness", paragraphs: ["ANSI lumens are a standardized measurement approach, while LED lumens and other marketing terms may not be directly comparable. Ask the supplier for the measurement method and exact brightness of the final model."], bullets: ["Dark bedroom or small room: lower brightness may be acceptable", "Living room with ambient light: higher brightness is usually needed", "Large screen: brightness requirements increase", "Outdoor use: control ambient light and expectations"] }, { heading: "Check the complete optical system", paragraphs: ["Projection size, throw distance, focus, keystone, contrast, light source life and cooling affect the experience. Automatic keystone can improve setup convenience, but buyers should still confirm image geometry and supported placement range."] }, { heading: "Smart features and connectivity", paragraphs: ["Android, WiFi, Bluetooth, HDMI, USB and audio options affect the use case. Confirm software language, app compatibility, firmware update process and input limitations for the destination market."] }, { heading: "OEM questions before sampling", paragraphs: ["Request a sample or specification confirmation for native resolution, ANSI brightness, supported input, throw distance, operating system, ports, remote control, packaging and logo placement."] }], faq: [["Is 1080P input the same as native 1080P?", "No. A projector can accept a 1080P signal while its native display panel uses a lower resolution. Confirm both values."], ["What does ANSI lumens mean?", "ANSI lumens is a standardized brightness measurement approach. Ask how the supplier measured the quoted brightness."], ["How bright should a bedroom projector be?", "It depends on screen size and ambient light. A dark small room has lower requirements than a bright living room or outdoor setup."], ["What should I ask a projector supplier before ordering?", "Ask for native resolution, brightness method, throw distance, focus, keystone, OS, ports, light life, packaging and final model confirmation."], ["Can Weiboer customize projector branding?", "Selected projector platforms support logo, packaging and language customization; confirm the exact program before sampling."]], links: [["Projectors", "/projectors/"], ["Smart mini projector", "/projectors/wb-pj-01/"], ["Portable M6 projector", "/projectors/wb-pj-04/"], ["Contact Weiboer", "/#quote"]], sources: [["ProjectorCentral glossary", "https://www.projectorcentral.com/glossary.htm"], ["ANSI lumens overview", "https://www.projectorcentral.com/what-are-ansi-lumens.htm"]]
+    slug: "projector-brightness-guide", title: "Projector Lumens Chart: ANSI vs LED Brightness by Room", description: "How many ANSI lumens a portable projector needs for dark bedrooms, dim offices or 100-inch screens — plus ANSI vs LED lumen specs compared.", published: "2026-08-21", updated: "2026-12-29", intro: "ANSI lumens measure standardized average light output across the projected image, whereas LED or light-source lumens are non-comparable marketing figures. Match real ANSI brightness, native resolution and screen size to room lighting using the chart below.", comparison: { category: "LED Projectors", caption: "Projector room-light scenarios and listed Weiboer LED projector tiers", columns: ["Environment", "Recommended setup", "Native resolution check", "Listed Weiboer models"], rows: [["Dark bedroom (40–80 in)", "Compact portable LED unit, controlled light", "1280×720 HD or 320×240 mini pocket", "HY300 PRO (130 ANSI listed), YG300"], ["Dim living / dorm room (60–100 in)", "Curtains drawn, higher contrast & auto keystone", "1280×720 HD or 1920×1080 FHD", "HY320 mini, M6 (native 1080p)"], ["Small meeting / training room (80–120 in)", "Controlled overhead light near screen", "1920×1080 native FHD for crisp slide text", "M6 (native 1920×1080, 1+8GB Android)"]], link: "Compare OEM projectors", href: "/projectors/", action: "Request a projector sample quote", prompt: "Include model (M6, HY300 PRO, HY320 mini or YG300), target plug type, destination and sample or bulk quantity." }, sections: [{ heading: "Separate native resolution from supported input", paragraphs: ["A projector may accept a 1080P or 4K signal while using a lower native panel resolution. For a product listing, clearly distinguish native resolution from supported input so buyers know what the projected image can actually display."] }, { heading: "Use ANSI lumens when comparing brightness", paragraphs: ["ANSI lumens are a standardized measurement approach, while LED lumens and other marketing terms may not be directly comparable. Ask the supplier for the measurement method and exact brightness of the final model."], bullets: ["Dark bedroom or small room: lower brightness may be acceptable", "Living room with ambient light: higher brightness is usually needed", "Large screen: brightness requirements increase", "Outdoor use: control ambient light and expectations"] }, { heading: "Check the complete optical system", paragraphs: ["Projection size, throw distance, focus, keystone, contrast, light source life and cooling affect the experience. Automatic keystone can improve setup convenience, but buyers should still confirm image geometry and supported placement range."] }, { heading: "Smart features and connectivity", paragraphs: ["Android, WiFi, Bluetooth, HDMI, USB and audio options affect the use case. Confirm software language, app compatibility, firmware update process and input limitations for the destination market."] }, { heading: "OEM questions before sampling", paragraphs: ["Request a sample or specification confirmation for native resolution, ANSI brightness, supported input, throw distance, operating system, ports, remote control, packaging and logo placement."] }], faq: [["Is 1080P input the same as native 1080P?", "No. A projector can accept a 1080P signal while its native display panel uses a lower resolution. Confirm both values."], ["What does ANSI lumens mean?", "ANSI lumens is a standardized brightness measurement approach. Ask how the supplier measured the quoted brightness."], ["How bright should a bedroom projector be?", "It depends on screen size and ambient light. A dark small room has lower requirements than a bright living room or outdoor setup."], ["What should I ask a projector supplier before ordering?", "Ask for native resolution, brightness method, throw distance, focus, keystone, OS, ports, light life, packaging and final model confirmation."], ["Can Weiboer customize projector branding?", "Selected projector platforms support logo, packaging and language customization; confirm the exact program before sampling."]], links: [["Projectors", "/projectors/"], ["Smart mini projector", "/projectors/wb-pj-01/"], ["Portable M6 projector", "/projectors/wb-pj-04/"], ["Contact Weiboer", "/#quote"]], sources: [["ProjectorCentral glossary", "https://www.projectorcentral.com/glossary.htm"], ["ANSI lumens overview", "https://www.projectorcentral.com/what-are-ansi-lumens.htm"]]
   },
   "dual-screen-laptop-productivity-buyer-guide": {
     slug: "dual-screen-laptop-productivity-buyer-guide", title: "Dual-Screen Laptop for Productivity: Buyer & OEM Guide", description: "Choose a dual-screen laptop for productivity by matching the second display to real tasks, then verify Windows mode, touch mapping, ergonomics, thermals and the approved OEM sample.", published: "2026-08-24", updated: "2026-10-17", intro: "A second display only improves productivity when it keeps a useful task visible without disrupting the main workflow. This guide helps B2B buyers define that workflow first, choose a suitable screen layout, and turn the decision into a testable OEM sample brief.", sections: [{ heading: "Map the second screen to a real work sequence", paragraphs: ["Write down the main task and what must remain visible beside it. Examples include a document with meeting notes, a sales dashboard with chat, or a design workspace with reference material. If the second screen is only used occasionally, a separate portable monitor may be a better fit than an integrated dual-screen notebook. Decide the daily workflow before selecting the panel layout."], bullets: ["Primary application and task", "Secondary content that must stay visible", "Whether both screens are used every workday", "Desk, travel or presentation environment", "Whether the buyer needs an integrated device or an optional display"] }, { heading: "Choose the layout, then define the sample test", paragraphs: ["A second panel may be the same size as the main display or a smaller auxiliary screen; each layout changes viewing distance, posture and available workspace. On a sample, verify native extended mode versus mirroring, display order, rotation, scaling, touch mapping, brightness controls and whether settings survive sleep, restart and external-monitor connection. Record pass/fail observations rather than relying on a feature label."], bullets: ["Confirm main and secondary panel size and resolution", "Test extended versus mirrored behavior", "Check touch mapping, rotation and scaling on each display", "Repeat after sleep, wake, restart and driver update", "Record the approved Windows image and driver version"] }, { heading: "Check ergonomics and all-day usability", paragraphs: ["The second screen can add weight, hinge movement and heat to a laptop workflow. Review viewing angles, keyboard and touchpad reach, screen reflections, fan noise, cable routing and whether the secondary panel is comfortable for its intended task. Have representative users try the actual workflow during sample approval; a specification list cannot establish comfort."] }, { heading: "Match configuration and deployment support to the buyer", paragraphs: ["Office and education deployments may prioritize keyboard language, Wi-Fi policy, device imaging and serviceability. Creative or performance users may need more memory, faster storage, stronger graphics and a larger power adapter. Before a fleet or private-label launch, confirm the regional adapter, operating-system image, warranty route, spare-parts process and which party handles end-user support."] }, { heading: "OEM questions before production", paragraphs: ["Confirm logo method, boot logo, BIOS strings, keyboard layout, packaging, manuals, spare parts, warranty, MOQ and exclusivity. Weiboer lists a dual-screen touch laptop platform, and the final configuration should be confirmed before sampling and mass production."] }], faq: [["Is a dual-screen laptop the same as a laptop with a portable monitor?", "No. A dual-screen laptop integrates the second display into the chassis, while a portable monitor is a separate accessory."], ["Can the second display be used as an extended Windows screen?", "Some platforms support native extended display behavior and others use mirrored or software-controlled modes. Confirm the exact platform on a sample."], ["What is the main productivity benefit?", "The second display can keep a secondary task visible without carrying a separate monitor, helping communication, dashboards, reference work and creative workflows."], ["What should OEM buyers confirm?", "Confirm display behavior, panel specifications, hinge testing, cooling, drivers, keyboard language, branding, packaging, MOQ and the final configuration sheet."], ["Which Weiboer pages are relevant?", "The Laptops catalog and 16-inch dual-screen touch laptop page are the most relevant starting points."]], links: [["Business Laptops", "/laptops/"], ["Dual-screen laptop platform", "/laptops/dual-screen/wb-lt-09/"], ["Gaming Laptops", "/gaming-laptops/"], ["Contact Weiboer", "/#quote"]], sources: [["Microsoft Windows multiple displays", "https://support.microsoft.com/en-us/windows/how-to-use-multiple-monitors-in-windows-7f74e1d5-7a0b-4b8c-b6f4-2c5a6c4d9a45"], ["USB Type-C overview", "https://www.usb.org/usb-typec"]]
@@ -812,11 +828,26 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "dual-screen-laptop-stylus-digitizer-oem-guide": {
     slug: "dual-screen-laptop-stylus-digitizer-oem-guide",
-    title: "Dual-Screen Laptop Stylus Pen & Active Digitizer Protocol: OEM Sourcing Guide",
-    description: "A practical B2B guide for OEM dual-screen laptop sourcing: active MPP 2.0 vs USI vs AES stylus protocols, 4096 pressure levels, cross-screen handwriting latency, palm rejection during pen input, and factory digitizer testing.",
+    title: "Active Stylus Protocols: MPP 2.0 vs AES vs USI OEM Chart",
+    description: "Compare MPP 2.0, Wacom AES and USI 2.0 active stylus digitizer protocols for dual-screen & 2-in-1 laptops: 4096 pressure levels, latency and OEM QC.",
     published: "2026-10-20",
-    updated: "2026-10-20",
-    intro: "Offering active stylus pen support across dual touchscreens elevates a notebook into a creative canvas, digital notebook, and executive markup workstation. However, driving precision stylus input across two distinct display surfaces introduces complex engineering considerations—including digitizer protocol standardization, hover latency, pressure curve linearity, cross-screen boundary tracking, and pen charging logistics. B2B buyers must audit active digitizer specifications and factory testing standards before authorizing private-label production.",
+    updated: "2026-12-29",
+    intro: "Active electrostatic stylus protocols (MPP 2.0, AES, USI 2.0) add 4096-level pressure sensitivity, hover tracking and hardware palm rejection that passive capacitive pens lack. Compare the three main OEM digitizer protocols below before locking touch controller specs.",
+    comparison: {
+      category: "Dual-Screen & 2-in-1 Laptops",
+      caption: "Active stylus digitizer protocols compared for OEM notebook sourcing",
+      columns: ["Protocol", "OS Ecosystem", "Typical Pressure & Tilt", "Key OEM Sample Check"],
+      rows: [
+        ["MPP 2.0 (Microsoft Pen Protocol)", "Windows 10 / 11 native Ink", "Up to 4096 levels + tilt support", "Verify hover jitter & palm rejection on both touch panels"],
+        ["AES (Active Electrostatic)", "Windows enterprise & creator notebooks", "Up to 4096 levels, low activation force", "Confirm AES 1.0 vs 2.0 cross-compatibility with bundled pen"],
+        ["USI 2.0 (Universal Stylus)", "ChromeOS & multi-vendor touch panels", "Up to 4096 levels, in-cell panel support", "Confirm controller IC firmware & rechargeable pen pairing"],
+        ["Passive capacitive touch", "Standard 10-point finger touch", "No pressure levels or hover", "Default on standard touch SKUs unless active digitizer is quoted"]
+      ],
+      link: "Compare dual-screen laptops",
+      href: "/laptops/dual-screen/",
+      action: "Confirm stylus & touch specs on quote",
+      prompt: "Include target dual-screen model (FD16, DS16 or FD14), stylus protocol requirement, destination and sample quantity."
+    },
     sections: [
       {
         heading: "Active stylus protocols: MPP 2.0, AES and USI comparative analysis",
@@ -1443,11 +1474,25 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "dual-screen-laptop-wifi-antenna-emi-shielding-oem-guide": {
     slug: "dual-screen-laptop-wifi-antenna-emi-shielding-oem-guide",
-    title: "Dual-Screen Laptop Wi-Fi, Bluetooth & RF Antenna Design: OEM Sourcing Guide",
-    description: "A practical B2B guide for OEM dual-screen laptop sourcing: 2.4GHz/5GHz Wi-Fi 6 antenna placement, dual-glass & aluminum Faraday shielding, eDP/TCON EMI isolation, OTA chamber testing, and SAR compliance.",
+    title: "Dual-Screen Laptop Wi-Fi 6 Antenna & EMI Shielding Guide",
+    description: "How dual-glass & aluminum notebooks maintain strong 2.4G/5G Wi-Fi 6 and Bluetooth signals: antenna window placement, eDP EMI shielding and OTA tests.",
     published: "2026-10-23",
-    updated: "2026-10-23",
-    intro: "Operating high-speed Wi-Fi 6 and Bluetooth 5.2/5.3 radios within an all-metal chassis enclosed by dual high-resolution touchscreens introduces severe radio frequency (RF) attenuation and electromagnetic interference (EMI). B2B buyers sourcing private-label dual-screen notebooks must evaluate antenna placement windows, flexible printed circuit (FPC) and liquid crystal polymer (LCP) antenna routing, eDP high-speed display line shielding, over-the-air (OTA) chamber performance metrics (TRP/TIS), and specific absorption rate (SAR) compliance across 360° device postures before approving mass production.",
+    updated: "2026-12-29",
+    intro: "All-metal chassis and dual touchscreen glass layers can attenuate 2.4GHz/5GHz Wi-Fi and Bluetooth signals while high-speed eDP display cables generate RF noise. Use the engineering comparison below to verify wireless throughput across clamshell, tent and flat postures.",
+    comparison: {
+      category: "Dual-Screen Laptops",
+      caption: "RF antenna and EMI checkpoints on dual-screen OEM laptop samples",
+      columns: ["Subsystem", "Dual-Screen Risk", "Design Mitigation", "Pre-Production Sample Test"],
+      rows: [
+        ["Antenna window", "Full aluminum + dual glass blocks 2.4G/5G RF", "Dielectric RF window along hinge cap or top bezel", "Speed-test 5GHz Wi-Fi in clamshell, 180° flat and folded modes"],
+        ["Dual eDP display cables", "Broadband EMI near 2.4GHz Wi-Fi / BT band", "360° conductive foil wrap + grounded hinge shield", "Test Bluetooth mouse/audio stability with both screens at 100% brightness"],
+        ["Wireless module", "Varying Wi-Fi 5 vs Wi-Fi 6/6E SKU options", "M.2 / onboard module locked in BOM (e.g. AX201/AX210)", "Confirm exact Wi-Fi/BT chip in Windows Device Manager on sample"]
+      ],
+      link: "Explore dual-screen OEM platforms",
+      href: "/dual-screen-laptop-oem/",
+      action: "Request dual-screen sample specs",
+      prompt: "Include preferred display layout, Wi-Fi/BT requirement, destination market and sample or batch quantity."
+    },
     sections: [
       {
         heading: "The RF and electromagnetic isolation challenges in dual-screen notebooks",
@@ -1986,11 +2031,25 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "dual-screen-laptop-chassis-cnc-anodizing-oem-guide": {
     slug: "dual-screen-laptop-chassis-cnc-anodizing-oem-guide",
-    title: "Dual-Screen Laptop Chassis CNC Machining, Structural Rigidity & Anodizing: OEM Sourcing Guide",
-    description: "A comprehensive B2B buyer guide for OEM dual-screen laptop sourcing: 6000-series aluminum-magnesium CNC milling, dual-panel torsion rigidity, ±0.05mm hinge tolerances, anodizing and micro-arc oxidation finishes, and structural QC standards.",
+    title: "Dual-Screen Laptop CNC Aluminum Chassis & Anodizing Guide",
+    description: "Compare 6000-series CNC aluminum vs magnesium-alloy laptop shells: ±0.05mm dual-panel tolerances, torsion rigidity, anodizing wear and OEM QC checks.",
     published: "2026-10-26",
-    updated: "2026-10-26",
-    intro: "Dual-screen laptops present distinct mechanical and structural engineering challenges compared to conventional clamshell notebooks. By replacing the traditional plastic/metal keyboard deck with a second full-size glass touch display, the laptop loses its primary structural shear plane while doubling display mass and glass exposure. For B2B buyers sourcing private-label dual-screen laptops, evaluating chassis material selection (6000-series aviation aluminum versus magnesium-aluminum blends), CNC precision milling tolerances (±0.05mm for dual hinge and bezel alignment), internal rib matrix reinforcement against virtual typing flex, multi-stage surface anodizing, and laboratory structural testing standards is vital for delivering durable, premium-grade enterprise hardware.",
+    updated: "2026-12-29",
+    intro: "Replacing a traditional keyboard deck with a second glass display removes a laptop's main structural shear plate while increasing lid and base mass. Compare chassis materials, CNC tolerances and anodizing checks below before approving a dual-screen OEM sample.",
+    comparison: {
+      category: "Dual-Screen Laptops",
+      caption: "Chassis material and finish options for dual-screen OEM notebooks",
+      columns: ["Chassis Option", "Structural Trait", "Surface Finish", "Sample Inspection Check"],
+      rows: [
+        ["6000-series CNC aluminum", "High torsional stiffness for dual-glass frames", "Bead-blasted anodized oxide layer", "Check corner twist, glass flushness & laser-etched logo contrast"],
+        ["Magnesium-aluminum alloy", "Lower carry weight on portable 14-inch builds", "Micro-arc oxidation / protective coating", "Verify C-deck center flex under palm/virtual-typing pressure"],
+        ["Hybrid metal + composite", "Cost-balanced with built-in RF antenna windows", "Matte UV / metallic coating", "Inspect seam uniformity & hinge boss screw anchoring"]
+      ],
+      link: "Explore dual-screen OEM platforms",
+      href: "/dual-screen-laptop-oem/",
+      action: "Request chassis & branding details",
+      prompt: "Include target platform (FD16, DS16 or FD14), logo engraving method, destination and estimated order volume."
+    },
     sections: [
       {
         heading: "Structural engineering challenges of dual-screen chassis: torsion, flex, and glass protection",
@@ -3167,11 +3226,27 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "mini-pc-ram-storage-upgrade-guide": {
     slug: "mini-pc-ram-storage-upgrade-guide",
-    title: "Mini PC RAM and Storage: Soldered LPDDR5 vs Slots and M.2 Bays",
-    description: "Why a 12GB soldered mini PC and a 64GB slot-based one are different purchases, and how to read DDR4, DDR5, LPDDR5 and M.2 storage lines before ordering a fleet.",
+    title: "Soldered LPDDR5 vs DDR4/DDR5 Slots: Can You Upgrade RAM?",
+    description: "Can you upgrade LPDDR5 RAM in a mini PC? Compare fixed onboard LPDDR5 vs upgradeable SO-DIMM DDR4/DDR5 slots and M.2 SSD bays across Weiboer mini PCs.",
     published: "2026-11-02",
-    updated: "2026-11-02",
-    intro: "Two mini PCs can list the same CPU generation and still be completely different purchases, because memory and storage decide whether the unit can grow with the deployment or must be replaced when requirements change. Weiboer's mini PC catalog shows both architectures side by side: fixed LPDDR5 on one platform, socketed DDR4 or DDR5 with M.2 slots on the others. This guide explains how to read those lines and what to confirm before placing a volume order.",
+    updated: "2026-12-29",
+    intro: "Soldered LPDDR5 memory cannot be upgraded after manufacture — capacity is fixed on the motherboard for life — whereas SO-DIMM DDR4 and DDR5 slots allow build-to-order sizing and field RAM upgrades. Compare Weiboer's mini PC memory and M.2 storage layouts below.",
+    comparison: {
+      category: "Mini PCs",
+      caption: "Soldered LPDDR5 vs socketed SO-DIMM RAM across Weiboer mini PCs",
+      columns: ["Model", "Memory Type", "Field RAM Upgrade?", "Listed Storage Layout"],
+      rows: [
+        ["N5 (/mini-pcs/wb-mc-02/)", "Onboard LPDDR5 (8GB / 12GB / 16GB)", "No — choose final RAM at order", "Dual M.2 slots listed (confirm NVMe/SATA per slot)"],
+        ["N1 (/mini-pcs/wb-mc-03/)", "DDR4 SO-DIMM (up to 16GB listed)", "Yes — socketed SO-DIMM", "M.2 2280 SSD slot"],
+        ["EXR1 (/mini-pcs/wb-mc-01/)", "DDR5 SO-DIMM (16GB / 32GB / 64GB)", "Yes — dual SO-DIMM slots", "M.2 2280 PCIe NVMe SSD"],
+        ["Mini Desktop (/mini-pcs/wb-mc-04/)", "DDR5 SO-DIMM (up to 64GB)", "Yes — socketed SO-DIMM", "M.2 NVMe SSD bays"],
+        ["MK800 (/mini-pcs/wb-mc-05/)", "DDR4 SO-DIMM (up to 32GB)", "Yes — socketed SO-DIMM", "1× mSATA + 1× 2.5-inch SATA bay"]
+      ],
+      link: "Compare mini PC models",
+      href: "/mini-pcs/",
+      action: "Request RAM & SSD configuration quote",
+      prompt: "Include mini PC model, target RAM/SSD capacity, operating system, destination and sample or bulk quantity."
+    },
     sections: [
       {
         heading: "Why the memory line matters more than the capacity number",
@@ -4462,11 +4537,25 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "hy300-pro-ansi-lumens-room-light-buyer-guide": {
     slug: "hy300-pro-ansi-lumens-room-light-buyer-guide",
-    title: "HY300 Pro ANSI Lumens and Room Light: How to Read Projector Brightness Before You Order",
-    description: "How to read the 130 ANSI lumen, 1500:1 contrast and 30-120 inch figures on Weiboer's HY300 Pro, and how room light changes the picture before you approve a sample.",
+    title: "130 ANSI Lumens Explained: HY300 Pro Room Light & Size Chart",
+    description: "What 130 ANSI lumens and 1500:1 contrast look like in real rooms: compare 40-inch to 120-inch screen sizes on the Weiboer HY300 Pro portable projector.",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    intro: "Brightness is the first projector number most buyers compare, and it is also the easiest to misread. The HY300 Pro listing specifies 130 ANSI lumens, a 1500:1 contrast ratio and a projection size of 30 to 120 inches. Those three figures describe what the projector can produce under a standard test, not how the picture will look in a bright office or a dim bedroom. This guide explains how to use them together and what to check on a sample.",
+    updated: "2026-12-29",
+    intro: "130 ANSI lumens on a compact 720p projector like the Weiboer HY300 Pro delivers a clear 60-to-80-inch image in a dark bedroom, while ambient daylight rapidly washes out contrast above 80 inches. Use the screen-size and lighting matrix below before approving samples.",
+    comparison: {
+      category: "LED Projectors",
+      caption: "HY300 Pro (130 ANSI lumens, 1280×720 native) room-light & screen-size guide",
+      columns: ["Projected Size", "Dark Room", "Dim Room (Curtains Drawn)", "Bright Lit Room / Office"],
+      rows: [
+        ["40–60 inches", "Crisp brightness & punchy contrast", "Usable for casual video", "Low contrast — keep screen small"],
+        ["60–85 inches", "Sweet spot for bedroom movies", "Softens blacks; control stray light", "Not recommended without shading"],
+        ["90–120 inches", "Dark room only; 720p pixels become visible close up", "Too dim for washed-out walls", "Step up to higher-output 1080p M6 + dark room"]
+      ],
+      link: "View HY300 Pro & projector specs",
+      href: "/projectors/",
+      action: "Request a HY300 Pro sample quote",
+      prompt: "Include HY300 PRO or M6, power plug standard, custom packaging needs, destination and sample quantity."
+    },
     sections: [
       {
         heading: "Understand what 130 ANSI lumens measures",
@@ -4768,11 +4857,25 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "gaming-laptop-picks-by-program-tier": {
     slug: "gaming-laptop-picks-by-program-tier",
-    title: "Gaming Laptop Picks by Program Tier: Entry, Mid and Flagship OEM Platforms",
-    description: "Which Weiboer gaming laptop fits an entry-price program, a 2K mainstream line or a flagship 4K program, compared on the CPU, GPU, display, cooling and port lines each listing publishes.",
+    title: "OEM Gaming Laptop Tiers: RTX 4050 to RTX 5090 Spec Matrix",
+    description: "Compare Weiboer OEM gaming laptops by price/performance tier: RTX 3060/4050/4060 entry, RTX 5060/5070 2.5K mid-tier, and RTX 5070 Ti/5090 flagship builds.",
     published: "2026-11-27",
-    updated: "2026-11-27",
-    intro: "A gaming laptop line is usually not one product. A distributor opening a new category, a retailer refreshing a mid-range shelf and a brand building a halo model each need a different balance of display, GPU tier and chassis. Weiboer publishes seven gaming platforms on the site, and their specification tables make it possible to sort them into three program tiers before any sample is booked. This guide groups the platforms that way, using only the lines the listings state.",
+    updated: "2026-12-29",
+    intro: "Structuring a private-label gaming laptop lineup starts by separating entry FHD/2K builds from mainstream RTX 5060/5070 2.5K machines and high-TGP RTX 5070 Ti/5090 flagships. Compare Weiboer's published OEM gaming platforms across all three tiers below.",
+    comparison: {
+      category: "Gaming Laptops",
+      caption: "Weiboer OEM gaming laptop lineup grouped by program tier",
+      columns: ["Program Tier", "Models", "Listed GPU & TGP", "Listed Display"],
+      rows: [
+        ["Entry / Value Tier", "JZ58, NH60, AH16", "RTX 3060 / RTX 4050 / RTX 4060", "16\" 2.5K 165Hz, 17.3\" FHD 144Hz, or 16\" FHD+"],
+        ["Mainstream 2.5K Tier", "BYD16, Colorful X16, P16 Pro", "RTX 5050 / RTX 5060 (115W) / RTX 5070 (115W)", "16\"–16.1\" 2560×1600 IPS 165Hz–180Hz"],
+        ["Flagship Halo Tier", "Colorful G16 Pro, X16 Pro, X18 MAX", "RTX 5070 Ti (140W) to RTX 5090 24GB (175W)", "16\" 2.5K 300Hz or 18\" 4K 240Hz IPS"]
+      ],
+      link: "Compare OEM gaming laptops",
+      href: "/gaming-laptops/",
+      action: "Request a gaming laptop sample quote",
+      prompt: "Include target GPU tier, RAM/SSD capacity, keyboard language, destination market and sample or batch quantity."
+    },
     sections: [
       {
         heading: "Sort the platforms by program tier before you compare GPUs",
@@ -5083,11 +5186,27 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "mini-pc-m2-2242-vs-2280-storage-guide": {
     slug: "mini-pc-m2-2242-vs-2280-storage-guide",
-    title: "M.2 2242 vs 2280 in Mini PCs: What the Size Code Means Before You Order",
-    description: "How to read the M.2 2242 and 2280 size codes on Weiboer's Mini PC listings, what the length difference means for storage choice, and what to confirm before a sample order.",
+    title: "M.2 2242 vs 2280 SSD Size: Mini PC Slot Chart & OEM Guide",
+    description: "M.2 2242 (22×42mm) vs M.2 2280 (22×80mm) SSD dimensions, NVMe vs SATA protocol checks and exact slot layouts across Weiboer OEM mini PC models.",
     published: "2026-11-30",
-    updated: "2026-11-30",
-    intro: "Mini PC storage listings often show a four-digit code such as 2242 or 2280 next to M.2. The number is the module's width and length in millimetres, and it decides which SSD fits the board. Weiboer's Mini PC listings name the slot sizes they use, so the code is worth checking before you compare capacity or price.",
+    updated: "2026-12-29",
+    intro: "M.2 2242 measures 22 mm × 42 mm while M.2 2280 measures 22 mm × 80 mm — both use the same 22 mm connector width, but physical standoff distance and PCIe NVMe vs SATA electrical wiring determine which SSD fits and boots. Compare the two form factors below.",
+    comparison: {
+      category: "Mini PCs",
+      caption: "M.2 2242 vs M.2 2280 SSD physical dimensions and sourcing impact",
+      columns: ["Specification", "M.2 2242", "M.2 2280"],
+      rows: [
+        ["Width × Length", "22 mm × 42 mm (compact short board)", "22 mm × 80 mm (mainstream full length)"],
+        ["Standoff compatibility", "Fits 42 mm post (needs adapter bracket for 80 mm post)", "Requires full 80 mm board clearance & standoff"],
+        ["Protocol check (critical)", "Can be PCIe NVMe or M.2 SATA — confirm per slot", "Usually PCIe NVMe (Gen3/Gen4) or SATA — confirm per slot"],
+        ["Bulk sourcing supply", "Fewer retail SKUs; lock AVL part number early", "Broadest global SSD supply from 128GB to 4TB"],
+        ["Weiboer mini PC check", "Used as secondary/compact slot on selected N-series boards", "Primary M.2 slot on EXR1, N1 and Mini Desktop"]
+      ],
+      link: "Compare mini PC models",
+      href: "/mini-pcs/",
+      action: "Confirm M.2 slot layout on quote",
+      prompt: "Include mini PC model, M.2 NVMe or SATA capacity, OS requirement, destination and sample quantity."
+    },
     sections: [
       {
         heading: "Read the M.2 size code",
@@ -7625,6 +7744,96 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer N17 specification", "/laptops/n17/"],
       ["Weiboer N18 specification", "/laptops/n18/"],
       ["Weiboer TU78 specification", "/laptops/tu78/"]
+    ]
+  },
+  "rugged-laptops-lz-156-yz14-field-buyer-guide": {
+    slug: "rugged-laptops-lz-156-yz14-field-buyer-guide",
+    title: "Rugged Laptops for Field Teams: LZ-156 vs YZ14 Buyer Guide",
+    description: "Two Weiboer rugged laptop platforms compared: LZ-156 15.6-inch and YZ14 14-inch with a 17.3-inch option, on processor lines, memory slots, working temperature and the fields left to confirm on a sample.",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    intro: "Field service, warehouse supervision and plant inspection teams often ask for a laptop that survives a working day away from a desk. Weiboer lists two rugged platforms: the LZ-156 at 15.6 inches and the YZ14, shown at 14 inches with a 17.3-inch option listed. Both pages print an industrial-grade 101-key keyboard, a -10℃ to 55℃ working temperature and DDR4 memory in two slots. This guide separates what each page states from the entries you still need on a sample confirmation sheet.",
+    comparison: {
+      category: "Rugged laptops",
+      caption: "Weiboer rugged laptop platforms, as listed on each product page",
+      columns: ["Model", "What the page lists", "MOQ listed"],
+      rows: [
+        ["LZ-156 15.6-inch rugged laptop", "15.6-inch 1920 × 1080 display · Intel Core i7 and i9 options · industrial-grade 101-key keyboard · DDR4 8/16/32/64GB in 2 card slots · M.2 SSD 256GB-2TB · working temperature -10℃-55℃ · Windows 10/11", "1 pc listed", "/laptops/lz-156/"],
+        ["YZ14 Series rugged laptop", "14-inch model pictured, 17.3-inch option listed · Intel Core i7 options · Intel UHD Graphics · industrial-grade 101-key keyboard · DDR4 8/16/32/64GB in 2 card slots · M.2 SSD 256GB-2TB · working temperature -10℃-55℃ · Windows 10/11", "1 pc listed", "/laptops/yz14/"]
+      ],
+      link: "See rugged laptops in the industrial catalog", href: "/industrial-equipment/", action: "Request a rugged laptop sample quote",
+      prompt: "Name LZ-156 or YZ14, the screen size you need, the processor option, memory and storage, keyboard language, destination country and expected order volume."
+    },
+    sections: [
+      {
+        heading: "Two platforms, two screen sizes to settle first",
+        paragraphs: [
+          "The LZ-156 is a single listed size: 15.6 inches at 1920 × 1080. That is the larger chassis of the two and the one to quote when the team reads spreadsheets, drawings or work orders on the machine itself.",
+          "The YZ14 page is written as a series rather than one model. It states that the 14-inch unit is the one pictured, that the source listing also includes a 17.3-inch option, and that the size must be confirmed before ordering. If your tender specifies 17.3 inches, treat that as an open line on the quotation rather than an assumption from the photographs."
+        ],
+        bullets: [
+          "LZ-156: 15.6-inch, 1920 × 1080 listed.",
+          "YZ14: 14-inch pictured, 17.3-inch option listed — confirm the size in writing before ordering.",
+          "Both pages show a 1 pc MOQ block, so a single-unit sample can be requested first."
+        ]
+      },
+      {
+        heading: "Processor lines: read what is printed, then confirm the part number",
+        paragraphs: [
+          "The LZ-156 page lists Intel Core i7 and i9 options. The YZ14 page lists Intel Core i7 options and names Intel UHD Graphics as the graphics entry. Neither page prints the exact processor model number or generation.",
+          "That matters in a tender, because \"Core i7\" covers several generations with different core counts and clocks. Ask the supplier for the exact CPU part number, the base and boost clocks and the corresponding graphics entry in the written quotation, then verify it in the operating system on the sample before approving mass production."
+        ]
+      },
+      {
+        heading: "Memory, storage and the two-slot design",
+        paragraphs: [
+          "Both platforms list the same memory ladder: DDR4 in 8GB, 16GB, 32GB or 64GB across two card slots. Both also list an M.2 SSD from 256GB to 2TB. The two-slot layout is worth noting if your fleet standard is 16GB today and 32GB in a later batch, because the upgrade path should be confirmed as part of the sample.",
+          "Neither page prints the DDR4 speed or the M.2 interface length. If the project depends on a specific memory frequency or a spare-slot upgrade policy, put both on the confirmation sheet instead of inferring them."
+        ]
+      },
+      {
+        heading: "Working temperature and keyboard: what the pages do and do not claim",
+        paragraphs: [
+          "Both pages list a working temperature range of -10℃ to 55℃ and an industrial-grade 101-key keyboard. Those two lines are the practical core of a rugged laptop brief: an operator wearing gloves still needs a usable keypad, and a unit kept in a service van over a winter night still has to boot in the morning.",
+          "What the pages do not print is just as important. There is no ingress protection rating, no drop height and no test standard on either product page. If your customer or tender asks for an IP rating, a drop test or a MIL-STD reference, request the test report for the exact model and configuration from the supplier rather than quoting a rating the page does not carry. Equally, do not assume a sealed chassis from the product photographs."
+        ],
+        bullets: [
+          "Both list -10℃ to 55℃ working temperature and an industrial-grade 101-key keyboard.",
+          "Neither page prints an IP rating, drop height or military-standard reference — ask for the report.",
+          "Confirm keyboard language and layout on the quotation, since the 101-key layout differs by market."
+        ]
+      },
+      {
+        heading: "Branding, packaging and the order path",
+        paragraphs: [
+          "Both product pages list the same customization fields: product logo, boot logo, hardware configuration, keyboard language and retail packaging. Memory, storage and the processor option sit inside the hardware configuration field, which is why they belong on the quotation as written lines rather than as a verbal agreement.",
+          "The product pages show a 1 pc MOQ block and a lead-time label of 7-15 days. Standard stock configurations typically ship in about 7 days; custom branding, keyboard language, packaging and non-standard memory or storage follow the lead time written on your quotation. Ask for that date in writing with the price, and agree which component substitutions would require a fresh sample."
+        ]
+      },
+      {
+        heading: "What to check when the sample arrives",
+        paragraphs: [
+          "Start with the physical identity: the screen size and native resolution against the order, the keyboard layout and language, and the installed processor, memory capacity and SSD capacity as reported by the operating system.",
+          "Then run the machine the way your team will. Power it on after a night at the lowest temperature your project specifies, keep it running a full shift of the actual field application, and check whether the keyboard is usable with the gloves your operators wear. Note what passes and what does not, attach the results to the purchase order, and keep the approved configuration as the reference for the bulk batch."
+        ]
+      }
+    ],
+    faq: [
+      ["What is the difference between the LZ-156 and the YZ14?", "The LZ-156 is a single 15.6-inch platform at 1920 × 1080 with Intel Core i7 and i9 options. The YZ14 is listed as a series: a 14-inch unit is pictured, a 17.3-inch option is listed, and the processor line is Intel Core i7 options."],
+      ["Do these rugged laptops carry an IP or drop-test rating?", "Neither product page prints an ingress protection rating, a drop height or a military-standard reference. Request the test report for the exact model and configuration if your project needs one."],
+      ["What working temperature do they support?", "Both pages list a working temperature range of -10℃ to 55℃. Confirm the test conditions behind that figure if the deployment environment is at either end of the range."],
+      ["How much memory and storage can be configured?", "Both pages list DDR4 memory in 8GB, 16GB, 32GB or 64GB across two card slots, and an M.2 SSD in 256GB, 512GB, 1TB or 2TB."],
+      ["What is the minimum order quantity?", "Both product pages show a 1 pc MOQ block. Sample orders and bulk orders are confirmed on quotation together with the configuration, branding scope and destination."]
+    ],
+    links: [
+      ["Rugged Laptops in the Industrial Catalog", "/industrial-equipment/"],
+      ["LZ-156 15.6-inch Rugged Laptop", "/laptops/lz-156/"],
+      ["YZ14 Series Rugged Laptop", "/laptops/yz14/"]
+    ],
+    sources: [
+      ["Weiboer LZ-156 specification", "/laptops/lz-156/"],
+      ["Weiboer YZ14 specification", "/laptops/yz14/"],
+      ["Weiboer industrial equipment catalog", "/industrial-equipment/"]
     ]
   }
 };
