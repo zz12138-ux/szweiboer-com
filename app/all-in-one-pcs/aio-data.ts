@@ -89,7 +89,7 @@ export const aioProducts: Record<string, AioProduct> = {
   },
   d3: {
     code: "D3",
-    title: "D3 24 / 27-inch Intel All-in-One PC OEM | Optional Discrete Graphics | Weiboer",
+    title: "D3 24/27\" Intel All-in-One PC OEM | Discrete GPU Option | Weiboer",
     h1: "D3 24 / 27-inch All-in-One PC — OEM / ODM Ready",
     eyebrow: "D3 · 24 / 27-INCH · PRIVACY CAMERA OPTION",
     description: "A configurable 24- or 27-inch all-in-one PC platform with Intel Core CPU options, privacy camera and optional discrete graphics listed. The supplier page shows multiple display-resolution and GPU configurations; verify the selected SKU and thermal design before approving a sample.",

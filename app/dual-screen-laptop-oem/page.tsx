@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { categoryItemListJsonLd, JsonLd } from "../components/StructuredData";
 import "./page.css";
 import DualOemInquiryForm from "./DualOemInquiryForm";
 
@@ -59,8 +60,23 @@ const faqs: Array<[string, string]> = [
 ];
 
 export default function DualScreenLaptopOemPage() {
+  const schemaData = categoryItemListJsonLd({
+    name: "Dual-Screen Laptop OEM & ODM Platforms",
+    description:
+      "Compare Weiboer FD16 (dual 16-inch), DS16 (16-inch + 14-inch) and FD14 (foldable dual 14.1-inch) dual-screen laptop platforms for OEM sampling and private-label orders.",
+    urlPath: "/dual-screen-laptop-oem/",
+    items: platforms.map((platform) => ({ code: platform.name, name: `${platform.name} Dual-Screen Laptop OEM Platform`, path: platform.href })),
+    breadcrumbItems: [
+      { name: "Home", path: "/" },
+      { name: "Dual-Screen Laptop OEM", path: "/dual-screen-laptop-oem/" },
+    ],
+    faqs,
+  });
+
   return (
-    <main className="dualOemPage">
+    <>
+      <JsonLd data={schemaData} />
+      <main className="dualOemPage">
       <header className="dualOemHeader">
         <a className="dualOemLogo" href="/" aria-label="Weiboer home"><img src="/weiboer-logo.png" alt="Weiboer" /></a>
         <nav>
@@ -179,5 +195,6 @@ export default function DualScreenLaptopOemPage() {
         <a href={inquiry} target="_blank" rel="noreferrer">Request a Dual-Screen OEM Quote <b>↗</b></a>
       </section>
     </main>
+    </>
   );
 }

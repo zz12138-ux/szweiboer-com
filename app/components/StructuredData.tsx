@@ -169,12 +169,14 @@ export function categoryItemListJsonLd({
   urlPath,
   items,
   breadcrumbItems,
+  faqs,
 }: {
   name: string;
   description: string;
   urlPath: string;
   items: CatalogListItem[];
   breadcrumbItems?: BreadcrumbItem[];
+  faqs?: [string, string][];
 }) {
   const normalizedUrlPath = withSlash(urlPath);
   const url = `${origin}${normalizedUrlPath}`;
@@ -182,42 +184,54 @@ export function categoryItemListJsonLd({
     { name: "Home", path: "/" },
     { name, path: normalizedUrlPath },
   ];
+  const graph: Array<Record<string, unknown>> = [
+    {
+      "@type": "CollectionPage",
+      "@id": `${url}#collection`,
+      name,
+      description,
+      url,
+      isPartOf: { "@id": `${origin}/#website` },
+      about: { "@id": `${origin}/#organization` },
+      mainEntity: { "@id": `${url}#itemlist` },
+    },
+    {
+      "@type": "ItemList",
+      "@id": `${url}#itemlist`,
+      name: `${name} Catalog`,
+      numberOfItems: items.length,
+      itemListOrder: "https://schema.org/ItemListOrderDescending",
+      itemListElement: items.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: `${item.code} — ${item.name}`,
+        url: `${origin}${withSlash(item.path)}`,
+      })),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: crumbs.map((crumb, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: crumb.name,
+        item: `${origin}${withSlash(crumb.path)}`,
+      })),
+    },
+  ];
+  if (faqs && faqs.length > 0) {
+    graph.push({
+      "@type": "FAQPage",
+      "@id": `${url}#faq`,
+      mainEntity: faqs.map(([question, answer]) => ({
+        "@type": "Question",
+        name: question,
+        acceptedAnswer: { "@type": "Answer", text: answer },
+      })),
+    });
+  }
   return {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "CollectionPage",
-        "@id": `${url}#collection`,
-        name,
-        description,
-        url,
-        isPartOf: { "@id": `${origin}/#website` },
-        about: { "@id": `${origin}/#organization` },
-        mainEntity: { "@id": `${url}#itemlist` },
-      },
-      {
-        "@type": "ItemList",
-        "@id": `${url}#itemlist`,
-        name: `${name} Catalog`,
-        numberOfItems: items.length,
-        itemListOrder: "https://schema.org/ItemListOrderDescending",
-        itemListElement: items.map((item, index) => ({
-          "@type": "ListItem",
-          position: index + 1,
-          name: `${item.code} — ${item.name}`,
-          url: `${origin}${withSlash(item.path)}`,
-        })),
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: crumbs.map((crumb, index) => ({
-          "@type": "ListItem",
-          position: index + 1,
-          name: crumb.name,
-          item: `${origin}${withSlash(crumb.path)}`,
-        })),
-      },
-    ],
+    "@graph": graph,
   };
 }
 

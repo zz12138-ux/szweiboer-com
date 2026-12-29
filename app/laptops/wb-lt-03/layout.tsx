@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "15.6\" Intel Core i9 Business Laptop OEM | i9-11900H / 12900HK | Weiboer",
+  title: "GX50 15.6\" Core i9 Business Laptop OEM | RJ45 | Weiboer",
   description:
-    "Shenzhen OEM/ODM 15.6\" Intel Core i9 business laptop with i9-11900H or i9-12900HK, up to 64GB DDR4, dual M.2 SSD, RJ45, fingerprint and backlit keyboard. Low MOQ.",
+    "GX50 15.6\" Intel Core i9-11900H / i9-12900HK business laptop OEM: up to 64GB DDR4, gigabit RJ45, fingerprint & backlit keypad. Sample from 1 pc.",
   alternates: { canonical: "/laptops/wb-lt-03/" },
   openGraph: {
     title: "15.6\" Intel Core i9 Business Laptop OEM/ODM — Weiboer",
