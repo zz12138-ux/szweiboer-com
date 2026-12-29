@@ -1,9 +1,12 @@
+import { classifyTrafficSource } from "../../lib/traffic-attribution";
+
 interface Env {
   DB: D1Database;
   STATS_KEY?: string;
 }
 
-const denied = () => new Response("Unauthorized", { status: 401 });
+const privateHeaders = { "Cache-Control": "private, no-store", "X-Content-Type-Options": "nosniff" };
+const denied = () => new Response("Unauthorized", { status: 401, headers: privateHeaders });
 
 const startOfDay = (date: Date) => {
   const year = date.getUTCFullYear();
@@ -161,5 +164,36 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
     // Keep the existing click dashboard available before the traffic table is migrated.
   }
 
-  return Response.json({ totals, quality, byProduct: byProduct.results, byEvent: byEvent.results, byDate: byDate.results, traffic });
+  let forms: { available: boolean; received30Days: number; bySource: Array<{ sourceLabel: string; received: number }> } = {
+    available: false, received30Days: 0, bySource: [],
+  };
+  try {
+    // Only counts and attribution are selected. Never return inquiry contact details from this endpoint.
+    const result = await env.DB.prepare(
+      `SELECT source, COUNT(*) AS received
+       FROM inquiries
+       WHERE datetime(created_at) >= datetime(?)
+       GROUP BY source`,
+    ).bind(month).all<{ source: string | null; received: number }>();
+    const counts = new Map<string, number>();
+    for (const { source, received } of result.results) {
+      const fields = (source || "").split(" | ").slice(1);
+      const origin = fields.find((field) => field.startsWith("source="))?.slice(7);
+      const medium = fields.find((field) => field.startsWith("medium="))?.slice(7);
+      const label = origin ? classifyTrafficSource(null, origin, medium).sourceLabel : "Unattributed forms";
+      counts.set(label, (counts.get(label) ?? 0) + received);
+    }
+    forms = {
+      available: true,
+      received30Days: [...counts.values()].reduce((sum, count) => sum + count, 0),
+      bySource: [...counts].map(([sourceLabel, received]) => ({ sourceLabel, received })),
+    };
+  } catch {
+    // Existing visit and click reporting stays available if inquiry storage cannot be read.
+  }
+
+  return Response.json(
+    { totals, quality, byProduct: byProduct.results, byEvent: byEvent.results, byDate: byDate.results, traffic, forms },
+    { headers: privateHeaders },
+  );
 };
