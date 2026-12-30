@@ -7835,5 +7835,76 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer YZ14 specification", "/laptops/yz14/"],
       ["Weiboer industrial equipment catalog", "/industrial-equipment/"]
     ]
+  },
+  "yg300-mini-projector-spec-conflicts-buyer-guide": {
+    slug: "yg300-mini-projector-spec-conflicts-buyer-guide",
+    title: "YG300 Mini Projector: How to Check Conflicting Brightness and Resolution Specs Before You Order",
+    description: "How to read the conflicting brightness, native resolution and input lines on Weiboer's YG300 mini LED projector, and what to confirm on a sample before a private-label order.",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    intro: "A pocket projector listing can show more than one brightness figure and more than one resolution. On Weiboer's YG300 listing, the detailed table gives a 320 × 240 native resolution and 10–20 ANSI lumens, while another row shows 600 LED lumens and a 1080P input claim. Those values measure different things, so buyers should separate them before comparing the YG300 with other projectors.",
+    sections: [
+      {
+        heading: "Separate native resolution from supported input",
+        paragraphs: [
+          "The YG300 detailed table lists a 320 × 240p native resolution. The 1080P value is described as a supported input. A projector can accept a 1080P signal and still display it on a lower-resolution panel, so the image a viewer sees is limited by the native panel.",
+          "For slides, spreadsheets or small text, ask for the native resolution on the approved sample and test the same file you plan to show in the room."
+        ]
+      },
+      {
+        heading: "Do not compare LED lumens with ANSI lumens",
+        paragraphs: [
+          "The YG300 listing shows 10–20 ANSI lumens in one place and 600 LED lumens in another. ANSI lumens are a standardized average brightness measure. LED lumen figures are not measured the same way, so they cannot be placed side by side as equal values.",
+          "Ask the supplier which method produced the quoted brightness, then observe the approved sample in the room where it will be used."
+        ],
+        bullets: [
+          "Record the ANSI figure the supplier confirms in writing",
+          "Ask what the 600 LED lumens value refers to",
+          "Test image brightness at the intended screen size and room light level"
+        ]
+      },
+      {
+        heading: "Match the projection size to the room",
+        paragraphs: [
+          "The listed projection size is 24–60 inches at a projection distance of 0.8–2 m, with manual focus and a 1000:1 contrast figure. A small screen in a dim room suits this format better than a large screen in a lit room.",
+          "Measure the throw distance in the actual room. Manual focus means the operator must set the image sharp each time the projector moves."
+        ]
+      },
+      {
+        heading: "Confirm weight, power and audio before packaging",
+        paragraphs: [
+          "The listing gives a 0.5 kg gross package weight, 10–24 W power and a 2 W built-in speaker. The product weight still requires confirmation, so do not use the package figure as the product weight on a retail label or shipping sheet.",
+          "For gift or home-theater programs, test the speaker level with the content you plan to sell with the unit."
+        ]
+      },
+      {
+        heading: "Set a sample acceptance list",
+        paragraphs: [
+          "Before approving a YG300 sample, record the native resolution, ANSI brightness, input behaviour, focus range, speaker level, product weight, color and packaging proof. Record the final configuration on the approved sample so the production run matches it."
+        ],
+        bullets: [
+          "Native resolution confirmed on the sample",
+          "ANSI brightness confirmed in writing",
+          "Product weight and package weight listed separately",
+          "Logo, color and packaging proof approved"
+        ]
+      }
+    ],
+    faq: [
+      ["Is the YG300 a 1080P projector?", "The listing claims 1080P as a supported input, while the detailed table gives 320 × 240p as the native resolution. Confirm both values on the approved sample."],
+      ["Which brightness figure should I use?", "Use the ANSI figure the supplier confirms in writing. Ask what the 600 LED lumens value means before comparing it with other models."],
+      ["What is the MOQ for the YG300?", "The listing shows a 10-set MOQ. Confirm the final MOQ for your customization scope."],
+      ["Can I customize colors or packaging?", "The listing shows multiple colors and OEM customization options. Confirm the final artwork and packaging requirements before production."]
+    ],
+    links: [
+      ["Projectors", "/projectors/"],
+      ["Mini Smart Projector YG300", "/projectors/wb-pj-05/"],
+      ["Projector Lumens Chart by Room", "/blog/projector-brightness-guide/"],
+      ["Projector Native Resolution and Screen Size Guide", "/blog/projector-native-resolution-screen-size-guide/"]
+    ],
+    sources: [
+      ["Weiboer YG300 Mini Smart Projector", "/projectors/wb-pj-05/"],
+      ["Weiboer projector catalogue", "/projectors/"]
+    ]
   }
 };
