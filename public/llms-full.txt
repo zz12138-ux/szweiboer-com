@@ -16,12 +16,12 @@
 
 ### 1. GX50 — 15.6-inch Intel Core i9 Business Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/wb-lt-03/
-- **Summary**: GX50 15.6" Intel Core i9-11900H / i9-12900HK business laptop OEM: up to 64GB DDR4, gigabit RJ45, fingerprint & backlit keypad. Sample from 1 pc.
+- **Summary**: GX50 15.6" Intel Core i9-11900H / i9-12900HK enterprise laptop & corporate notebook OEM: up to 64GB DDR4, gigabit RJ45, fingerprint & backlit keypad.
 - **Buyer Note**: What is the difference between i9-11900H and i9-12900HK? The 11th-gen i9-11900H is an 8-core 16-thread Tiger Lake H CPU with strong single-thread performance and lower cost, ideal for corporate deployment. The 12th-gen i9-12900HK is a hybrid 14-core 20-thread Alder Lake H CPU that delivers noticeably higher multi-thread performance for content creation and virtualization.
 
 ### 2. DS15 — 15.6-inch Dual-Screen Touch Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/wb-lt-04/
-- **Summary**: DS15 15.6" + 7" dual-screen touch laptop OEM: Intel N100 / N150, up to 32GB DDR4, RGB keyboard, fingerprint & 2MP camera. Sample from 1 pc.
+- **Summary**: DS15 15.6" + 7" two screen laptop (dual-screen touch notebook) OEM: Intel N100 / N150, up to 32GB DDR4, RGB keyboard & fingerprint. Sample from 1 pc.
 - **Buyer Note**: What is the difference between the Intel N100 and N150 options? Both CPUs are 4-core 4-thread Intel Alder Lake-N / Twin Lake chips designed for low-power business notebooks. N100 is the 2023 model with a 3.4 GHz turbo; N150 is the 2025 refresh with a 3.6 GHz turbo and slightly better efficiency. Both share the same platform and can be interchanged in the DS15 during production planning.
 
 ### 3. YG11 — 11.6-inch Folding Touch Laptop — OEM / ODM Ready
@@ -29,19 +29,19 @@
 - **Summary**: A compact 11.6-inch folding touch laptop platform for private-label brands, education programs and mobile-office distribution projects.
 - **Listed Specifications**: Display: 11.6-inch TN touch display, 1366 × 768, 65Hz | CPU: Intel Celeron N4020, dual core | Graphics: Integrated graphics | Memory: DDR4 6GB listed | Storage: SSD 128GB to 2TB options | Operating System: Windows 10 Pro | Cooling: Dual-fan cooling listed | Weight: 1.2kg listed | Warranty: 2 years listed | OEM Options: Logo, configuration and packaging customization
 
-### 4. FD16 — 16-inch Dual-Screen Touch Laptop — OEM / ODM Ready
+### 4. FD16 Dual 16-inch Touch Screen Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/dual-screen/wb-lt-09/
-- **Summary**: FD16 dual 16-inch touchscreen laptop OEM platform: Intel Core i5-12450H (8C/12T), dual 1920×1200 IPS panels, up to 64GB DDR4. Sample from 1 pc, custom logo.
+- **Summary**: FD16 dual screen laptop OEM platform: dual 16-inch 1920×1200 IPS touchscreens, Intel Core i5-12450H (8C/12T), up to 64GB DDR4. Sample from 1 pc.
 - **Buyer Note**: Can I customize the laptop with my brand? Yes. Logo printing, boot logo, keyboard language, hardware configuration and private-label packaging can be discussed for the selected OEM/ODM platform.
 
 ### 5. ODM PLATFORM — 15.6-inch Intel Business Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/wb-lt-02/
-- **Summary**: Shenzhen OEM/ODM NUC GR180 15.6" Intel business laptop with Core i5-1235U / i7-13620H, up to 64GB DDR4, dual M.2 SSD up to 4TB, Wi-Fi 6, fingerprint & custom logo.
+- **Summary**: NUC GR180 15.6" business laptop computer OEM for private-label & corporate fleets: Core i5-1235U / i7-13620H, up to 64GB DDR4, Wi-Fi 6 & RJ45. 1-pc sample.
 - **Buyer Note**: Can I add my own brand logo to the laptop body and boot screen? Yes. Weiboer offers factory-level branding including etched or printed body logo, custom boot logo, personalised BIOS strings, retail packaging design and manuals in your language.
 
-### 6. DS16 — 16-inch + 14-inch Dual-Screen Laptop — OEM / ODM Ready
+### 6. DS16 16-inch + 14-inch Dual Display Notebook — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/dual-screen/wb-lt-10/
-- **Summary**: DS16 16.1" + 14" dual-screen touch laptop OEM platform: 1920×1200 IPS main panel, 14" secondary touch screen, up to 64GB DDR4. Sample from 1 pc.
+- **Summary**: DS16 16.1" + 14" dual display notebook (dual screen workstation laptop) OEM: 1920×1200 IPS main panel, 14" secondary touch screen, up to 64GB DDR4.
 - **Buyer Note**: Can I customize the laptop with my brand? Yes. Logo printing, boot logo, keyboard language, hardware configuration and private-label packaging can be discussed for the selected OEM/ODM platform.
 
 ### 7. P15 15.6-inch Intel N95 Laptop — Two Product Styles
@@ -59,9 +59,9 @@
 - **Summary**: Direct OEM supply of FD15 dual 14" Yoga touch laptop. Intel N150 processor, dual 1920×1200 IPS displays, DDR4 up to 32GB, Wi-Fi 6 + BT 5.2. Sample from 1 pc, custom private-label branding.
 - **Listed Specifications**: Display: Dual 14-inch touch screens, 1920 × 1200 listed | CPU: Intel Alder Lake-N N150 listed | Graphics: Integrated Intel UHD Graphics listed | Memory: DDR4 8GB / 16GB / 32GB listed | Storage: M.2 SSD; 1TB / 2TB referenced in title | Battery: 6500mAh listed | Wireless: Wi-Fi 6 and Bluetooth 5.2 listed | Warranty: 1 year listed | MOQ: 1 piece listed
 
-### 10. TX11 11-inch Yoga Touch Laptop
+### 10. TX11 11-inch Core i5-1240P 360° Yoga Touch Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/tx11/
-- **Summary**: 11-inch touchscreen · Intel Core i5-1240P · Convertible hinge. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: TX11 11-inch (1920×1200) 360° convertible Yoga touch laptop OEM: 12-core Intel Core i5-1240P, Wi-Fi 6, full-function Type-C & up to 32GB DDR4.
 - **Listed Specifications**: Configuration highlights: 11-inch touchscreen · Intel Core i5-1240P · Convertible hinge | Processor: Intel Core i5-1240P | Graphics: Intel Iris Xe Graphics eligible | RAM: DDR4 :8GB,16GB,32G (1 Card slot) | Storage: M2 SSD: 128GB,256GB,512GB,1TB,2TB(1 Card slot) | I/O Port: USB3.0*1 ,HDMI*1,type- c *1 ,Full function TYPC-C*1,3.5mm *1 | Wi-Fi: 2.5 & 5G WIFI 6 + Bluetooth 5.2 | Battery: 3000mAh 34.5WH 11.5V Lithium polymer battery | Keyboard: With backlit keyboard + Face recognition unlock
 
 ### 11. N16 — 16-inch Intel N5095 Business Laptop — OEM / ODM Ready
@@ -74,14 +74,14 @@
 - **Summary**: A 10.5-inch touch device listed as a 3-in-1 tablet, mini laptop and handheld gaming console with removable controller handles. The platform uses Intel N95, DDR4 memory and M.2 SSD options.
 - **Listed Specifications**: Display: 10.5-inch IPS touchscreen, 1920 × 1280 listed | CPU: Intel Alder Lake-N N95 listed | Memory: DDR4 8GB / 16GB / 32GB listed | Storage: M.2 SSD 128GB / 256GB / 512GB / 1TB / 2TB listed | Battery: 4500mAh listed | Camera: 2MP listed | Ports: Type-C, USB 3.0, DC and audio interface listed | Operating System: Windows 10 / Windows 11 listed | Warranty: 1 year listed | MOQ: 1 piece listed
 
-### 13. BT201 7-inch Pocket Laptop
+### 13. BT201 7-inch Pocket Touchscreen Mini Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/bt201/
-- **Summary**: 7-inch 1280 × 800 touchscreen · Intel N95 source configuration · Compact keyboard. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: BT201 ultra-compact 7-inch (1280×800) touchscreen pocket mini laptop OEM: Intel Alder Lake-N95, CNC aluminum shell & M.2 SSD for field technicians.
 - **Listed Specifications**: Configuration highlights: 7-inch 1280 × 800 touchscreen · Intel N95 source configuration · Compact keyboard | Screen: 7 inch LED Touch screen 1280*800 | Ram: DDR4:8GB / 16GB / 32GB | Battery: High capacity battery,3000MAh | I/O Port: USB3.0*1, TF*1, DC*1
 
-### 14. CY006 16-inch Ryzen 7 Laptop
+### 14. CY006 16-inch 2.5K AMD Ryzen 7 8845HS Creator Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/cy006/
-- **Summary**: 16-inch 2560 × 1600 IPS · AMD Ryzen 7 8845HS · Radeon 780M graphics. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: CY006 16-inch 2.5K (2560×1600) high-performance business & creator laptop OEM: AMD Ryzen 7 8845HS, Radeon 780M graphics & DDR5. Sample from 1 pc.
 - **Listed Specifications**: Configuration highlights: 16-inch 2560 × 1600 IPS · AMD Ryzen 7 8845HS · Radeon 780M graphics | Operating system: Windows 10 Windows 11 | Display resolution: 2560X1600 | Wi-Fi: WiFi 802.11 a/b/g | Panel type: IPS | Display ratio: 16:10 | Weight: 1.9KG | Screen: 16 inch IPS screen 2560x1600 2K | Processor: AMD Ryzen R7-8845HS | Graphics: AMD Radeon 780M | Memory: DDR5(2 Card slot) | Storage: M2 SSD(2 Card slot) | Battery: 5800mA | I/O Port: 3 x USB 3.1 , 2 x Type-C Full function
 
 ### 15. A7 14-inch Student Laptop — OEM Ready
@@ -94,9 +94,9 @@
 - **Summary**: An 11-inch Yoga touch laptop listed with Intel N100, 1920 × 1280 display, DDR4 up to 32GB and M.2 storage up to 2TB. Confirm stylus support and final configuration before sampling.
 - **Listed Specifications**: Display: 11-inch IPS Yoga touch, 1920 × 1280 listed | CPU: Intel N100 listed | Graphics: Integrated Intel UHD Graphics listed | Memory: DDR4 8GB / 16GB / 32GB listed | Storage: M.2 128GB / 256GB / 512GB / 1TB / 2TB listed | Operating System: Windows 10 / Windows 11 listed | Weight: 1kg listed | Warranty: 2 years listed | MOQ: 1 piece listed
 
-### 17. HL16 16-inch Touchscreen Laptop
+### 17. HL16 16-inch 1920×1200 Touchscreen Business Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/hl16/
-- **Summary**: 16-inch IPS touchscreen · Intel Core i3-8109U · 1920 × 1200 display. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: HL16 16-inch (1920×1200 16:10) IPS touchscreen business laptop OEM: Intel Core i3-8109U, face-unlock camera, DDR4 up to 32GB & M.2 SSD. 1-pc sample.
 - **Listed Specifications**: Configuration highlights: 16-inch IPS touchscreen · Intel Core i3-8109U · 1920 × 1200 display | Operating system: Windows 10/ 11 | Screen size: 16" | Display resolution: 1920*1200 | Wi-Fi: Dual-band 2.4G/5G WiFi + Bluetooth 4.2 | Ports: 2*USB3.0,Type-c*1,1*HDMI ,1*SD slot,1 *3.5mm | Panel type: IPS | Display ratio: 16:10 | Weight: 1.7KG | Processor: Intel Core i3-8109U (3.0GHz-3.6GHz,2 Core 4 Thread) | Storage: M2 SSD: 128GB,256GB,512GB,1TB ,2TB | Memory: DDR4:8GB / 16GB / 32GB | Camera: Built-in 1.0 million pixels camera(with Face recognition unlocking)
 
 ### 18. MAX16 Triple-Screen Laptop — OEM / ODM Ready
@@ -109,9 +109,9 @@
 - **Summary**: A 14-inch FHD business laptop listing with Intel Jasper Lake N5095, Intel UHD Graphics, DDR4 memory and configurable M.2 SSD storage. Confirm RAM, storage and Windows edition on the selected quotation.
 - **Listed Specifications**: Display: 14-inch FHD IPS, 1920 × 1080 listed | CPU: Intel Jasper Lake N5095, 4-core / 4-thread, 2.0–2.9GHz listed | Graphics: Intel UHD Graphics | Memory: DDR4 8GB / 16GB / 32GB listed | Storage: M.2 SSD 128GB / 256GB / 512GB / 1TB / 2TB options listed | Operating System: Windows 10 / Windows 11 listed | Wireless: Dual-band Wi-Fi 802.11ac/b/g/n and Bluetooth 4.2 listed | Ports: USB 3.0 ×2 listed | Camera: 1MP listed | Warranty: 2 years listed | MOQ: 1 piece listed | Lead Time: 7 days for 1 piece listed; larger quantities take longer or require negotiation
 
-### 20. A108 10.1-inch 2-in-1 Laptop
+### 20. A108 10.1-inch Detachable Kickstand 2-in-1 Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/a108/
-- **Summary**: 10.1-inch 800 × 1280 touchscreen · Intel Celeron N4120 · Detachable keyboard. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: A108 10.1-inch detachable kickstand 2-in-1 Windows 11 laptop OEM: Intel Celeron N4120, pogo-pin keyboard & dual cameras for classroom & retail POS.
 - **Listed Specifications**: Configuration highlights: 10.1-inch 800 × 1280 touchscreen · Intel Celeron N4120 · Detachable keyboard | Screen Size: 10.1" | Operating System: Win 11 | Display Resolution: 800*1280
 
 ### 21. AMD-156 15.6-inch Ryzen 7 Business Laptop — OEM / ODM Ready
@@ -119,9 +119,9 @@
 - **Summary**: A 15.6-inch FHD business laptop platform listed with AMD Ryzen 7 2700U, Radeon Vega graphics, DDR4 memory up to 32GB, M.2 storage up to 2TB and a 5000mAh battery. Confirm the selected memory, storage and operating-system image before sampling.
 - **Listed Specifications**: Display: 15.6-inch IPS, 1920 × 1080 listed | CPU: AMD Ryzen 7 2700U listed | Graphics: Radeon Vega integrated graphics listed | Memory: DDR4 8GB / 16GB / 32GB shown | Storage: M.2 up to 2TB listed | Battery: 5000mAh listed | Operating System: Windows 10 listed | Wireless: Dual-band Wi-Fi and Bluetooth listed | MOQ: 1 piece listed
 
-### 22. XI33 15.6-inch Intel N5095 Laptop
+### 22. XI33 15.6-inch Fingerprint Office & Student Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/xi33/
-- **Summary**: 15.6-inch FHD display · Intel Celeron N5095 · Fingerprint reader. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: XI33 15.6-inch Full HD wholesale entry office & student laptop OEM: Intel N5095 / N95, touchpad fingerprint reader, numeric keypad & custom branding.
 - **Listed Specifications**: Configuration highlights: 15.6-inch FHD display · Intel Celeron N5095 · Fingerprint reader | Wi-Fi: 2.4G &5G wifi | Camera: Built-in 2 MP | Battery: 5000mAh | I/O Port: USB3.0 *3 TYPEA USB3.0 *1 TYPE-C | Processor: Intel N5095 | Screen Size: 15.6inch 1920*1080 IPS
 
 ### 23. F158G 15.6-inch Intel Core i7 Business Laptop — OEM / ODM Ready
@@ -129,14 +129,14 @@
 - **Summary**: A 15.6-inch FHD business laptop listing with Intel Core i7-1165G7, Intel UHD Graphics, DDR4 memory options and M.2 SSD storage. Confirm memory, storage, Windows edition and the final I/O layout on the quotation.
 - **Listed Specifications**: Display: 15.6-inch FHD IPS, 1920 × 1080 listed | CPU: Intel Core i7-1165G7 | Graphics: Intel UHD Graphics listed | Memory: DDR4 8GB / 16GB / 32GB listed | Storage: M.2 SSD 128GB / 256GB / 512GB / 1TB / 2TB options listed | Operating System: Windows 10 / Windows 11 listed | Wireless: Wi-Fi listed; confirm exact standard and Bluetooth version | Ports: USB 3.0 and HDMI mentioned; confirm complete layout | MOQ: 1 piece listed
 
-### 24. P225 15.6-inch Intel Core i5 Laptop
+### 24. NUC P225 15.6-inch Core i5-1240P Laptop for Work — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/p225/
-- **Summary**: 15.6-inch 1920 × 1080 IPS · Intel Core i5-1240P · Intel Iris Xe graphics. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: NUC P225 15.6-inch Full HD IPS laptop for work & business class laptop procurement: 12-core Intel Core i5-1240P, Iris Xe, full-function Type-C & Wi-Fi 6.
 - **Listed Specifications**: Configuration highlights: 15.6-inch 1920 × 1080 IPS · Intel Core i5-1240P · Intel Iris Xe graphics | Screen: 15.6 inch IPS screen 1920*1080 IPS | Processor: Intel Core i5-1240P (2.1Ghz~4.4Ghz,12 Core 16 Thread) | Graphics: Intel Iris Xe Graphics | Wi-Fi: WIFI 6 ,11a/b/g/n/ac/ax 1T1R Module | Bluetooth: Bluetooth 5.3 | Keyboard: Backlight keyboard | Battery: 4000mAH 11.4V | I/O Port: Full-Featured TYPE-C *1,TYPE-C*1, USB 3.2 Gen 1 *2 ,RJ45 * 1
 
-### 25. N17 17.3-inch Intel N5095 Laptop
+### 25. N17 17.3-inch Big-Screen Intel N5095 Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/n17/
-- **Summary**: 17.3-inch IPS display · Intel Celeron N5095 · 1600 × 900 resolution. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: N17 17.3-inch (1600×900) large-screen budget office laptop wholesale & OEM: Intel Celeron N5095, up to 32GB DDR4, fingerprint & full numeric keypad.
 - **Listed Specifications**: Configuration highlights: 17.3-inch IPS display · Intel Celeron N5095 · 1600 × 900 resolution | Screen: 17.3 inch IPS screen 16:9 1600*900 | Processor: Intel celeron N5095 (2.0Ghz~2.9Ghz,4 Core 4 Thread) | Graphics: Intel UHD Graphics | System: win 8/10/11 | Memory: DDR4 8GB 16gb 32GB | Storage: M2 SSD: 128GB,256GB,512GB,1TB,2TB | Wi-Fi: 802.11B/G & 802.11B/G/N& ac +BT | Keyboard: With backlit keyboard
 
 ### 26. AI-156 15.6-inch Intel Core Ultra Laptop — OEM / ODM Ready
@@ -144,9 +144,9 @@
 - **Summary**: A 15.6-inch metal business laptop listing with Intel Core Ultra CPU options, DDR5 memory, Wi-Fi 6 and fingerprint unlock. The listing title, variant list and graphics fields do not fully agree on CPU, graphics and aspect ratio, so confirm the exact configuration on the quotation before sampling.
 - **Listed Specifications**: Display: 15.6-inch IPS, 1920 × 1080 listed; listing also states 16:10 and separately 16:9, confirm panel | CPU: Page attributes identify Intel; visible options include Core Ultra 5 125H / 225H, Ultra 7 255H, Ultra 9 285H. Title also mentions 185H, not seen in the visible options; confirm exact SKU | Graphics: Key attribute lists Intel Arc 130T; another field lists Intel UHD Graphics. Confirm actual graphics per CPU configuration | Memory: Onboard DDR5 24GB / 32GB options shown | Storage: M.2 NVMe 128GB / 256GB / 512GB / 1TB / 2TB options listed | Operating System: Windows 10 / 11 Pro listed | Wireless: Wi-Fi 6 and Bluetooth 5.2 listed | Ports: USB 3.0 ×2 listed | Body: Metal listed | Other: Fingerprint unlock and backlit keyboard listed | MOQ: 1 piece listed | Lead Time: 31 days listed for one piece; larger quantities to be negotiated
 
-### 27. N18 18.5-inch Intel N95 Laptop
+### 27. N18 18.5-inch 1920×1080 Large-Display Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/n18/
-- **Summary**: 18.5-inch 1920 × 1080 display · Intel Processor N95 · DDR4 memory. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: N18 18.5-inch Full HD (1920×1080) desktop-replacement laptop OEM: Intel Alder Lake-N95, up to 32GB DDR4 & M.2 SSD for elder-friendly & kiosk desks.
 - **Listed Specifications**: Configuration highlights: 18.5-inch 1920 × 1080 display · Intel Processor N95 · DDR4 memory | Screen: 18.5 inch LED 16:9 HD 1920*1080 | Processor: Intel Alder Lake-N95(2.0Ghz~3.2Ghz,4 Core 4 Thread) | Graphics: Intel UHD Graphics | Memory: DDR4\3200MHz :8GB,16GB,32G | Storage: M2 SSD: 128GB,256GB,512GB,1TB ,2TB | Keyboard: Chocolate keyboard and keyboard Backlight | Camera: Built-in 0.3MP | Bluetooth: Bluetooth 5.0
 
 ### 28. S15 15.6-inch Student and Education Laptop — Two CPU Versions
@@ -154,19 +154,19 @@
 - **Summary**: Two Alibaba listings use the S15 designation for different 15.6-inch student laptop versions. One lists Intel N5095 with DDR4 up to 32GB and M.2 up to 2TB; the other lists Intel Celeron J4105, 8GB RAM and a 1920 × 1280 display. Confirm the selected version on the quotation.
 - **Listed Specifications**: Version 1: Intel N5095; IPS FHD; DDR4 up to 32GB; M.2 up to 2TB; 2MP camera; Wi-Fi 5 | Version 2: Intel Celeron J4105; 15.6-inch 1920 × 1280 IPS; 8GB RAM; 2MP camera; dual-band Wi-Fi | Battery: 5000mAh listed on both product sources | Operating System: Windows 11 Pro listed for N5095 version; Windows 10 listed for J4105 version | MOQ: 1 piece listed on both sources
 
-### 29. TU46 15.6-inch Laptop with GeForce MX450
+### 29. TU46 15.6-inch GeForce MX450 / Core Business Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/tu46/
-- **Summary**: 15.6-inch display · Intel Core i3-1115G4 listing · GeForce MX450 2GB. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: TU46 (and TU47 Core i5-1240P series) 15.6-inch FHD IPS business laptop OEM with optional NVIDIA GeForce MX450 2GB discrete graphics & numeric keypad.
 - **Listed Specifications**: Configuration highlights: 15.6-inch display · Intel Core i3-1115G4 listing · GeForce MX450 2GB | SSD: 128GB/256GB/512GB/1TB Optional | Battery: 11.4V 3Cells 3S1P 5000mAh | Camera: Built-in 2.0MP | System: Win10 | I/O Port: 2*USB3.0 , 2*USB2.0, 2IN1 SD/MMC,3.5mm 1 Jack
 
-### 30. A110 10.5-inch 2-in-1 Laptop
+### 30. A110 10.5-inch 1920×1280 Touch 2-in-1 Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/a110/
-- **Summary**: 10.5-inch 1920 × 1280 touchscreen · Intel Celeron N4100 · M.2 storage options. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: A110 10.5-inch (1920×1280) 3:2 IPS touchscreen 2-in-1 detachable laptop OEM: Intel N4100, 8GB/16GB RAM & dual-band Wi-Fi for mobile work & education.
 - **Listed Specifications**: Configuration highlights: 10.5-inch 1920 × 1280 touchscreen · Intel Celeron N4100 · M.2 storage options | Operating system: Windows 10/Windows 11 | Display resolution: 1920*1280 | Wi-Fi: WiFi 802.11 ac/b/g/n + Bluetooth 4.2 | Ports: USB 3.0*1 | Panel type: IPS | Weight: 1KG | Processor: Intel Celeron N4100 | Graphics: Intel UHD Graphics 600 | RAM: LPDDR4 8GB / 16GB | Storage: M.2 SSD 128GB / 256GB / 512GB / 1TB (M.2 Expansion) | Camera: Front 2.0MP + Rear 5.0MP HD Dual Cameras | Battery: 7.4V 4000mAh Lithium-ion polymer (29.6Wh, ~5-6 Hours)
 
-### 31. NC14 14-inch Intel N150 Laptop
+### 31. NC14 14-inch Intel N150 DDR5 Slim Laptop for Business — OEM
 - **URL**: https://www.szweiboer.com/laptops/nc14/
-- **Summary**: 14-inch 1920 × 1080 display · Intel Processor N150 · Intel integrated graphics. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: NC14 14-inch Full HD slim laptop for business & corporate fleets: Intel Twin Lake N150, 12GB/16GB DDR5, Wi-Fi 6 & full-function Type-C. 1-pc sample.
 - **Listed Specifications**: Configuration highlights: 14-inch 1920 × 1080 display · Intel Processor N150 · Intel integrated graphics | Operating system: windows 11 | Display resolution: 1920*1080 | Wi-Fi: WIFi 6 11a/b/g/n/ac 1T1R(intel AX101) | Panel type: IPS | Display ratio: 16:9 | Screen: 14 inch 1920*1080 | Processor: Intel Twin Lake N150(2.5Ghz~3.6Ghz,4 Core 4 Thread) | Graphics: Intel HD Graphics | Bluetooth: Bluetooth5.2 | Camera: Built-in 2 million pixels camera | Battery: High density polymer lithium battery 7.6V/4500mAH | I/O Port: Full-Featured TYPE-C *1,TYPE-C*1, USB 3.2 Gen 1 *2
 
 ### 32. P8 8-inch Yoga 2-in-1 Touch Laptop — OEM / ODM Ready
@@ -174,29 +174,29 @@
 - **Summary**: An 8-inch Yoga 2-in-1 touch laptop. The Alibaba title identifies Intel N95; the options show an Intel N100 variant. Confirm the selected CPU, memory, storage and operating-system edition before sampling.
 - **Listed Specifications**: Display: 8-inch touch display, 1280 × 800 listed | CPU: Intel N95 product title; Intel N100 option shown | Memory: DDR5 12GB listed | Storage: M.2 up to 2TB in the product title; storage variants shown up to 2TB | Operating System: Windows 10 Pro listed in key attributes; WIN 10/11 appears in description, confirm edition | Wireless: Wi-Fi 6 and Bluetooth 5.2 listed in description | Weight: 0.78kg listed in description | Warranty: 2 years listed
 
-### 33. GN16 16-inch Intel N100 Laptop
+### 33. GN16 16-inch 180°-Lay-Flat Intel N100 Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/gn16/
-- **Summary**: 16-inch 1920 × 1080 IPS · Intel Processor N100 · 180° hinge. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: GN16 16-inch (1920×1080) IPS 180°-lay-flat office & education laptop OEM: Intel Processor N100, large keyboard deck & low-MOQ private-label options.
 - **Listed Specifications**: Configuration highlights: 16-inch 1920 × 1080 IPS · Intel Processor N100 · 180° hinge | Operating system: windows 11 | Screen size: 16 | Display resolution: 1920*1080 | Wi-Fi: 2.5 & 5G WIFI 802.11ac/b/g/n | Panel type: IPS | Video card: Intel UHD Graphics | Display ratio: 16:9 | Bluetooth: Bluetooth4.2 | Camera: Built-in 0.3MP | Battery: lithium battery 7.4V/5000mA | I/O Port: MINI-HDMI,USB3.0*2,Type-c,headphone jack | Keyboard: Full-size keyboard
 
-### 34. FD14 — 14.1-inch Dual-Screen Touch Laptop — OEM / ODM Ready
+### 34. FD14 Foldable Dual 14.1-inch 2K Touch Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/dual-screen/fd14/
-- **Summary**: FD14 360° foldable dual 14.1" 2K IPS touch laptop OEM: Intel N100, up to 32GB DDR4, M.2 SSD up to 2TB. Sample from 1 pc, custom logo & keyboard.
+- **Summary**: FD14 360° foldable dual monitor laptop OEM: dual 14.1" 2240×1440 2K IPS touchscreens, Intel N100, up to 32GB DDR4 & M.2 SSD up to 2TB. 1-pc sample.
 - **Buyer Note**: Can I customize the laptop with my brand? Yes. Logo printing, boot logo, keyboard language, hardware configuration and private-label packaging can be discussed for the selected OEM/ODM platform.
 
-### 35. TU78 17.3-inch and 18.5-inch Laptop Platform
+### 35. TU78 17.3-inch / 18.5-inch Core i5 FHD Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/tu78/
-- **Summary**: 17.3-inch model shown · 18.5-inch option listed · 1920 × 1080 display. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: TU78 large-format 17.3-inch (up to 360Hz option) and 18.5-inch FHD laptop OEM platform with Intel Core i5 processor, backlit keyboard & custom logo.
 - **Listed Specifications**: Configuration highlights: 17.3-inch model shown · 18.5-inch option listed · 1920 × 1080 display | Graphics: Intel UHD Graphics | System: Windows 10/11 pro | Storage: M2 SSD: 128GB,256GB,512GB,1TB ,2TB | Wi-Fi: Dual frequency WIFI,2.4G/5G | Keyboard: Colorful backlit keyboard | Camera: Built-in 2MP | Display options: 17.3-inch unit pictured. Confirm the 18.5-inch configuration and refresh rate separately.
 
-### 36. TU14 14-inch Metal Laptop
+### 36. TU14 14-inch Metal-Body Professional Business Laptop — OEM
 - **URL**: https://www.szweiboer.com/laptops/tu14/
-- **Summary**: 14-inch display · Metal chassis · DDR4 memory. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: TU14 14-inch aluminum metal-chassis professional laptop OEM: configurable DDR4 memory, M.2 SSD, custom laser-etched lid logo & localized keyboards.
 - **Listed Specifications**: Configuration highlights: 14-inch display · Metal chassis · DDR4 memory | Memory: DDR4 :8GB,16GB,32G | Storage: SSD: 128GB,256GB,512GB,1TB ,2TB(Support NVME) | Keyboard: With backlit keyboard | Camera: Built-in 2 million pixels Camera | Battery: 3S1P 5000mA 57.75Wh | I/O Port: Type-C*1,USB 3.0 *2,USB2.0*1,audio jack ,HDMI | Graphics: Intel Iris Xe Graphics
 
-### 37. A107 10.1-inch Intel N4100 2-in-1 Laptop
+### 37. A107 10.1-inch Intel N4100 2-in-1 Windows Tablet Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/a107/
-- **Summary**: 10.1-inch 800 × 1280 touchscreen · Intel Celeron N4100 · M.2 storage options. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: A107 10.1-inch IPS touchscreen 2-in-1 Windows tablet laptop OEM: Intel Celeron N4100, detachable folio keyboard & custom branding for education/POS.
 - **Listed Specifications**: Configuration highlights: 10.1-inch 800 × 1280 touchscreen · Intel Celeron N4100 · M.2 storage options | Screen: 10,1 inch Touch iPS 800*1280 2 in 1 Windows tablet | Processor: Intel Gemini Lake N4100(1.10Ghz~2.4Ghz,4 Core) | Graphics: Intel UHD Graphics 600 | RAM: DDR4 6GB/8GB | Camera: 2MP + 2MP camera | Battery: 7.6V/4500mAH | Storage: M2:64GB,128GB,256GB,512GB,1TB, | System: Windows 11
 
 ### 38. YG14 14-inch Yoga Touch Business Laptop — OEM / ODM Ready
@@ -204,14 +204,14 @@
 - **Summary**: A 14-inch Yoga touch business laptop platform listed with Intel N95, 1920 × 1080 IPS display, DDR4 16GB / 32GB, M.2 storage up to 2TB and fingerprint unlock.
 - **Listed Specifications**: Display: 14-inch Yoga touch, 1920 × 1080 IPS listed | CPU: Intel Alder Lake-N N95 listed | Graphics: Integrated Intel UHD Graphics listed | Memory: DDR4 16GB / 32GB listed | Storage: M.2 128GB / 256GB / 512GB / 1TB / 2TB listed | Battery: 5000mAh listed | Operating System: Windows 10 / 11 Pro listed | Camera: 2MP built-in camera listed | Warranty: 1 year listed | MOQ: 1 piece listed
 
-### 39. FD10 10.5-inch Dual-Screen Laptop
+### 39. FD10 Dual 10.5-inch 360° Touch 2 Screen Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/fd10/
-- **Summary**: Dual 10.5-inch touch displays · 1920 × 1280 resolution listed · Intel N95. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: FD10 compact 10.5" dual display laptop (2 screen laptop) OEM: dual 1920×1280 IPS touchscreens, Intel N95 & 360° Yoga hinge for mobile productivity.
 - **Listed Specifications**: Configuration highlights: Dual 10.5-inch touch displays · 1920 × 1280 resolution listed · Intel N95 | Screen: Dual 10.5 inch Touch 1920*1280 | Graphics: Intel UHD Graphics | Storage: M2 SSD | Battery: 3200mA | I/O Port: 1 x Type-c full function
 
-### 40. R215 15.6-inch Ryzen 7 Laptop
+### 40. NUC R215 15.6-inch AMD Ryzen 7 6800H Business Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/r215/
-- **Summary**: 15.6-inch 1920 × 1080 IPS · AMD Ryzen 7 6800H · Radeon 680M graphics. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: NUC R215 15.6-inch FHD IPS AMD Ryzen 7 6800H (8C/16T, Radeon 680M) business workstation laptop OEM for enterprise multitasking & distributor lines.
 - **Listed Specifications**: Configuration highlights: 15.6-inch 1920 × 1080 IPS · AMD Ryzen 7 6800H · Radeon 680M graphics | Screen: 15.6 inch IPS screen 1920*1080 IPS | Processor: AMD Ryzen 7 6800H(3.2GHz~4.7GHz,8 core 16 thread) | Graphics: AMD Radeon 680M | Wi-Fi: WIFI 6 ,11a/b/g/n/ac/ax 1T1R Module | Bluetooth: Bluetooth 5.3 | Keyboard: Backlight keyboard | Battery: 4000mAH 11.4V | I/O Port: Full-Featured TYPE-C *1,TYPE-C*1, USB 3.2 Gen 1 *2 ,RJ45 * 1
 
 ## OEM Gaming Laptops (RTX 3060 to RTX 5090) (https://www.szweiboer.com/gaming-laptops/)
@@ -256,41 +256,41 @@
 - **Summary**: Colorful P16 Pro 16" 2.5K OEM gaming laptop: Core i7-13650HX / i9-13900HX with RTX 5050, 5070 or 5070 Ti, 165Hz/300Hz IPS. Sample from 1 pc.
 - **Buyer Note**: What CPU and GPU options are listed for P16 Pro? The supplier configuration table lists Core i7-13650HX with RTX 5050 8GB, Core i9-13900HX with RTX 5070 8GB, and Core i9-13900HX with RTX 5070 Ti 12GB as options for P16 Pro.
 
-### 9. NH62 17.3-inch Ryzen 7 Gaming Laptop
+### 9. NH62 17.3-inch 2K 165Hz Ryzen 7 Gaming Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/nh62/
-- **Summary**: 17.3-inch 2K 165Hz display · AMD Ryzen 7 255. Confirm the final hardware configuration, branding and order terms with Weiboer.
-- **Buyer Note**: Can I request an OEM quote? Share the configuration, quantity, target market and customization requirements with Weiboer.
+- **Summary**: NH62 17.3-inch QHD 2K (2560×1440) 165Hz 100% sRGB gaming & creator laptop OEM: AMD Ryzen 7-255 (8C/16T), DDR5 & PCIe NVMe. Sample from 1 pc.
+- **Buyer Note**: What are the core specifications of the NH62 OEM platform? Listed configuration lines include Configuration highlights: 17.3-inch 2K 165Hz display · AMD Ryzen 7 255; Display resolution: 2 K; Operating system: Windows 11; Wi-Fi: Wi-Fi 6 + BT,(BT 5.1 M.2 2230 (Garfield Peak 2)); Display ratio: 16:9. Confirm your exact CPU, RAM, SSD and OS combination on the written quotation before sampling.
 
-### 10. NH63 18-inch Gaming Laptop
+### 10. NH63 18-inch 2.5K 240Hz Core Ultra 9 Gaming Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/nh63/
-- **Summary**: 18-inch 240Hz display · Intel Core Ultra 9 275HX. Confirm the final hardware configuration, branding and order terms with Weiboer.
-- **Buyer Note**: Can I request an OEM quote? Share the configuration, quantity, target market and customization requirements with Weiboer.
+- **Summary**: NH63 18-inch 2.5K 240Hz flagship barebone gaming laptop OEM: Intel Core Ultra 9 275HX, discrete RTX 50-series options, DDR5 & custom BIOS branding.
+- **Buyer Note**: What are the core specifications of the NH63 OEM platform? Listed configuration lines include Configuration highlights: 18-inch 240Hz display · Intel Core Ultra 9 275HX; Display resolution: 2560*1600; Operating system: Windows 11; Display ratio: 16:10; Processor: Intel Ultra9 275HX (2.7Ghz~5.4Ghz, 24 Core 24 Thread). Confirm your exact CPU, RAM, SSD and OS combination on the written quotation before sampling.
 
-### 11. Colorful X16 Pro 16-inch RTX 5070 Ti Gaming Laptop
+### 11. Colorful X16 Pro 16-inch Core Ultra 7 + RTX 5070 Ti — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/x16-pro/
-- **Summary**: 16-inch 2560 × 1600 180Hz · Intel Core Ultra 7 255HX · GeForce RTX 5070 Ti 12GB. Confirm the final hardware configuration, branding and order terms with Weiboer.
-- **Buyer Note**: Can I request an OEM quote? Share the configuration, quantity, target market and customization requirements with Weiboer.
+- **Summary**: Colorful X16 Pro 16-inch 2.5K 180Hz thin gaming laptop OEM: Intel Core Ultra 7 255HX (20 cores), NVIDIA RTX 5070 Ti 12GB GDDR7 & DDR5 memory.
+- **Buyer Note**: What are the core specifications of the Colorful X16 Pro OEM platform? Listed configuration lines include Configuration highlights: 16-inch 2560 × 1600 180Hz · Intel Core Ultra 7 255HX · GeForce RTX 5070 Ti 12GB; Display resolution: 2560*1600; Operating system: Windows 11; Screen: 16-inch / IPS QHD 2.5K (2560*1600) / 180Hz / 100% sRGB; Graphics: RTX 5070Ti (12GB) 140W Full Power TGP. Confirm your exact CPU, RAM, SSD and OS combination on the written quotation before sampling.
 
 ## Integrated Dual-Screen Laptops (https://www.szweiboer.com/laptops/dual-screen/)
 
-### 1. FD16 — 16-inch Dual-Screen Touch Laptop — OEM / ODM Ready
+### 1. FD16 Dual 16-inch Touch Screen Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/laptops/dual-screen/wb-lt-09/
-- **Summary**: FD16 dual 16-inch touchscreen laptop OEM platform: Intel Core i5-12450H (8C/12T), dual 1920×1200 IPS panels, up to 64GB DDR4. Sample from 1 pc, custom logo.
+- **Summary**: FD16 dual screen laptop OEM platform: dual 16-inch 1920×1200 IPS touchscreens, Intel Core i5-12450H (8C/12T), up to 64GB DDR4. Sample from 1 pc.
 - **Buyer Note**: Can I customize the laptop with my brand? Yes. Logo printing, boot logo, keyboard language, hardware configuration and private-label packaging can be discussed for the selected OEM/ODM platform.
 
-### 2. DS16 — 16-inch + 14-inch Dual-Screen Laptop — OEM / ODM Ready
+### 2. DS16 16-inch + 14-inch Dual Display Notebook — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/dual-screen/wb-lt-10/
-- **Summary**: DS16 16.1" + 14" dual-screen touch laptop OEM platform: 1920×1200 IPS main panel, 14" secondary touch screen, up to 64GB DDR4. Sample from 1 pc.
+- **Summary**: DS16 16.1" + 14" dual display notebook (dual screen workstation laptop) OEM: 1920×1200 IPS main panel, 14" secondary touch screen, up to 64GB DDR4.
 - **Buyer Note**: Can I customize the laptop with my brand? Yes. Logo printing, boot logo, keyboard language, hardware configuration and private-label packaging can be discussed for the selected OEM/ODM platform.
 
-### 3. FD14 — 14.1-inch Dual-Screen Touch Laptop — OEM / ODM Ready
+### 3. FD14 Foldable Dual 14.1-inch 2K Touch Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/dual-screen/fd14/
-- **Summary**: FD14 360° foldable dual 14.1" 2K IPS touch laptop OEM: Intel N100, up to 32GB DDR4, M.2 SSD up to 2TB. Sample from 1 pc, custom logo & keyboard.
+- **Summary**: FD14 360° foldable dual monitor laptop OEM: dual 14.1" 2240×1440 2K IPS touchscreens, Intel N100, up to 32GB DDR4 & M.2 SSD up to 2TB. 1-pc sample.
 - **Buyer Note**: Can I customize the laptop with my brand? Yes. Logo printing, boot logo, keyboard language, hardware configuration and private-label packaging can be discussed for the selected OEM/ODM platform.
 
-### 4. FD10 10.5-inch Dual-Screen Laptop
+### 4. FD10 Dual 10.5-inch 360° Touch 2 Screen Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/fd10/
-- **Summary**: Dual 10.5-inch touch displays · 1920 × 1280 resolution listed · Intel N95. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: FD10 compact 10.5" dual display laptop (2 screen laptop) OEM: dual 1920×1280 IPS touchscreens, Intel N95 & 360° Yoga hinge for mobile productivity.
 - **Listed Specifications**: Configuration highlights: Dual 10.5-inch touch displays · 1920 × 1280 resolution listed · Intel N95 | Screen: Dual 10.5 inch Touch 1920*1280 | Graphics: Intel UHD Graphics | Storage: M2 SSD | Battery: 3200mA | I/O Port: 1 x Type-c full function
 
 ## Mini PCs (AMD Ryzen, Intel N-Series, Discrete GPU & Fanless Industrial) (https://www.szweiboer.com/mini-pcs/)
@@ -317,130 +317,130 @@
 
 ### 5. MK800 Fanless Industrial Mini PC — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/mini-pcs/wb-mc-05/
-- **Summary**: MK800 fanless aluminum industrial mini PC OEM: Core i3/i5/i7-8550U/1165G7, dual 2.5G LAN, 6x RS232 COM, mSATA + SATA, PXE & WOL. Sample from 1 pc.
+- **Summary**: MK800 fanless desktop computer & fanless micro PC OEM: Core i3/i5/i7, dual 2.5G LAN, 6x RS232 COM small embedded computer. Sample from 1 pc.
 - **Buyer Note**: Which processor options are available on the MK800 fanless platform? The platform supports Intel Core i3-8130U, i5-7200U, i5-8250U, i7-8550U and i7-1165G7 configurations. Share your OS and workload so we can quote the matching CPU and memory tier.
 
 ## Android Tablets (4G Business, Education & Fleet) (https://www.szweiboer.com/tablets/)
 
-### 1. IP17 — 10.1-inch 4G Android Tablet — OEM / ODM Ready
+### 1. IP17 10.1-inch 4G LTE Android Tablet — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/tablets/wb-tb-03/
-- **Summary**: A brand-new 10.1-inch IPS Android tablet for business and mobile deployment. The platform supports 4G, expandable storage and multiple memory configurations.
+- **Summary**: IP17 10 inch tablets Android 4G LTE OEM platform: 10.1" IPS touch, MTK6762 octa-core, 4GB RAM + 32/64/128GB & TF slot for wholesale Android tablet fleets.
 - **Buyer Note**: Which Android version is final? The primary product data lists Android 12; one embedded description table shows Android 11, so confirm the final OS image before production.
 
-### 2. KM03 — 7-inch Kids Educational Tablet — OEM / ODM Ready
+### 2. KM03 7-inch Kids Educational Tablet — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/tablets/wb-tb-05/
-- **Summary**: A compact kids educational tablet for home learning, entertainment and children-focused programs. Custom branding and packaging are available for private-label buyers.
+- **Summary**: KM03 7-inch kids learning Android tablet wholesale & OEM: 1280×800 IPS, shockproof silicone stand case, custom boot logo & multi-color bumper shells.
 - **Buyer Note**: Is this a kids educational tablet? Yes. WB-TB-05 is specifically positioned for children, learning and educational entertainment.
 
-### 3. R17 — 10.1-inch Android Business Tablet — OEM / ODM Ready
+### 3. R17 10.1-inch 4G Calling Business Tablet — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/tablets/wb-tb-04/
-- **Summary**: An entry-level 10.1-inch Android tablet for everyday business, calling and mobile deployment. Supports 4G, WiFi, Bluetooth and custom private-label programs.
+- **Summary**: R17 10.1-inch business Android tablet with cellular and WiFi: 4G calling, MTK6750 octa-core, 3GB+32GB, NFC & optional keyboard case for B2B OEM orders.
 - **Buyer Note**: Does it support 4G calling? Yes. The listing specifies WiFi, 4G calling and Bluetooth connectivity.
 
-### 4. GT70 — 11.97-inch 4G Camera Tablet — OEM / ODM Ready
+### 4. GT70 11.97-inch 4G LTE Camera Tablet — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/tablets/wb-tb-02/
-- **Summary**: A large-screen 4G Android tablet for field reporting, business communication and daily professional use. Up to 6GB RAM, 256GB storage and a 13MP rear camera.
+- **Summary**: GT70 11.97-inch 2K tablet LTE with cellular and WiFi OEM: Spreadtrum T616, 6GB+128/256GB, 8000mAh battery & 13MP camera for field teams. Sample from 1 pc.
 - **Buyer Note**: Does it support 4G? Yes. The listing supports WiFi and 4G connectivity for mobile professional use.
 
-### 5. GT35 — 10.95-inch Android Learning Tablet — OEM / ODM Ready
+### 5. GT35 10.95-inch Android Learning Tablet — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/tablets/wb-tb-01/
-- **Summary**: A practical Android learning tablet for training rooms, business deployment and education programs. Configure storage, camera, logo and packaging for your market.
+- **Summary**: GT35 wholesale Android learning tablet OEM (10.95" WiFi, Android 14, 4GB+128GB, 6000mAh) for classrooms, training rooms and corporate deployments. 1-pc sample.
 - **Buyer Note**: Which Android version does it use? WB-TB-01 is listed with Android 14 and a Spreadtrum T606 platform.
 
 ## Industrial Equipment (Rugged Handheld PDAs, IP68 Phones & Rugged Laptops) (https://www.szweiboer.com/industrial-equipment/)
 
 ### 1. KP-68 Rugged Mobile Computer
 - **URL**: https://www.szweiboer.com/industrial-equipment/kp-68/
-- **Summary**: A 6.5-inch rugged mobile computer platform with barcode scanner, NFC and selectable memory configurations for field and inventor. Sample & OEM quote ready.
+- **Summary**: KP-68 rugged barcode scanner Android 13 PDA OEM: Newland CM60 2D scan engine, 6.5" touch, NFC & 5000mAh battery for warehouse fleets. 1-pc sample.
 - **Listed Specifications**: Display: 6.5 inch, 720 x 1600 | Processor: MT6877 / 7863 variants available; confirm selected chipset | Memory: 4GB / 6GB / 8GB RAM options | Storage: 64GB / 128GB / 256GB options | System: Android 13 / 14 options; confirm version | Battery: 5500mAh with 66W fast charging option | Scanner: CM60 2D scan engine option; verify selected scanner module
 
 ### 2. KP-26 Industrial Handheld
 - **URL**: https://www.szweiboer.com/industrial-equipment/kp-26/
-- **Summary**: A 6.2-inch industrial handheld PDA with dedicated physical scan triggers for warehouse, retail and logistics workflows. Request a 1-pc sample or OEM quote.
+- **Summary**: KP-26 portable barcode scanner Android 14 handheld OEM: 5.5" touch, dedicated side scan buttons, NFC & IP67-class field durability. Sample from 1 pc.
 - **Listed Specifications**: Display: 6.2-inch IPS, 720 x 1520 | System: Android 12 | Processor: MT6762 (4G) / MT6877 (5G) options; confirm before order | Memory: 4GB / 6GB RAM options | Storage: 64GB / 128GB / 256GB options | Scanner: CM60 2D scan engine option; confirm module | Protection: IP67 rated design; request test documentation if required
 
 ### 3. KP-58 Rugged Handheld
 - **URL**: https://www.szweiboer.com/industrial-equipment/kp-58/
-- **Summary**: A compact 5.5-inch rugged Android handheld featuring optional charging dock support, physical side controls and rear NFC. Request a 1-pc sample or OEM quote.
+- **Summary**: KP-58 ruggedized barcode scanner handheld with desktop charging dock: 6" display, physical scan keys, NFC & 5000mAh battery for retail & logistics.
 - **Listed Specifications**: Display: 5.5 inch | System: Android 14 | Network: 4G / 5G versions available; confirm target bands | Battery: 5000mAh option; confirm final cell spec | Scanner: 2D barcode scan engine option; confirm selected module | Processor / memory: Confirm target chipset and RAM/ROM tier on quotation
 
 ### 4. KS-10 Rugged Smartphone
 - **URL**: https://www.szweiboer.com/industrial-equipment/ks-10/
-- **Summary**: A 6.8-inch rugged smartphone family offered in separate 4G and 5G configurations, with battery capacity varying by version. Sample & OEM quote ready.
+- **Summary**: KS-10 IP68 ruggedized mobile phone OEM: 6.8" display, 64MP rear camera, dual-SIM 4G/5G options & drop-resistant industrial housing. Sample from 1 pc.
 - **Listed Specifications**: Display: 6.8 inch, 2048 x 1020 | Processor: 5G MT6877 / 4G MT6789; confirm final version | Memory: 6GB RAM + 128GB storage | System: Android 13 (5G) / Android 12 (4G) | Battery: 6200mAh (5G) / 9600mAh (4G), 66W fast charging | Protection: IP68 rated design; request model-specific test documentation | Camera: Varies by 4G/5G version; confirm exact camera spec on sample
 
 ### 5. KS-20 Rugged Smartphone
 - **URL**: https://www.szweiboer.com/industrial-equipment/ks-20/
-- **Summary**: A 6.8-inch rugged smartphone family offered with separate 4G and 5G configurations. Confirm the exact processor, camera and soft. Sample & OEM quote ready.
+- **Summary**: KS-20 5G rugged smartphone & 4G industrial phone OEM: 6.8" display, Android 14/15 options, 5600mAh+ battery & NFC for field service teams.
 - **Listed Specifications**: Display: 6.8 inch, 2048 x 1020 | Processor: 4G and 5G variants available; confirm exact chipset per order | Memory: 6GB RAM + 128GB storage | System: Android 12 / 13 varies by version | Battery: 9600mAh and 66W charging option | Protection: IP68 rated design; request model-specific test documentation | Camera: Varies by sub-version; confirm exact camera module on sample
 
 ### 6. KP-36 Keypad Industrial PDA
 - **URL**: https://www.szweiboer.com/industrial-equipment/kp-36/
-- **Summary**: A physical-keypad industrial Android PDA built for high-frequency warehouse scanning, cold-chain glove operation and delivery wo. Sample & OEM quote ready.
+- **Summary**: KP-36 physical-keypad rugged barcode reader OEM: 4.0" touch + numeric keypad, Android 14, removable 4800mAh battery for cold-chain & warehouse picking.
 - **Listed Specifications**: System: Android 14 | Network: 4G LTE; confirm regional bands | Battery: Removable 5000mAh battery | Scanner: Configurable 1D/2D barcode scan engine options | Processor: MediaTek octa-core platform; confirm exact SoC on quote | Display / memory: Confirm display size and RAM/ROM tier before sampling
 
 ### 7. KP-18 Rugged Mobile Computer
 - **URL**: https://www.szweiboer.com/industrial-equipment/kp-18/
-- **Summary**: An Android 12 rugged handheld mobile computer for field service, route delivery, barcode capture and NFC asset tracking. Request a 1-pc sample or OEM quote.
+- **Summary**: KP-18 compact 4-inch keypad warehouse barcode terminal OEM: 1D/2D scanner, NFC, fingerprint & Android 12/13 options for courier and retail inventory.
 - **Listed Specifications**: System: Android 12 | Network: 4G LTE and 5G variants available; confirm regional bands | NFC / scanner: Integrated NFC and 2D barcode scanner options; confirm module part number | Processor / memory: Confirm target chipset and RAM/ROM configuration on quotation | Battery / protection: Confirm battery capacity and ingress protection rating on sample
 
-### 8. YZ14 Series Rugged Laptop
+### 8. YZ14 Series Carry-Handle Rugged Industrial Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/yz14/
-- **Summary**: 14-inch model shown · 17.3-inch option listed · Intel Core i7 options. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: YZ14 rugged portable industrial computer & field diagnostic laptop OEM (14" & 17.3" options, Core i7, carry handle & industrial I/O expansion).
 - **Listed Specifications**: Configuration highlights: 14-inch model shown · 17.3-inch option listed · Intel Core i7 options | Graphics: Intel UHD Graphics | System: windows 10/windows 11 | Memory: DDR4 :8GB,16GB,32G,64GB (2 Card slot) | Storage: M2 SSD: 256GB,512GB,1TB ,2TB | Working temperature: -10℃-55℃ | Keyboard: Industrial-grade 101-key keyboard | Display options: 14-inch unit pictured. The source listing also includes a 17.3-inch option. Confirm the size before ordering.
 
-### 9. LZ-156 15.6-inch Rugged Laptop
+### 9. LZ-156 15.6-inch Semi-Rugged Field Service Laptop — OEM Ready
 - **URL**: https://www.szweiboer.com/laptops/lz-156/
-- **Summary**: 15.6-inch 1920 × 1080 display · Intel Core i7 and i9 options · Industrial keyboard. Confirm the final hardware configuration, branding and order terms with Weiboer.
+- **Summary**: LZ-156 15.6-inch FHD splash-resistant rugged industrial laptop OEM: Intel Core i7 / Core i9 options, sealed keyboard & reinforced Bumper chassis.
 - **Listed Specifications**: Configuration highlights: 15.6-inch 1920 × 1080 display · Intel Core i7 and i9 options · Industrial keyboard | System: windows 10/windows 11 | Memory: DDR4 :8GB,16GB,32G,64GB (2 Card slot) | Storage: M2 SSD: 256GB,512GB,1TB ,2TB | Working temperature: -10℃-55℃ | Keyboard: Industrial-grade 101-key keyboard
 
 ## USB-C Portable Monitors (Single, Dual & Triple Screen) (https://www.szweiboer.com/portable-monitors/)
 
-### 1. WB-MN-02 — USB-C Multi-Size Portable Monitor — OEM / ODM Ready
+### 1. WB-MN-02 — Portable Monitor for Laptop (Stacked IPS) — OEM Ready
 - **URL**: https://www.szweiboer.com/portable-monitors/wb-mn-02/
-- **Summary**: A multi-size IPS portable display platform for laptop extension and mobile workstations. The platform supports USB-C plus USB 3.0 options and private-label programs.
+- **Summary**: WB-MN-02 portable monitor for laptop & multi-screen portable folding monitor OEM: 13.3" to 16" 1920×1200 IPS panels with USB-C + USB 3.0. 1-pc sample.
 - **Buyer Note**: Which laptop sizes are supported? The multi-size platforms support selected 13.3, 14, 15.6 or 16-inch configurations. Confirm the exact size, bezel and hinge layout before production.
 
-### 2. WB-MN-03 — Full HD Triple-Laptop Monitor — OEM / ODM Ready
+### 2. WB-MN-03 — Triple Screen Extender for Laptop — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/portable-monitors/wb-mn-03/
-- **Summary**: A custom-logo portable display extender for dual, triple and four-screen laptop workstation setups. Designed for B2B distributors and private-label brands.
+- **Summary**: WB-MN-03 triple screen extender for laptop OEM: clip-on 14", 15.6" & 16" 1920×1200 IPS side monitors with custom logo & private mold for B2B brands.
 - **Buyer Note**: Which laptop sizes are supported? The multi-size platforms support selected 13.3, 14, 15.6 or 16-inch configurations. Confirm the exact size, bezel and hinge layout before production.
 
-### 3. WB-MN-01 — Multi-Size Portable Monitor — OEM / ODM Ready
+### 3. WB-MN-01 — Dual Monitor for Laptop (14–16" IPS) — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/portable-monitors/wb-mn-01/
-- **Summary**: A slim IPS portable monitor platform for laptop extension, dual-screen and multi-screen workstation programs. Choose the display size, logo and packaging for your market.
+- **Summary**: WB-MN-01 attachable dual monitor for laptop & laptop monitor extender OEM: 14", 15.6" or 16" 1920×1200 IPS screens with dual USB-C for B2B workstations.
 - **Buyer Note**: Which laptop sizes are supported? The multi-size platforms support selected 13.3, 14, 15.6 or 16-inch configurations. Confirm the exact size, bezel and hinge layout before production.
 
-### 4. WB-MN-05 — 13.3-inch Full HD Portable Monitor — OEM / ODM Ready
+### 4. WB-MN-05 — 13.3-inch Quad-View Portable Laptop Monitor — OEM Ready
 - **URL**: https://www.szweiboer.com/portable-monitors/wb-mn-05/
-- **Summary**: A compact 13.3-inch IPS portable monitor for laptop extension and mobile workstations. Custom logo, private mold and packaging options support private-label programs.
+- **Summary**: WB-MN-05 13.3-inch folding multi-panel portable laptop monitor OEM: 1920×1200 IPS displays, USB-C + USB 3.0 hub, 1-pc sample MOQ & custom packaging.
 - **Buyer Note**: Which laptop sizes are supported? The multi-size platforms support selected 13.3, 14, 15.6 or 16-inch configurations. Confirm the exact size, bezel and hinge layout before production.
 
-### 5. WB-MN-04 — OEM Portable Monitor Extender — OEM / ODM Ready
+### 5. WB-MN-04 — Portable Laptop Screen Extender — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/portable-monitors/wb-mn-04/
-- **Summary**: A flexible USB-C portable monitor extender for laptop gaming, business and multi-screen workstation deployments. OEM logo and private mold options are available.
+- **Summary**: WB-MN-04 portable laptop screen extender OEM for remote work, trading & gaming notebooks: 14", 15.6" or 16" 1920×1200 USB-C IPS panels with custom branding.
 - **Buyer Note**: Which laptop sizes are supported? The multi-size platforms support selected 13.3, 14, 15.6 or 16-inch configurations. Confirm the exact size, bezel and hinge layout before production.
 
-### 6. WB-MN-06 — 13.3-inch OEM Portable Monitor — OEM / ODM Ready
+### 6. WB-MN-06 — 13.3-inch Attachable Laptop Dual Monitor — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/portable-monitors/wb-mn-06/
-- **Summary**: A 13.3-inch portable monitor platform for business, gaming and laptop multi-screen use. OEM logo and private-label packaging are available for global buyers.
+- **Summary**: WB-MN-06 compact 13.3-inch portable monitor that attaches to a laptop lid: 1920×1200 IPS dual side screens, USB-C + USB 3.0 & private-label branding.
 - **Buyer Note**: Which laptop sizes are supported? The multi-size platforms support selected 13.3, 14, 15.6 or 16-inch configurations. Confirm the exact size, bezel and hinge layout before production.
 
 ## Smartphones & Rugged 4G Phones (https://www.szweiboer.com/phones/)
 
-### 1. CAMON50 PRO — Camon50 Pro 6.85-inch Curved Android Phone — OEM / ODM Ready
+### 1. CAMON50 PRO — Camon50 Pro 6.85-inch Curved 4G Smartphone — OEM Ready
 - **URL**: https://www.szweiboer.com/phones/phone-1601928846599/
-- **Summary**: A 6.85-inch curved-display Incell punch-hole Android phone platform with Android 10, MTK6739 quad-core processor, 3GB RAM, 16GB storage, 4G dual-SIM support and a 4500mAh battery for entry-level private-label programs.
+- **Summary**: Camon50 Pro 6.85" curved-display entry 4G smartphone wholesale & OEM: MTK6739 quad-core, 3GB+16GB, 4500mAh battery & custom logo from 10 pcs.
 - **Listed Specifications**: Model: Camon50 Pro | Display: 6.85-inch Incell punch-hole display, 720 × 1612 | CPU: MTK6739 quad-core processor | Memory: 3GB RAM | Storage: 16GB; dedicated TF card expansion up to 128GB | Operating System: Android 10 | Network: 4G dual-SIM; bands 2G 850/900/1900 MHz, 3G 850/1900/2100 MHz, 4G B1/B2/B3/B4/B5/B7/B8/B12/B17/B20/B28A/B28B/B40/B66 | Camera: 8MP front + 13MP rear autofocus camera | Battery: 4500mAh | Body: Curved display and back, slim body, textured PC rear cover | Dimensions / Weight: 170 × 78 × 7mm; 211g | Colors: Black, Blue, Orange and Green | MOQ: 10 pieces; confirm final quotation and lead time
 
-### 2. A56 6.65-inch Android 12 Phone — OEM / ODM Ready
+### 2. A56 6.65-inch Unlocked 4G LTE Android Phone — OEM Ready
 - **URL**: https://www.szweiboer.com/phones/phone-1601928829240/
-- **Summary**: A 6.65-inch Incell punch-hole Android phone platform with Android 12, 4GB RAM, 64GB storage, 4G dual-SIM support and a 4500mAh battery. Confirm final regional LTE bands, branding and retail packaging on the approved sample.
+- **Summary**: A56 unlocked 4G LTE phone OEM platform: 6.65" Incell display, Android 12, 4GB+64GB, 4500mAh battery & dual-SIM for telecom and distributor private labels.
 - **Listed Specifications**: Display: 6.65-inch Incell punch-hole display, 720 × 1600 | CPU: Octa-core processor | Memory: 4GB RAM | Storage: 64GB; hybrid TF card expansion up to 128GB | Operating System: Android 12 | Network: 4G LTE dual-SIM; bands B1/B2/B3/B4/B5/B7/B8/B12/B17/B20/B28A/B28B | Camera: 5MP front autofocus and 16MP rear autofocus | Battery: 4500mAh | Wireless: Bluetooth, GPS and G-sensor | Temperature: -10°C to 60°C | MOQ: 10 pieces; confirm final quotation and lead time
 
-### 3. X27 Rugged Android 14 Phone — OEM / ODM Ready
+### 3. X27 IP68 Rugged Cell Phone (10000mAh) — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/phones/x27/
-- **Summary**: X27 IP68 rugged Android 14 mobile phone OEM platform: G85 octa-core, 8GB+128GB, 10000mAh battery, NFC and 4G dual-SIM. Sample from 1 pc; confirm bands on quote.
+- **Summary**: X27 IP68 rugged cell phone & outdoor Android 14 smartphone OEM: G85 octa-core, 8GB+128GB, 10000mAh battery, night vision & NFC. Sample from 1 pc.
 - **Listed Specifications**: Model: X27 | Display: 6.8-inch, 1640 × 720 | CPU: G85 octa-core | Memory: 8GB RAM | Storage: 128GB; TF card expansion up to 512GB listed | Operating System: Android 14.0 | Network: 4G LTE dual-SIM | Camera: 32MP front and 64MP rear | Protection: IP68 water-resistant, shock-resistant and dust-resistant features listed | Security: Fingerprint and face unlock | Battery: 10000mAh | Other: NFC, night vision camera and infrared remote listed | MOQ: 1 piece listed
 
 ### 4. X16 Rugged Android 14 Phone — OEM / ODM Ready
@@ -450,36 +450,36 @@
 
 ## LED Projectors (Portable Smart & Native 1080P) (https://www.szweiboer.com/projectors/)
 
-### 1. M6 Pocket LED Projector — OEM / ODM Ready
+### 1. M6 Compact LED Projector — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/projectors/wb-pj-04/
-- **Summary**: A compact M6 pocket projector for home theater, travel and entertainment bundles. It shares the M6 platform with multiple configuration and packaging options.
+- **Summary**: M6 compact desktop LED projector OEM (native 1280×720, HDMI/VGA/USB/AV inputs, 32–150" projection) for retail bundles and private-label distribution.
 - **Buyer Note**: Is this a 4K projector? The native specification is 720P. The listing may refer to supported input rather than native resolution.
 
 ### 2. HY300 PRO — HY300 Pro Smart Mini Projector — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/projectors/wb-pj-01/
-- **Summary**: A compact Android 13 LED projector for home theater, outdoor entertainment and private-label programs. Configure logo, packaging and language for your market.
+- **Summary**: HY300 Pro swivel smart mini projector OEM: Android 13, 130 ANSI lumens, auto keystone & 30–120" projection for private-label home cinema brands. 1-pc sample.
 - **Buyer Note**: Is the projector native 1080P? The listing specifies 1920×1080 physical resolution and supports 1080P input.
 
-### 3. HY320 mini — HY320 Portable Android Projector — OEM / ODM Ready
+### 3. HY320 mini — HY320 Mini Portable Android Projector — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/projectors/wb-pj-03/
-- **Summary**: A portable HY320 Android projector with 180° rotation for home theater, bedroom and outdoor entertainment programs. Custom logo and packaging are available.
+- **Summary**: HY320 mini 180° rotating portable Android 11 projector wholesale: native 720P, 200 ANSI lumens & dual-band WiFi 6 with custom boot logo & color box.
 - **Buyer Note**: Which Android version does it use? The listing specifies Android 11.
 
-### 4. YG300 — Mini Smart LED Projector — OEM / ODM Ready
+### 4. YG300 Pocket Mini LED Projector — OEM / ODM Ready
 - **URL**: https://www.szweiboer.com/projectors/wb-pj-05/
-- **Summary**: A low-cost pocket LED projector for gifts, entry-level home theater and portable entertainment programs. The listing contains conflicting brightness and resolution values, so we use the conservative native specification.
+- **Summary**: YG300 ultra-compact pocket mini LED projector wholesale (320×240 native, 24–60" image, HDMI/USB) for promotional gifts, kids rooms & entry retail.
 - **Buyer Note**: What is the native resolution? The detailed table lists 320×240p. The 1080P value appears to describe supported input, so confirm the final version before production.
 
 ## All-in-One Desktop PCs (22-inch to 30-inch) (https://www.szweiboer.com/all-in-one-pcs/)
 
-### 1. D4 24 / 27-inch All-in-One PC — OEM / ODM Ready
+### 1. D4 24 / 27-inch Office All-in-One Desktop PC — OEM Ready
 - **URL**: https://www.szweiboer.com/all-in-one-pcs/d4/
-- **Summary**: A 24- or 27-inch all-in-one PC platform with Intel Core i3/i5/i7 options, configurable DDR4 memory and SSD storage. Confirm touch support and the exact panel and port configuration on the approved sample.
+- **Summary**: D4 wholesale 24" & 27" Full HD IPS office all-in-one desktop PC OEM: Intel Core i3/i5/i7, optional touchscreen, up to 32GB DDR4 & bundled key/mouse.
 - **Listed Specifications**: Model: D4 | Display: 24 / 27-inch, 1920 × 1080, IPS; touch optional | Panel: 1000:1 contrast, 5 ms response listed | CPU: Intel Core i3 / i5 / i7; 2.4GHz listed | Memory: DDR4 8GB / 16GB / 32GB | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB | Graphics: Integrated graphics | Operating System: Windows 10 / Windows 11 | Wireless: Bluetooth 4.2 + Wi-Fi; optional Bluetooth 5.2 + Wi-Fi 6 | Interfaces: HDMI, VGA / COM, LAN and six USB listed in description; confirm final I/O | Color / Accessories: Black; keyboard and mouse listed | Customization: Minor, drawing-based, sample-based and full customization options listed | MOQ: 1 piece listed on supplier page
 
-### 2. N-S 22 / 24-inch All-in-One PC — OEM / ODM Ready
+### 2. N-S 22 / 24-inch Swivel-Stand All-in-One PC — OEM Ready
 - **URL**: https://www.szweiboer.com/all-in-one-pcs/n-s/
-- **Summary**: A flat-screen 22- or 24-inch all-in-one PC platform with Intel Core options, selectable DDR4 memory and SSD storage. Confirm touch availability and stand movement on the approved sample.
+- **Summary**: N-S ergonomic swivel-stand all-in-one desktop PC OEM (22" non-touch or 24" touch, 90° rotation, Core i3/i5/i7, DDR4 up to 32GB) for office fleets.
 - **Listed Specifications**: Model: N-S | Display: 22-inch non-touch or 24-inch touch option; 1920 × 1080, 16:9, LED / IPS | CPU: Intel Core i3 / i5 / i7 options; i7 highlighted in listing | Memory: DDR4 8GB / 16GB / 32GB | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB | Graphics: Integrated graphics | Operating System: Windows 10 / Windows 11 | Wireless: Bluetooth 4.2 + Wi-Fi; optional Bluetooth 5.2 + Wi-Fi 6 listed | Stand: 90-degree left/right rotation listed | Interfaces: 6 × USB listed; confirm full port configuration | Customization: Size, touch, CPU, RAM, SSD, wireless, color, stand, logo and packaging | MOQ: 1 piece listed on supplier page
 
 ### 3. K7 24-inch Intel Core All-in-One PC — OEM / ODM Ready
@@ -487,9 +487,9 @@
 - **Summary**: A 24-inch all-in-one PC platform with Intel Core i3/i5/i7/i9 options, Windows 10, selectable DDR3 memory and SSD storage, plus USB, HDMI, VGA and LAN connectivity for office programs.
 - **Listed Specifications**: Model: K7 | Display: 24-inch LED, 1920 × 1080, 16:9 | CPU: Intel Core i3 / i5 / i7 / i9 options | Memory: DDR3 4GB / 8GB | Storage: SSD 128GB / 256GB / 512GB / 1TB | Operating System: Windows 10 | Graphics: Integrated Intel graphics listed | Interfaces: USB, HDMI, DC, RJ45 and VGA listed | MOQ: 1 piece listed for logo, packaging and graphic customization
 
-### 4. D1 24 / 27 / 32-inch All-in-One PC — OEM / ODM Ready
+### 4. D1 24 / 27 / 32-inch Flat & Curved All-in-One PC — OEM Ready
 - **URL**: https://www.szweiboer.com/all-in-one-pcs/d1/
-- **Summary**: A 24-, 27- or 32-inch all-in-one PC platform with Intel Core i3/i5/i7 options and configurable DDR4 memory and SSD storage. The listing mentions discrete-GPU readiness but does not specify a confirmed discrete GPU configuration; verify the exact BOM before sampling.
+- **Summary**: D1 large-screen 24", 27" & 32" Full HD IPS all-in-one computer OEM with aluminum stand, Intel Core i3/i5/i7 & up to 32GB DDR4 for home & office.
 - **Listed Specifications**: Model: D1 | Display: 24 / 27 / 32-inch, 1920 × 1080, IPS; no touch listed | Panel: 1000:1 contrast, 5 ms response listed | CPU: Intel Core i3 / i5 / i7; 2.4GHz listed | Memory: DDR4 8GB / 16GB / 32GB | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB | Graphics: Integrated graphics listed; separate GPU not specified despite discrete-GPU-ready wording | Operating System: Windows 10 / Windows 11 | Wireless: Bluetooth 4.2 + Wi-Fi; optional Bluetooth 5.2 + Wi-Fi 6 | Interfaces: HDMI, VGA / COM, LAN and six USB listed in description; confirm final I/O | Chassis: Aluminum-alloy stand and ABS enclosure | Customization: Minor, drawing-based, sample-based and full customization options listed | MOQ: 1 piece listed on supplier page
 
 ### 5. UW-2 30-inch Ultrawide All-in-One PC — OEM / ODM Ready
@@ -497,19 +497,19 @@
 - **Summary**: A 30-inch ultrawide all-in-one platform for gaming and workstation programs, with Intel Core CPU options, selectable DDR4 memory and SSD storage. Confirm the graphics configuration, power, cooling and panel details on the approved sample.
 - **Listed Specifications**: Model: UW-2 | Display: 30-inch ultrawide, 21:9, 2560 × 1080, LED / IPS | Response / Contrast: 5 ms / 1000:1 listed | CPU: Intel Core i3 / i5 / i7 options; i5 highlighted in listing | Memory: DDR4 8GB / 16GB / 32GB | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB | Graphics: Integrated graphics; GTX 1650 4GB mentioned as an option in listing text; verify exact SKU | Operating System: Windows 10 / Windows 11 | Wireless: Bluetooth 4.2 + Wi-Fi; optional Bluetooth 5.2 + Wi-Fi 6 listed | Interfaces: HDMI, VGA, COM, LAN, 6 × USB and audio listed; confirm final I/O | Customization: CPU, graphics, memory, SSD, wireless, camera, color, OS, logo and packaging | MOQ: 1 piece listed on supplier page
 
-### 6. Z5 24 / 27-inch Intel All-in-One PC — OEM / ODM Ready
+### 6. Z5 / GR3 — Z5 (GR3) 24 / 27-inch Corporate All-in-One PC — OEM Ready
 - **URL**: https://www.szweiboer.com/all-in-one-pcs/z5/
-- **Summary**: A 24-inch or 27-inch flat-screen all-in-one PC platform with Intel Core i5/i7 options, Windows 10 or Linux, selectable DDR3 memory and SSD storage for business and office programs.
+- **Summary**: Z5 (catalog GR3) 24" & 27" flat-screen corporate all-in-one PC OEM: Intel Core i3/i5/i7, Windows 10 or Linux, pop-up webcam & up to 32GB RAM.
 - **Listed Specifications**: Model: Z5 | Display: 24-inch / 27-inch LED flat screen, 1920 × 1080, 16:9 | CPU: Intel Core i5 / i7 options | Memory: DDR3 4GB / 8GB / 16GB / 32GB | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB options | Operating System: Windows 10 / Linux | Graphics: Integrated Intel graphics listed | Interfaces: USB, HDMI, RJ45, VGA, audio and microphone listed | MOQ: 1 piece listed for logo, packaging and graphic customization
 
-### 7. UW30 34-inch Ultrawide Curved All-in-One PC — OEM / ODM Ready
+### 7. UW30 / UW34 34-inch WQHD Curved All-in-One PC — OEM Ready
 - **URL**: https://www.szweiboer.com/all-in-one-pcs/uw30/
-- **Summary**: 34-inch 21:9 curved all-in-one PC platform with Intel Core i3/i5/i7 options, selectable DDR4 memory and SSD storage. Confirm the final desktop BOM on the approved sample.
+- **Summary**: 34-inch 21:9 (3440×1440) 1500R curved ultrawide all-in-one desktop PC OEM (UW30/UW34): Intel Core i3/i5/i7, DDR4 up to 32GB & SSD up to 2TB.
 - **Listed Specifications**: Model: UW30 | Display: 34-inch ultrawide LED, 3440 × 1440, 21:9, 1500R curved | CPU: Intel Core i3 / i5 / i7 options | Memory: DDR4 4GB / 8GB / 16GB / 32GB options listed | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB; HDD options listed | Operating System: Windows 7 / Windows 10 / Windows 11 / Linux compatibility listed | Graphics: Integrated Intel graphics listed | Wireless: 2.4G / 5G WiFi and Bluetooth 4.2 listed | Interfaces: Power, HDMI, VGA, LAN, USB, audio out and microphone in listed | MOQ: 5 pieces listed for logo, packaging and graphic customization
 
-### 8. T3 22 / 24 / 27-inch All-in-One PC — OEM / ODM Ready
+### 8. T3 22 / 24 / 27-inch VESA Commercial All-in-One PC — OEM Ready
 - **URL**: https://www.szweiboer.com/all-in-one-pcs/t3/
-- **Summary**: A configurable flat-screen all-in-one PC family with 22-, 24- and 27-inch options, selectable Intel Core configurations and fixed or adjustable stands. Confirm touch availability by size and the final stand before sampling.
+- **Summary**: T3 VESA-compatible commercial all-in-one desktop computer OEM (22", 24" touch option, 27" FHD) with fixed or height-adjustable stand & Core i3/i5/i7.
 - **Listed Specifications**: Model: T3 | Display: 22 / 24 / 27-inch, 1920 × 1080, 16:9, LED / IPS | Touch: 24-inch touch option listed; confirm per size | CPU: Intel Core i3 / i5 / i7 options; 2.0–3.9GHz options listed | Memory: DDR4 8GB / 16GB / 32GB | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB | Graphics: Integrated graphics | Operating System: Windows 10 / Windows 11 | Stand: Fixed or height-adjustable rotating stand; VESA mounting listed | Interfaces: HDMI, VGA / COM, LAN and 6 × USB listed | Customization: Size, touch, CPU, RAM, SSD, stand, VESA, keyboard, boot logo and packaging | MOQ: 1 piece listed on supplier page
 
 ### 9. K2 21.5-inch IPS All-in-One PC — OEM / ODM Ready
@@ -522,9 +522,9 @@
 - **Summary**: A configurable 22-, 24- or 27-inch all-in-one PC family with Intel Core options, DDR4 memory and SSD storage. Confirm the exact CPU, touch, stand and port configuration on the approved sample.
 - **Listed Specifications**: Model: HWC | Display: 22-inch non-touch / 24-inch touch optional / 27-inch non-touch; 1920 × 1080 IPS | Panel: 1000:1 contrast, 5 ms response listed | CPU: Intel Core i3 / i5 / i7; 2.0–3.9GHz options listed; i5 highlighted in title | Memory: DDR4 8GB / 16GB / 32GB | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB | Graphics: Integrated graphics | Operating System: Windows 10 / Windows 11 | Interfaces: USB port listed; HDMI, VGA / COM, LAN, USB and Type-C appear in description; verify configuration | Stand / Chassis: Metal stand; ABS enclosure listed | Color: Gunmetal gray or white | Power: 100–240V AC, 50/60Hz universal input listed | Customization: Minor, drawing-based, sample-based and full customization options listed | MOQ: 1 piece listed on supplier page
 
-### 11. F1-Y 22 / 24-inch All-in-One PC — OEM / ODM Ready
+### 11. F1-Y 22 / 24-inch Wireless-Charging Stand All-in-One PC — OEM Ready
 - **URL**: https://www.szweiboer.com/all-in-one-pcs/f1-y/
-- **Summary**: A configurable 22- or 24-inch all-in-one PC platform with Intel Core i3/i5/i7 options, selectable DDR4 memory and SSD storage. Confirm touch support, wireless charging stand and the final component list on the approved sample.
+- **Summary**: F1-Y 22" & 24" business all-in-one desktop PC OEM with wireless phone-charging stand, optional 24" touch, Intel Core i3/i5/i7 & up to 32GB DDR4.
 - **Listed Specifications**: Model: F1-Y | Display: 22-inch non-touch or 24-inch touch option; 1920 × 1080, 16:9, LED / IPS | CPU: Intel Core i3 / i5 / i7 options listed | Memory: DDR4 8GB / 16GB / 32GB | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB | Graphics: Integrated graphics | Operating System: Windows 10 / Windows 11 | Wireless: Wi-Fi and Bluetooth options listed | Interfaces: HDMI, VGA, COM, LAN and 6 × USB listed; confirm final I/O | Stand: Aluminum stand with wireless phone charging | Customization: Touch, screen size, CPU, RAM, SSD, color, OS, logo and packaging | MOQ: 1 piece listed on supplier page
 
 ### 12. K4 23.8-inch Business All-in-One PC — OEM / ODM Ready
@@ -537,9 +537,9 @@
 - **Summary**: A configurable 24- or 27-inch all-in-one PC platform with Intel Core CPU options, privacy camera and optional discrete graphics listed. The supplier page shows multiple display-resolution and GPU configurations; verify the selected SKU and thermal design before approving a sample.
 - **Listed Specifications**: Model: D3 | Display: 24-inch touch option / 27-inch non-touch; 16:9 LED / IPS | Resolution: 1920 × 1080 in title; 2560 × 1440 also appears in description; confirm exact panel | CPU: Intel Core i3 / i5 / i7 options | Memory: DDR4 8GB / 16GB / 32GB | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB | Graphics: Integrated graphics; GTX 1650 4GB / RTX 3060 12GB options mentioned in listing; verify exact SKU, power and cooling | Operating System: Windows 10 / Windows 11 | Camera: Pop-up privacy camera and dual microphones listed | Wireless: Bluetooth 4.2 + Wi-Fi; optional Bluetooth 5.2 + Wi-Fi 6 listed | Interfaces: HDMI, VGA / COM, LAN and 6 × USB listed | Customization: Size, touch, resolution, CPU, GPU, RAM, SSD, camera, wireless, color and branding | MOQ: 1 piece listed on supplier page
 
-### 14. T1-S 24 / 27-inch All-in-One PC — OEM / ODM Ready
+### 14. T1-S 24 / 27-inch Pop-Up Webcam All-in-One PC — OEM Ready
 - **URL**: https://www.szweiboer.com/all-in-one-pcs/t1-s/
-- **Summary**: A 24- or 27-inch all-in-one PC platform with selectable Intel Core CPU, memory and storage. A pop-up privacy camera is listed, with optional face recognition; confirm the final panel, camera and configuration on the sample.
+- **Summary**: T1-S 24" & 27" enterprise all-in-one computer OEM with pop-up privacy camera, optional face unlock, touch panel & Intel Core i3/i5/i7. 1-pc sample.
 - **Listed Specifications**: Model: T1-S | Display: 24 / 27-inch, 1920 × 1080, 16:9, LED / IPS; touch optional | CPU: Intel Core i3 / i5 / i7 options | Memory: DDR4 8GB / 16GB / 32GB | Storage: SSD 128GB / 256GB / 512GB / 1TB / 2TB | Graphics: Integrated graphics | Operating System: Windows 10 / Windows 11 | Wireless: Bluetooth 4.2 + Wi-Fi; optional Bluetooth 5.2 + Wi-Fi 6 listed | Camera: Pop-up privacy camera; face recognition optional | Interfaces: VGA, COM, HDMI, LAN, Type-C and 6 × USB listed | Customization: Size, touch, CPU, RAM, SSD, camera, face recognition, color and branding | MOQ: 1 piece listed on supplier page
 
 ### 15. F6-ST 24 / 27-inch Expandable All-in-One PC — OEM / ODM Ready

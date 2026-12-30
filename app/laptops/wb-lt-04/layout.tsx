@@ -10,9 +10,9 @@ const product = {
 };
 
 export const metadata: Metadata = {
-  title: "DS15 15.6\"+7\" Dual-Screen Laptop OEM | N100/N150 | Weiboer",
+  title: "DS15 Two Screen Laptop OEM | 15.6\"+7\" Touch N150 | Weiboer",
   description:
-    "DS15 15.6\" + 7\" dual-screen touch laptop OEM: Intel N100 / N150, up to 32GB DDR4, RGB keyboard, fingerprint & 2MP camera. Sample from 1 pc.",
+    "DS15 15.6\" + 7\" two screen laptop (dual-screen touch notebook) OEM: Intel N100 / N150, up to 32GB DDR4, RGB keyboard & fingerprint. Sample from 1 pc.",
   alternates: { canonical: "/laptops/wb-lt-04/" },
   openGraph: {
     title: "15.6\" Dual-Screen Laptop OEM/ODM — Weiboer",
