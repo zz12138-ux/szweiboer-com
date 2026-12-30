@@ -7,7 +7,7 @@ import styles from "./overview.module.css";
 import { ProductStructuredData } from "../../components/StructuredData";
 
 const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
-const title = "15.6-inch Intel Business Laptop — OEM / ODM Ready";
+const title = "NUC GR180 15.6-inch Business Laptop Computer — OEM / ODM Ready";
 const productCode = "NUC GR180";
 const gallery = [
   { image: "/laptops/wb-lt-02/gallery/01-hero.webp", thumb: "/laptops/wb-lt-02/gallery/01-hero.webp" },

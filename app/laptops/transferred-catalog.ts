@@ -3,7 +3,7 @@ import type { GamingLaptop } from "./gaming-data";
 export const transferredLaptops: Record<string, GamingLaptop> = {
   "hl16": {
     "code": "HL16",
-    "title": "HL16 16\" 16:10 Touchscreen Business Laptop OEM | Core i3 | Weiboer",
+    "title": "HL16 16\" 16:10 Touchscreen Business Laptop OEM | Weiboer",
     "h1": "HL16 16-inch 1920×1200 Touchscreen Business Laptop — OEM Ready",
     "eyebrow": "16-INCH TOUCHSCREEN · 1920×1200 IPS · CORE I3-8109U",
     "description": "HL16 16-inch (1920×1200 16:10) IPS touchscreen business laptop OEM: Intel Core i3-8109U, face-unlock camera, DDR4 up to 32GB & M.2 SSD. 1-pc sample.",

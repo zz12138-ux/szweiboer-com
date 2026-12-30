@@ -6,7 +6,7 @@ import "../product-spec.css";
 import { JsonLd, productFaqJsonLd } from "../../components/StructuredData";
 
 const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
-const title = "15.6-inch Dual-Screen Touch Laptop — OEM / ODM Ready";
+const title = "DS15 15.6-inch + 7-inch Two Screen Touch Laptop — OEM Ready";
 const productCode = "DS15";
 const gallery = [
   { image: "/laptops/wb-lt-04/gallery/01-main.webp", thumb: "/laptops/wb-lt-04/gallery/01-main.webp" },

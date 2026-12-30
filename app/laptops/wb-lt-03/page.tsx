@@ -6,7 +6,7 @@ import "../product-spec.css";
 import { JsonLd, productFaqJsonLd } from "../../components/StructuredData";
 
 const whatsapp = "https://api.whatsapp.com/send/?phone=8613556351212&text=";
-const title = "15.6-inch Intel Core i9 Business Laptop — OEM / ODM Ready";
+const title = "GX50 15.6-inch Intel Core i9 Enterprise Laptop — OEM Ready";
 const productCode = "GX50";
 const gallery = [
   { image: "/laptops/wb-lt-03/gallery/01-hero.webp", thumb: "/laptops/wb-lt-03/gallery/01-hero.webp" },

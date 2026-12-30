@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "MK800 Fanless Computer & Industrial Mini PC Fanless | Weiboer",
+  title: "MK800 Fanless Mini PC & Industrial Box PC OEM | Weiboer",
   description:
-    "MK800 fanless desktop computer & fanless micro PC OEM: Core i3/i5/i7, dual 2.5G LAN, 6x RS232 COM small embedded computer. Sample from 1 pc.",
+    "MK800 fanless mini PC & fanless desktop computer OEM: Core i3/i5/i7 mini industrial PC, dual 2.5G LAN, 6x RS232 COM embedded box PC. 1-pc sample.",
   alternates: { canonical: "/mini-pcs/wb-mc-05/" },
   openGraph: {
     title: "MK800 Fanless Industrial Mini PC OEM/ODM — Weiboer",

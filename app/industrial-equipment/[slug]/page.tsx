@@ -12,8 +12,8 @@ const customTitles: Record<string, string> = {
   "kp-58": "KP-58 Ruggedized Barcode Scanner | 6\" Dock PDA | Weiboer",
   "kp-36": "KP-36 Keypad Rugged Barcode Reader | Android 14 | Weiboer",
   "kp-18": "KP-18 4\" Warehouse Barcode Terminal | Android 13 | Weiboer",
-  "ks-10": "KS-10 IP68 Ruggedized Mobile Phone | 6.8\" 64MP | Weiboer",
-  "ks-20": "KS-20 5G Rugged Smartphone & 4G Field Phone OEM | Weiboer",
+  "ks-10": "KS-10 IP68 Rugged Mobile Phone OEM | 6.8\" 64MP | Weiboer",
+  "ks-20": "KS-20 5G Rugged Phone & Rugged Smartphone OEM | Weiboer",
 };
 
 const customDescriptions: Record<string, string> = {
