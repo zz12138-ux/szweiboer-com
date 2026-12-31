@@ -198,6 +198,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/blog/17-3-18-5-inch-laptop-oem-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
     { url: `${base}/blog/rugged-laptops-lz-156-yz14-field-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
     { url: `${base}/blog/yg300-mini-projector-spec-conflicts-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${base}/blog/hy300-pro-android-smart-mini-projector-buyer-guide`, changeFrequency: "monthly", priority: 0.75 },
   ];
   return urls.map((entry) => ({ ...entry, url: entry.url.endsWith("/") ? entry.url : `${entry.url}/` }));
 }

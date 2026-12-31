@@ -7906,5 +7906,79 @@ export const blogPosts: Record<string, BlogPost> = {
       ["Weiboer YG300 Mini Smart Projector", "/projectors/wb-pj-05/"],
       ["Weiboer projector catalogue", "/projectors/"]
     ]
+  },
+  "hy300-pro-android-smart-mini-projector-buyer-guide": {
+    slug: "hy300-pro-android-smart-mini-projector-buyer-guide",
+    title: "HY300 Pro Android Smart Projector: What to Confirm Before a Private-Label Order",
+    description: "How to read the 130 ANSI lumen, 1920 × 1080, Android 13 and 30–120 inch specs on Weiboer's HY300 Pro swivel smart mini projector, and what to test on a 1-piece sample.",
+    published: "2026-12-31",
+    updated: "2026-12-31",
+    intro: "The HY300 Pro is listed as a swivel smart mini projector with Android 13, 130 ANSI lumens, automatic keystone and a 30–120 inch projection range. Those figures suit a home-cinema or dorm-room product, but a few values only become reliable once you test the actual unit in the room where it will be used. This guide lists what the Weiboer listing states and what to check on a sample before approving a private-label run.",
+    sections: [
+      {
+        heading: "Read the resolution and input lines separately",
+        paragraphs: [
+          "The HY300 Pro listing gives a 1920 × 1080 native resolution and states that the unit supports 1080P input. For a smart projector that streams video and runs apps, the panel resolution decides how fine the text and subtitles look on the wall, so keep the native value and the input value as separate line items on your sample sheet.",
+          "Open a text-heavy web page and a film file on the approved sample at the planned screen size. Check that the edges of small characters are readable from the seating position."
+        ]
+      },
+      {
+        heading: "Compare brightness only with the same measurement method",
+        paragraphs: [
+          "The listing states 130 ANSI lumens. ANSI lumens are a standardized average brightness measurement, so they are the figure to compare with other Weiboer projectors such as the HY320 mini (200 ANSI lumens listed) and the M6 (380 ANSI lumens listed). Brightness should still be judged in the real room, because a 130-lumen image can look adequate in a dark bedroom and weak in a lit living room.",
+          "Ask the supplier to confirm the ANSI figure in writing for the exact build you plan to sell."
+        ],
+        bullets: [
+          "Record the ANSI figure confirmed by Weiboer for the approved build",
+          "Compare images at 60 inches and 100 inches with the room lights on and off",
+          "Note whether the room needs curtains to keep the picture usable"
+        ]
+      },
+      {
+        heading: "Plan the placement with the 30–120 inch range and 1–2.5 m throw",
+        paragraphs: [
+          "The listed projection range is 30–120 inches at a throw distance of 1–2.5 m, with automatic keystone and manual focus. Automatic keystone helps when the unit sits slightly off-axis, but it does not replace a sensible placement. Use the listed throw distance to choose the wall or ceiling position for the target customer, and measure the actual room before the sample is shipped.",
+          "Because focus is manual, add a focus check to the sample routine: move the unit, refocus, and confirm that the image stays sharp at both the smallest and largest listed sizes."
+        ]
+      },
+      {
+        heading: "Confirm the Android 13 software and language set",
+        paragraphs: [
+          "The listing specifies Android 13 with multi-language operation. For a branded product, the software build, the preinstalled app list, the region settings and the firmware update path all belong on the approval list, because they determine what the end customer sees on first boot.",
+          "Test Wi-Fi connection, app installation and a firmware update on the sample before the production run."
+        ]
+      },
+      {
+        heading: "Check weight, speaker and packaging before the retail label",
+        paragraphs: [
+          "The listing gives a 0.65 kg product weight and a built-in 3 W speaker. Use the stated product weight for the product sheet, and record the carton weight and dimensions separately once they are measured on the packed sample. Play the audio at a normal living-room level to judge whether the 3 W speaker is enough for the intended use, or whether the product should be sold with an external speaker.",
+          "Approve the logo, language and packaging artwork on the sample. The listing shows logo, packaging and language customization, and the final artwork should be signed off before tooling or print runs."
+        ],
+        bullets: [
+          "Native resolution and input behaviour checked on the sample",
+          "ANSI brightness confirmed in writing for the approved build",
+          "Focus and keystone tested at the smallest and largest sizes",
+          "Android version, language set and firmware update path confirmed",
+          "Product weight, carton weight and packaging proof approved"
+        ]
+      }
+    ],
+    faq: [
+      ["Is the HY300 Pro native 1080P?", "The listing specifies a 1920 × 1080 physical resolution and supports 1080P input. Confirm both values on the approved sample."],
+      ["How bright is the HY300 Pro?", "The listing states 130 ANSI lumens. Confirm the figure in writing and judge it in the room where the product will be used."],
+      ["What projection size does it support?", "The listing shows 30–120 inches at a 1–2.5 m throw distance, with manual focus and automatic keystone."],
+      ["What is the MOQ for the HY300 Pro?", "The listing shows a 1-piece MOQ. Confirm the terms for your customization scope and quantity with Weiboer."],
+      ["Can I add my logo and packaging?", "The listing shows logo, packaging and language customization. Confirm the final artwork and packaging requirements before production."]
+    ],
+    links: [
+      ["Projectors", "/projectors/"],
+      ["Smart Mini Projector HY300 Pro", "/projectors/wb-pj-01/"],
+      ["Mini Portable Android Projector HY320", "/projectors/wb-pj-03/"],
+      ["Projector Lumens Chart by Room", "/blog/projector-brightness-guide/"]
+    ],
+    sources: [
+      ["Weiboer HY300 Pro Smart Mini Projector", "/projectors/wb-pj-01/"],
+      ["Weiboer projector catalogue", "/projectors/"]
+    ]
   }
 };
